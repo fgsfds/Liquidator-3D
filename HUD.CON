@@ -1,0 +1,367 @@
+// EDuke32 alternate mini-HUD. X is measured from the anchored edge.
+// Y is relative to the HUD baseline. All positions use 320x200 units.
+// 2 + 8 + 16, plus 256 (left) or 512 (right) for widescreen anchoring.
+define LH_LEFT 282
+define LH_RIGHT 538
+// The row sits 16 units from either screen edge. Each large counter
+// is 28 units from its icon, with 10-unit digits drawn from the top.
+define LH_ROW -16
+define LH_DIGITS 2930
+definequote 800 %
+definequote 801 ON
+definequote 802 OFF
+definequote 803 AUTO
+
+gamevar lh_scale 0 0
+gamevar lh_base 0 0
+gamevar lh_x 0 0
+gamevar lh_y 0 0
+gamevar lh_z 0 0
+gamevar lh_tile 0 0
+gamevar lh_shade 0 0
+gamevar lh_pal 0 0
+gamevar lh_flags 0 0
+gamevar lh_px 0 0
+gamevar lh_py 0 0
+gamevar lh_sx 0 0
+gamevar lh_sy 0 0
+gamevar lh_sf 0 0
+gamevar lh_width 0 0
+gamevar lh_height 0 0
+gamevar lh_limit 0 0
+gamevar lh_size 0 0
+gamevar lh_temp 0 0
+gamevar lh_value 0 0
+gamevar lh_divisor 0 0
+gamevar lh_span 0 0
+gamevar lh_remain 0 0
+gamevar lh_weapon 0 0
+gamevar lh_max 0 0
+gamevar lh_flash 0 0
+gamevar lh_inv 0 0
+gamevar lh_label 0 0
+gamevar lh_keys 0 0
+
+state lh_position
+    set lh_px lh_x
+    mul lh_px lh_scale
+    ifand lh_flags 512
+    {
+        mul lh_px -1
+        add lh_px 20971520 // 320 << 16
+    }
+    set lh_py lh_y
+    mul lh_py lh_scale
+    add lh_py lh_base
+ends
+
+state lh_draw
+    ifg rendmode 0
+    {
+        set lh_sx lh_px
+        add lh_sx lh_scale
+        set lh_sy lh_py
+        add lh_sy lh_scale
+        set lh_sf lh_flags
+        or lh_sf 33
+        rotatesprite16 lh_sx lh_sy lh_z 0 lh_tile 127 4 lh_sf 0 0 xdim ydim
+    }
+    rotatesprite16 lh_px lh_py lh_z 0 lh_tile lh_shade lh_pal lh_flags 0 0 xdim ydim
+ends
+
+// Fit the longer axis to the slot. Draw from the top left to ignore pickup offsets.
+state lh_icon
+    set lh_width tiledata[lh_tile].xsize
+    set lh_height tiledata[lh_tile].ysize
+    ifl lh_width 1 break
+    ifl lh_height 1 break
+    set lh_size lh_width
+    ifg lh_height lh_size set lh_size lh_height
+    set lh_z lh_limit
+    mul lh_z lh_scale
+    div lh_z lh_size
+    ifg lh_z lh_scale set lh_z lh_scale
+    state lh_position
+    mul lh_width lh_z
+    mul lh_height lh_z
+    div lh_width 2
+    div lh_height 2
+    sub lh_px lh_width
+    sub lh_py lh_height
+    set lh_shade 0
+    state lh_draw
+ends
+
+// Measure proportional digits before centering the run.
+state lh_number
+    ifl lh_value 0 set lh_value 0
+    set lh_span 0
+    set lh_divisor 1
+    set lh_remain lh_value
+    whilen lh_remain -1
+    {
+        set lh_tile lh_remain
+        mod lh_tile 10
+        add lh_tile LH_DIGITS
+        add lh_span tiledata[lh_tile].xsize
+        add lh_span 1
+        div lh_remain 10
+        ife lh_remain 0 set lh_remain -1
+        else mul lh_divisor 10
+    }
+    set lh_temp lh_span
+    div lh_temp 2
+    sub lh_x lh_temp
+    ifand lh_flags 512 add lh_x lh_span
+    set lh_z lh_scale
+    set lh_y LH_ROW
+    sub lh_y 5
+    set lh_pal 0
+    whilen lh_divisor 0
+    {
+        set lh_tile lh_value
+        div lh_tile lh_divisor
+        mod lh_tile 10
+        add lh_tile LH_DIGITS
+        state lh_position
+        state lh_draw
+        set lh_temp tiledata[lh_tile].xsize
+        add lh_temp 1
+        ifand lh_flags 512 sub lh_x lh_temp
+        else add lh_x lh_temp
+        div lh_divisor 10
+    }
+ends
+
+state lh_vitals
+    set lh_flags LH_LEFT
+    set lh_pal 0
+    set lh_limit 20
+    set lh_x 16
+    set lh_y LH_ROW
+    set lh_tile GRAPES
+    state lh_icon
+
+    set lh_value player[screenpeek].last_extra
+    set lh_max player[screenpeek].max_player_health
+    set lh_shade -8
+    ifg lh_value lh_max
+    {
+        set lh_temp totalclock
+        mul lh_temp 32
+        and lh_temp 2047
+        sin lh_shade lh_temp
+        shiftr lh_shade 10
+        sub lh_shade 8
+    }
+    div lh_max 4
+    ife sprite[THISACTOR].pal 1 ifl lh_value 2
+    {
+        set lh_value 1
+        set lh_max 0
+        set lh_shade -16
+    }
+    set lh_x 44
+    ifg lh_value lh_max state lh_number
+    else ifn lh_flash 0 state lh_number
+
+    set lh_x 76
+    set lh_y LH_ROW
+    set lh_tile SHIELD
+    state lh_icon
+    set lh_x 104
+    set lh_value player[screenpeek].shield_amount
+    set lh_shade -16
+    state lh_number
+ends
+
+state lh_ammo
+    set lh_weapon player[screenpeek].curr_weapon
+    ife lh_weapon KNEE_WEAPON break
+    set lh_tile -1
+    switch lh_weapon
+        case PISTOL_WEAPON set lh_tile BULLET break
+        case SHOTGUN_WEAPON set lh_tile SHOTGUNBULLET break
+        case CHAINGUN_WEAPON set lh_tile BATTERYBULLET break
+        case RPG_WEAPON set lh_tile RPGBULLET break
+        case HANDBOMB_WEAPON set lh_tile HBOMBBULLET break
+        case SHRINKER_WEAPON set lh_tile CRYSTALBULLET break
+        case DEVISTATOR_WEAPON set lh_tile 42 break
+        case TRIPBOMB_WEAPON set lh_tile 27 break
+        case FREEZE_WEAPON set lh_tile 38 break
+        case 10 set lh_tile HBOMBBULLET break
+        case 11 set lh_tile 45 break
+        case 12 set lh_tile 5136 break
+    endswitch
+    set lh_flags LH_RIGHT
+    set lh_limit 20
+    set lh_x 48
+    set lh_y LH_ROW
+    set lh_pal 0
+    ifg lh_tile -1 state lh_icon
+    // The detonator shares the hand bomb ammo pool.
+    ife lh_weapon 10 set lh_weapon HANDBOMB_WEAPON
+    getplayer[screenpeek].ammo_amount lh_weapon lh_value
+    getplayer[screenpeek].max_ammo_amount lh_weapon lh_max
+    div lh_max 10
+    set lh_x 20
+    set lh_shade -16
+    ifg lh_value lh_max state lh_number
+    else ifn lh_flash 0 state lh_number
+ends
+
+state lh_text
+    state lh_position
+    // Full-precision coordinates, one unit of tracking, stock mini font.
+    ifg rendmode 0
+    {
+        set lh_sx lh_px
+        add lh_sx lh_scale
+        set lh_sy lh_py
+        add lh_sy lh_scale
+        screentext MINIFONT lh_sx lh_sy lh_scale 0 0 lh_label 127 4 2331 0 262144 327680 65536 65536 0 0 0 xdim ydim
+    }
+    screentext MINIFONT lh_px lh_py lh_scale 0 0 lh_label 0 lh_pal 2330 0 262144 327680 65536 65536 0 0 0 xdim ydim
+ends
+
+state lh_inventory
+    set lh_inv player[screenpeek].inven_icon
+    ifl lh_inv 1 break
+    ifg lh_inv 7 break
+    set lh_label 0
+    switch lh_inv
+        case 1
+            set lh_tile MEDICINE_ICON
+            set lh_value player[screenpeek].firstaid_amount
+            break
+        case 2
+            set lh_tile 2469
+            set lh_value player[screenpeek].steroids_amount
+            add lh_value 3
+            div lh_value 4
+            break
+        case 3
+            set lh_tile 2470
+            set lh_value player[screenpeek].holoduke_amount
+            add lh_value 15
+            div lh_value 24
+            set lh_label 802
+            ifg player[screenpeek].holoduke_on 0 set lh_label 801
+            break
+        case 4
+            set lh_tile 2467
+            set lh_value player[screenpeek].jetpack_amount
+            add lh_value 15
+            div lh_value 16
+            set lh_label 802
+            ifg player[screenpeek].jetpack_on 0 set lh_label 801
+            break
+        case 5
+            set lh_tile HEAT_ICON
+            set lh_value player[screenpeek].heat_amount
+            div lh_value 12
+            set lh_label 802
+            ifg player[screenpeek].heat_on 0 set lh_label 801
+            break
+        case 6
+            set lh_tile AIRTANK_ICON
+            set lh_value player[screenpeek].scuba_amount
+            add lh_value 63
+            div lh_value 64
+            set lh_label 803
+            break
+        case 7
+            set lh_tile BOOT_ICON
+            set lh_value player[screenpeek].boot_amount
+            div lh_value 2
+            set lh_label 803
+            break
+    endswitch
+    set lh_flags LH_LEFT
+    set lh_x 134
+    set lh_y LH_ROW
+    set lh_limit 16
+    set lh_pal 0
+    state lh_icon
+    ifn lh_label 0
+    {
+        set lh_y LH_ROW
+        sub lh_y 8
+        set lh_x 150
+        set lh_pal 2
+        ife lh_label 801 { set lh_x 152 set lh_pal 0 }
+        ife lh_label 803 set lh_x 148
+        state lh_text
+    }
+    // Center the percentage below its label, or on the row when alone.
+    set lh_x 160
+    ifl lh_value 100 sub lh_x 2
+    ifl lh_value 10 sub lh_x 2
+    set lh_y LH_ROW
+    ifn lh_label 0 add lh_y 5
+    sub lh_y 3
+    set lh_label 800
+    set lh_pal 6
+    state lh_text
+
+    // Three-by-five digits, right aligned.
+    sub lh_x 4
+    set lh_pal 0
+    set lh_flags LH_LEFT
+    set lh_z lh_scale
+    set lh_shade 0
+    whilen lh_value -1
+    {
+        set lh_tile lh_value
+        mod lh_tile 10
+        add lh_tile THREEBYFIVE
+        state lh_position
+        state lh_draw
+        sub lh_x 4
+        div lh_value 10
+        ife lh_value 0 set lh_value -1
+    }
+ends
+
+state lh_access
+    set lh_keys player[screenpeek].got_access
+    set lh_flags LH_RIGHT
+    set lh_tile BLUEKEY
+    set lh_limit 12
+    // Keep each key in its own slot above or below the ammo pair.
+    set lh_x 46
+    set lh_y LH_ROW
+    ife userdef[].hudontop 1 add lh_y 20
+    else sub lh_y 20
+    set lh_pal 0
+    ifand lh_keys 1 state lh_icon
+    sub lh_x 12
+    set lh_pal 23
+    ifand lh_keys 4 state lh_icon
+    sub lh_x 12
+    set lh_pal 21
+    ifand lh_keys 2 state lh_icon
+ends
+
+onevent EVENT_DISPLAYSBAR
+    ife userdef[].screen_size 4
+    ifn userdef[].althud 0
+    {
+        set lh_scale userdef[].statusbarscale
+        mul lh_scale 65536
+        div lh_scale 100
+        set lh_base 13107200 // 200 << 16
+        ife userdef[].hudontop 1
+        {
+            set lh_base lh_scale
+            mul lh_base 32
+        }
+        set lh_flash totalclock
+        and lh_flash 32
+        state lh_vitals
+        state lh_ammo
+        state lh_inventory
+        state lh_access
+        set RETURN 1
+    }
+endevent
