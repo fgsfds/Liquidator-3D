@@ -25,22 +25,32 @@ tilefromtexture 33 { file "tiles/33.png" xoffset 0 yoffset 0 }
 tilefromtexture 37 { file "tiles/37.png" xoffset 0 yoffset 0 }
 tilefromtexture 38 { file "tiles/38.png" xoffset 0 yoffset 0 }
 tilefromtexture 39 { file "tiles/39.png" xoffset 0 yoffset 0 }
-tilefromtexture 40 { file "tiles/40.png" xoffset 0 yoffset 0 }
-tilefromtexture 41 { file "tiles/41.png" xoffset 0 yoffset 0 }
+// Shared HUD and pickup tiles use small indexed bases and full-resolution overlays.
+tilefromtexture 40 { file "base/40.art" }
+texture 40 { pal 0 { file "tiles/40.png" indexed } }
+tilefromtexture 41 { file "base/41.art" }
+texture 41 { pal 0 { file "tiles/41.png" indexed } }
 tilefromtexture 42 { file "tiles/42.png" xoffset 0 yoffset 0 }
-tilefromtexture 44 { file "tiles/44.png" xoffset 0 yoffset 0 }
-tilefromtexture 46 { file "tiles/46.png" xoffset 0 yoffset 0 }
-tilefromtexture 47 { file "tiles/47.png" xoffset 0 yoffset 0 }
-tilefromtexture 49 { file "tiles/49.png" xoffset 0 yoffset 0 }
-tilefromtexture 51 { file "tiles/51.png" xoffset 0 yoffset 0 }
+tilefromtexture 44 { file "base/44.art" }
+texture 44 { pal 0 { file "tiles/44.png" indexed } }
+tilefromtexture 46 { file "base/46.art" }
+texture 46 { pal 0 { file "tiles/46.png" indexed } }
+tilefromtexture 47 { file "base/47.art" }
+texture 47 { pal 0 { file "tiles/47.png" indexed } }
+tilefromtexture 49 { file "base/49.art" }
+texture 49 { pal 0 { file "tiles/49.png" indexed } }
+tilefromtexture 51 { file "base/51.art" }
+texture 51 { pal 0 { file "tiles/51.png" indexed } }
 tilefromtexture 52 { file "tiles/52.png" xoffset 0 yoffset 0 }
 tilefromtexture 53 { file "tiles/53.png" xoffset 0 yoffset 0 }
-tilefromtexture 54 { file "tiles/54.png" xoffset 0 yoffset 0 }
+tilefromtexture 54 { file "base/54.art" }
+texture 54 { pal 0 { file "tiles/54.png" indexed } }
 tilefromtexture 55 { file "tiles/55.png" xoffset 0 yoffset 0 }
 tilefromtexture 56 { file "tiles/56.png" xoffset 1 yoffset 0 }
 tilefromtexture 57 { file "tiles/57.png" xoffset 0 yoffset 0 }
 tilefromtexture 59 { file "tiles/59.png" xoffset 0 yoffset 0 }
-tilefromtexture 60 { file "tiles/60.png" xoffset 0 yoffset 0 }
+tilefromtexture 60 { file "base/60.art" }
+texture 60 { pal 0 { file "tiles/60.png" indexed } }
 tilefromtexture 61 { file "tiles/61.png" xoffset 0 yoffset 0 }
 tilefromtexture 62 { file "tiles/62.png" xoffset 0 yoffset 0 }
 tilefromtexture 63 { file "tiles/63.png" xoffset 0 yoffset 0 }
@@ -92,11 +102,15 @@ tilefromtexture 116 { file "tiles/116.png" xoffset 0 yoffset 0 }
 tilefromtexture 117 { file "tiles/117.png" xoffset 0 yoffset 0 }
 tilefromtexture 118 { file "tiles/118.png" xoffset 0 yoffset 0 }
 tilefromtexture 119 { file "tiles/119.png" xoffset 0 yoffset 0 }
+tilefromtexture 120 { file "tiles/120.png" xoffset 0 yoffset 0 }
+tilefromtexture 121 { file "tiles/121.png" xoffset 0 yoffset 0 }
 tilefromtexture 122 { file "tiles/122.png" xoffset 0 yoffset 0 }
 tilefromtexture 123 { file "tiles/123.png" xoffset 0 yoffset 0 }
 tilefromtexture 124 { file "tiles/124.png" xoffset 1 yoffset 0 }
 tilefromtexture 125 { file "tiles/125.png" xoffset 0 yoffset 0 }
 tilefromtexture 126 { file "tiles/126.png" xoffset 0 yoffset 0 }
+tilefromtexture 127 { file "tiles/127.png" xoffset 0 yoffset 0 }
+tilefromtexture 128 { file "tiles/128.png" xoffset 0 yoffset 0 }
 tilefromtexture 130 { file "tiles/130.png" xoffset 1 yoffset 0 }
 tilefromtexture 131 { file "tiles/131.png" xoffset 1 yoffset 0 }
 tilefromtexture 132 { file "tiles/132.png" xoffset 0 yoffset 1 }
@@ -109,14 +123,21 @@ tilefromtexture 138 { file "tiles/138.png" xoffset -1 yoffset 0 }
 tilefromtexture 139 { file "tiles/139.png" xoffset -1 yoffset 0 }
 tilefromtexture 140 { file "tiles/140.png" xoffset 0 yoffset 0 }
 tilefromtexture 141 { file "tiles/141.png" xoffset 0 yoffset 0 }
+tilefromtexture 146 { file "tiles/146.png" xoffset 0 yoffset 0 }
+tilefromtexture 147 { file "tiles/147.png" xoffset 0 yoffset 0 }
+tilefromtexture 148 { file "tiles/148.png" xoffset 0 yoffset 0 }
+tilefromtexture 149 { file "tiles/149.png" xoffset 0 yoffset 0 }
 tilefromtexture 150 { file "tiles/150.png" xoffset 0 yoffset 0 }
 tilefromtexture 151 { file "tiles/151.png" xoffset 0 yoffset 0 }
 tilefromtexture 152 { file "tiles/152.png" xoffset 0 yoffset 0 }
+tilefromtexture 153 { file "tiles/153.png" xoffset 0 yoffset 1 }
 tilefromtexture 154 { file "tiles/154.png" xoffset 0 yoffset 0 }
 tilefromtexture 155 { file "tiles/155.png" xoffset 0 yoffset 0 }
 tilefromtexture 156 { file "tiles/156.png" xoffset 3 yoffset 0 }
 tilefromtexture 157 { file "tiles/157.png" xoffset 0 yoffset 0 }
+tilefromtexture 158 { file "tiles/158.png" xoffset 0 yoffset 0 }
 tilefromtexture 159 { file "tiles/159.png" xoffset 0 yoffset 0 }
+tilefromtexture 160 { file "tiles/160.png" xoffset 0 yoffset 0 }
 tilefromtexture 161 { file "tiles/161.png" xoffset 0 yoffset 0 }
 tilefromtexture 162 { file "tiles/162.png" xoffset 1 yoffset 1 }
 tilefromtexture 163 { file "tiles/163.png" xoffset 1 yoffset 1 }
@@ -137,11 +158,15 @@ tilefromtexture 187 { file "tiles/187.png" xoffset 0 yoffset 0 }
 tilefromtexture 188 { file "tiles/188.png" xoffset 23 yoffset 0 }
 tilefromtexture 189 { file "tiles/189.png" xoffset 0 yoffset 0 }
 tilefromtexture 190 { file "tiles/190.png" xoffset 1 yoffset 0 }
+tilefromtexture 191 { file "tiles/191.png" xoffset 0 yoffset 0 }
 tilefromtexture 192 { file "tiles/192.png" xoffset 0 yoffset -2 }
 tilefromtexture 193 { file "tiles/193.png" xoffset 0 yoffset 0 }
 tilefromtexture 194 { file "tiles/194.png" xoffset 0 yoffset 0 }
 tilefromtexture 195 { file "tiles/195.png" xoffset 0 yoffset 0 }
 tilefromtexture 196 { file "tiles/196.png" xoffset 0 yoffset 0 }
+tilefromtexture 197 { file "tiles/197.png" xoffset 0 yoffset 0 }
+tilefromtexture 198 { file "tiles/198.png" xoffset 0 yoffset 0 }
+tilefromtexture 199 { file "tiles/199.png" xoffset 0 yoffset 0 }
 tilefromtexture 200 { file "tiles/200.png" xoffset 0 yoffset 0 }
 animtilerange 200 203 4 2
 tilefromtexture 201 { file "tiles/201.png" xoffset 0 yoffset 0 }
@@ -164,17 +189,28 @@ tilefromtexture 217 { file "tiles/217.png" xoffset 1 yoffset 0 }
 tilefromtexture 218 { file "tiles/218.png" xoffset 2 yoffset 12 }
 tilefromtexture 219 { file "tiles/219.png" xoffset -1 yoffset 3 }
 tilefromtexture 220 { file "tiles/220.png" xoffset 3 yoffset 8 }
+tilefromtexture 221 { file "tiles/221.png" xoffset 0 yoffset 1 }
+tilefromtexture 222 { file "tiles/222.png" xoffset 1 yoffset 2 }
 tilefromtexture 223 { file "tiles/223.png" xoffset 0 yoffset 1 }
 tilefromtexture 224 { file "tiles/224.png" xoffset 0 yoffset 0 }
 tilefromtexture 225 { file "tiles/225.png" xoffset 0 yoffset 0 }
 tilefromtexture 226 { file "tiles/226.png" xoffset 0 yoffset 0 }
+tilefromtexture 227 { file "tiles/227.png" xoffset 4 yoffset 1 }
+tilefromtexture 228 { file "tiles/228.png" xoffset 0 yoffset 0 }
 tilefromtexture 229 { file "tiles/229.png" xoffset 2 yoffset -1 }
+tilefromtexture 230 { file "tiles/230.png" xoffset 0 yoffset 0 }
 tilefromtexture 231 { file "tiles/231.png" xoffset -25 yoffset -2 }
 tilefromtexture 232 { file "tiles/232.png" xoffset 0 yoffset 0 }
 tilefromtexture 233 { file "tiles/233.png" xoffset -1 yoffset -1 }
+tilefromtexture 234 { file "tiles/234.png" xoffset 0 yoffset 0 }
 tilefromtexture 235 { file "tiles/235.png" xoffset 1 yoffset 0 }
+tilefromtexture 236 { file "tiles/236.png" xoffset -3 yoffset -2 }
+tilefromtexture 237 { file "tiles/237.png" xoffset 0 yoffset 0 }
+tilefromtexture 238 { file "tiles/238.png" xoffset 0 yoffset 0 }
+tilefromtexture 239 { file "tiles/239.png" xoffset 0 yoffset 0 }
 tilefromtexture 240 { file "tiles/240.png" xoffset 0 yoffset 0 }
 tilefromtexture 241 { file "tiles/241.png" xoffset 0 yoffset 0 }
+tilefromtexture 242 { file "tiles/242.png" xoffset 0 yoffset 0 }
 tilefromtexture 243 { file "tiles/243.png" xoffset 0 yoffset 0 }
 tilefromtexture 244 { file "tiles/244.png" xoffset 0 yoffset 0 }
 tilefromtexture 245 { file "tiles/245.png" xoffset 0 yoffset 0 }
@@ -183,12 +219,17 @@ tilefromtexture 247 { file "tiles/247.png" xoffset 0 yoffset 0 }
 tilefromtexture 248 { file "tiles/248.png" xoffset 0 yoffset 0 }
 tilefromtexture 249 { file "tiles/249.png" xoffset 1 yoffset 1 }
 tilefromtexture 250 { file "tiles/250.png" xoffset 0 yoffset 0 }
+tilefromtexture 251 { file "tiles/251.png" xoffset 0 yoffset 0 }
 tilefromtexture 252 { file "tiles/252.png" xoffset 0 yoffset 0 }
 tilefromtexture 253 { file "tiles/253.png" xoffset 0 yoffset 0 }
 tilefromtexture 254 { file "tiles/254.png" xoffset 0 yoffset 1 }
+tilefromtexture 255 { file "tiles/255.png" xoffset -1 yoffset 0 }
 tilefromtexture 256 { file "tiles/256.png" xoffset 0 yoffset 0 }
 tilefromtexture 257 { file "tiles/257.png" xoffset 8 yoffset 1 }
 tilefromtexture 258 { file "tiles/258.png" xoffset 0 yoffset 0 }
+tilefromtexture 259 { file "tiles/259.png" xoffset 3 yoffset 2 }
+tilefromtexture 260 { file "tiles/260.png" xoffset -4 yoffset 11 }
+tilefromtexture 261 { file "tiles/261.png" xoffset -3 yoffset 4 }
 tilefromtexture 262 { file "tiles/262.png" xoffset -3 yoffset 0 }
 tilefromtexture 263 { file "tiles/263.png" xoffset 0 yoffset 0 }
 tilefromtexture 268 { file "tiles/268.png" xoffset 0 yoffset 0 }
@@ -197,11 +238,17 @@ tilefromtexture 277 { file "tiles/277.png" xoffset 0 yoffset 0 }
 tilefromtexture 278 { file "tiles/278.png" xoffset 0 yoffset 0 }
 tilefromtexture 279 { file "tiles/279.png" xoffset 0 yoffset 0 }
 tilefromtexture 280 { file "tiles/280.png" xoffset -17 yoffset 0 }
+tilefromtexture 281 { file "tiles/281.png" xoffset 0 yoffset 0 }
+tilefromtexture 282 { file "tiles/282.png" xoffset 0 yoffset 0 }
+tilefromtexture 283 { file "tiles/283.png" xoffset 0 yoffset 0 }
 tilefromtexture 284 { file "tiles/284.png" xoffset -1 yoffset -2 }
+tilefromtexture 285 { file "tiles/285.png" xoffset 0 yoffset 0 }
 tilefromtexture 286 { file "tiles/286.png" xoffset 0 yoffset 0 }
 tilefromtexture 287 { file "tiles/287.png" xoffset 0 yoffset 0 }
+tilefromtexture 288 { file "tiles/288.png" xoffset 0 yoffset 0 }
 tilefromtexture 289 { file "tiles/289.png" xoffset 0 yoffset 0 }
 tilefromtexture 290 { file "tiles/290.png" xoffset 0 yoffset 0 }
+tilefromtexture 291 { file "tiles/291.png" xoffset 0 yoffset 0 }
 tilefromtexture 292 { file "tiles/292.png" xoffset 0 yoffset 0 }
 tilefromtexture 293 { file "tiles/293.png" xoffset 0 yoffset 0 }
 tilefromtexture 294 { file "tiles/294.png" xoffset -1 yoffset -25 }
@@ -212,22 +259,44 @@ tilefromtexture 301 { file "tiles/301.png" xoffset 0 yoffset 0 }
 tilefromtexture 305 { file "tiles/305.png" xoffset 0 yoffset 0 }
 tilefromtexture 309 { file "tiles/309.png" xoffset 0 yoffset 0 }
 tilefromtexture 310 { file "tiles/310.png" xoffset 0 yoffset 0 }
+tilefromtexture 311 { file "tiles/311.png" xoffset 0 yoffset 0 }
+tilefromtexture 312 { file "tiles/312.png" xoffset 0 yoffset 0 }
 tilefromtexture 313 { file "tiles/313.png" xoffset 0 yoffset 0 }
+tilefromtexture 314 { file "tiles/314.png" xoffset 0 yoffset 0 }
+tilefromtexture 315 { file "tiles/315.png" xoffset 0 yoffset 0 }
+tilefromtexture 317 { file "tiles/317.png" xoffset 0 yoffset 0 }
+tilefromtexture 318 { file "tiles/318.png" xoffset 0 yoffset 0 }
+tilefromtexture 319 { file "tiles/319.png" xoffset 0 yoffset 0 }
+tilefromtexture 320 { file "tiles/320.png" xoffset 0 yoffset 0 }
+tilefromtexture 321 { file "tiles/321.png" xoffset 0 yoffset 0 }
+tilefromtexture 322 { file "tiles/322.png" xoffset 0 yoffset 0 }
 tilefromtexture 323 { file "tiles/323.png" xoffset 11 yoffset 17 }
 tilefromtexture 324 { file "tiles/324.png" xoffset 1 yoffset 0 }
 tilefromtexture 325 { file "tiles/325.png" xoffset 0 yoffset 0 }
+tilefromtexture 326 { file "tiles/326.png" xoffset 0 yoffset 0 }
+tilefromtexture 327 { file "tiles/327.png" xoffset 0 yoffset 0 }
 tilefromtexture 328 { file "tiles/328.png" xoffset 0 yoffset 0 }
 tilefromtexture 329 { file "tiles/329.png" xoffset 0 yoffset 0 }
 tilefromtexture 330 { file "tiles/330.png" xoffset 0 yoffset 0 }
+tilefromtexture 331 { file "tiles/331.png" xoffset 0 yoffset 0 }
+tilefromtexture 332 { file "tiles/332.png" xoffset 0 yoffset 0 }
+tilefromtexture 333 { file "tiles/333.png" xoffset 0 yoffset 0 }
 tilefromtexture 334 { file "tiles/334.png" xoffset 0 yoffset 0 }
 tilefromtexture 335 { file "tiles/335.png" xoffset 0 yoffset 0 }
+tilefromtexture 336 { file "tiles/336.png" xoffset 0 yoffset 0 }
+animtilerange 336 338 4 2
+tilefromtexture 337 { file "tiles/337.png" xoffset 0 yoffset 0 }
+tilefromtexture 338 { file "tiles/338.png" xoffset 0 yoffset 0 }
+tilefromtexture 340 { file "tiles/340.png" xoffset 0 yoffset 0 }
 tilefromtexture 341 { file "tiles/341.png" xoffset 0 yoffset 0 }
 tilefromtexture 342 { file "tiles/342.png" xoffset 0 yoffset 0 }
 tilefromtexture 343 { file "tiles/343.png" xoffset 0 yoffset 0 }
+tilefromtexture 344 { file "tiles/344.png" xoffset 0 yoffset 0 }
 tilefromtexture 345 { file "tiles/345.png" xoffset 0 yoffset 0 }
 tilefromtexture 346 { file "tiles/346.png" xoffset 0 yoffset 0 }
 tilefromtexture 347 { file "tiles/347.png" xoffset 0 yoffset 0 }
 tilefromtexture 348 { file "tiles/348.png" xoffset 4 yoffset 0 }
+tilefromtexture 349 { file "tiles/349.png" xoffset 0 yoffset 0 }
 tilefromtexture 350 { file "tiles/350.png" xoffset 0 yoffset 0 }
 tilefromtexture 351 { file "tiles/351.png" xoffset 0 yoffset 0 }
 tilefromtexture 352 { file "tiles/352.png" xoffset 0 yoffset 0 }
@@ -254,13 +323,31 @@ tilefromtexture 372 { file "tiles/372.png" xoffset 0 yoffset 0 }
 tilefromtexture 373 { file "tiles/373.png" xoffset 0 yoffset 0 }
 tilefromtexture 374 { file "tiles/374.png" xoffset 0 yoffset 1 }
 tilefromtexture 375 { file "tiles/375.png" xoffset 0 yoffset 0 }
+tilefromtexture 376 { file "tiles/376.png" xoffset 0 yoffset 0 }
+tilefromtexture 377 { file "tiles/377.png" xoffset 0 yoffset 0 }
 tilefromtexture 378 { file "tiles/378.png" xoffset 0 yoffset 0 }
+tilefromtexture 379 { file "tiles/379.png" xoffset 0 yoffset 0 }
+tilefromtexture 380 { file "tiles/380.png" xoffset 0 yoffset 0 }
+tilefromtexture 381 { file "tiles/381.png" xoffset 0 yoffset 0 }
 tilefromtexture 382 { file "tiles/382.png" xoffset 0 yoffset 0 }
+tilefromtexture 383 { file "tiles/383.png" xoffset 0 yoffset 0 }
+tilefromtexture 384 { file "tiles/384.png" xoffset 0 yoffset 0 }
+tilefromtexture 385 { file "tiles/385.png" xoffset 0 yoffset 0 }
 tilefromtexture 387 { file "tiles/387.png" xoffset 3 yoffset 0 }
+tilefromtexture 388 { file "tiles/388.png" xoffset 1 yoffset 1 }
+tilefromtexture 389 { file "tiles/389.png" xoffset -2 yoffset -2 }
 tilefromtexture 390 { file "tiles/390.png" xoffset 0 yoffset 0 }
+tilefromtexture 391 { file "tiles/391.png" xoffset 0 yoffset 0 }
+tilefromtexture 392 { file "tiles/392.png" xoffset 0 yoffset 0 }
 tilefromtexture 393 { file "tiles/393.png" xoffset 0 yoffset 0 }
 tilefromtexture 394 { file "tiles/394.png" xoffset 0 yoffset 0 }
+tilefromtexture 395 { file "tiles/395.png" xoffset 0 yoffset 0 }
+tilefromtexture 396 { file "tiles/396.png" xoffset 0 yoffset 0 }
+tilefromtexture 397 { file "tiles/397.png" xoffset 0 yoffset 0 }
 tilefromtexture 398 { file "tiles/398.png" xoffset 0 yoffset 0 }
+tilefromtexture 399 { file "tiles/399.png" xoffset 0 yoffset 0 }
+tilefromtexture 400 { file "tiles/400.png" xoffset 0 yoffset 0 }
+tilefromtexture 401 { file "tiles/401.png" xoffset 0 yoffset 0 }
 tilefromtexture 402 { file "tiles/402.png" xoffset 0 yoffset 1 }
 tilefromtexture 403 { file "tiles/403.png" xoffset 0 yoffset 0 }
 tilefromtexture 404 { file "tiles/404.png" xoffset 1 yoffset 0 }
@@ -271,35 +358,56 @@ tilefromtexture 408 { file "tiles/408.png" xoffset 0 yoffset 0 }
 tilefromtexture 409 { file "tiles/409.png" xoffset 0 yoffset 0 }
 tilefromtexture 410 { file "tiles/410.png" xoffset 0 yoffset 0 }
 tilefromtexture 411 { file "tiles/411.png" xoffset 0 yoffset 0 }
+tilefromtexture 412 { file "tiles/412.png" xoffset 0 yoffset 0 }
+tilefromtexture 413 { file "tiles/413.png" xoffset 0 yoffset 0 }
+tilefromtexture 414 { file "tiles/414.png" xoffset 0 yoffset 0 }
 tilefromtexture 415 { file "tiles/415.png" xoffset 0 yoffset 0 }
 tilefromtexture 417 { file "tiles/417.png" xoffset 0 yoffset 0 }
+tilefromtexture 418 { file "tiles/418.png" xoffset 1 yoffset 1 }
+tilefromtexture 419 { file "tiles/419.png" xoffset 0 yoffset 0 }
+tilefromtexture 420 { file "tiles/420.png" xoffset 0 yoffset 0 }
 tilefromtexture 421 { file "tiles/421.png" xoffset 0 yoffset 0 }
 tilefromtexture 422 { file "tiles/422.png" xoffset 0 yoffset 0 }
 animtilerange 422 423 5 2
 tilefromtexture 423 { file "tiles/423.png" xoffset 0 yoffset 0 }
+tilefromtexture 424 { file "tiles/424.png" xoffset 0 yoffset 0 }
 tilefromtexture 425 { file "tiles/425.png" xoffset 0 yoffset 1 }
 tilefromtexture 426 { file "tiles/426.png" xoffset -5 yoffset 1 }
+tilefromtexture 427 { file "tiles/427.png" xoffset 0 yoffset 0 }
 tilefromtexture 428 { file "tiles/428.png" xoffset 0 yoffset 0 }
+tilefromtexture 429 { file "tiles/429.png" xoffset 0 yoffset 0 }
 tilefromtexture 430 { file "tiles/430.png" xoffset 0 yoffset 0 }
 tilefromtexture 431 { file "tiles/431.png" xoffset 1 yoffset -1 }
+tilefromtexture 432 { file "tiles/432.png" xoffset 0 yoffset 0 }
 tilefromtexture 433 { file "tiles/433.png" xoffset 3 yoffset -3 }
+tilefromtexture 434 { file "tiles/434.png" xoffset -2 yoffset 29 }
 tilefromtexture 435 { file "tiles/435.png" xoffset -1 yoffset 0 }
 tilefromtexture 436 { file "tiles/436.png" xoffset 0 yoffset 0 }
+tilefromtexture 437 { file "tiles/437.png" xoffset 0 yoffset 0 }
 tilefromtexture 438 { file "tiles/438.png" xoffset 0 yoffset 0 }
 tilefromtexture 439 { file "tiles/439.png" xoffset 0 yoffset 0 }
+tilefromtexture 441 { file "tiles/441.png" xoffset -2 yoffset 1 }
+animtilerange 441 442 5 2
+tilefromtexture 442 { file "tiles/442.png" xoffset -2 yoffset 0 }
+tilefromtexture 443 { file "tiles/443.png" xoffset 0 yoffset 0 }
+tilefromtexture 444 { file "tiles/444.png" xoffset 0 yoffset 0 }
 tilefromtexture 445 { file "tiles/445.png" xoffset 0 yoffset 0 }
+tilefromtexture 446 { file "tiles/446.png" xoffset 0 yoffset -3 }
 tilefromtexture 447 { file "tiles/447.png" xoffset 0 yoffset 0 }
 tilefromtexture 448 { file "tiles/448.png" xoffset 0 yoffset 0 }
+tilefromtexture 449 { file "tiles/449.png" xoffset 0 yoffset 0 }
 tilefromtexture 450 { file "tiles/450.png" xoffset 0 yoffset 0 }
 tilefromtexture 451 { file "tiles/451.png" xoffset 0 yoffset 0 }
 animtilerange 451 454 3 1
 tilefromtexture 452 { file "tiles/452.png" xoffset 0 yoffset 0 }
 tilefromtexture 453 { file "tiles/453.png" xoffset 0 yoffset 0 }
 tilefromtexture 454 { file "tiles/454.png" xoffset 0 yoffset 0 }
+tilefromtexture 455 { file "tiles/455.png" xoffset 0 yoffset 0 }
 tilefromtexture 456 { file "tiles/456.png" xoffset 0 yoffset 0 }
 tilefromtexture 457 { file "tiles/457.png" xoffset 4 yoffset 5 }
 tilefromtexture 458 { file "tiles/458.png" xoffset 2 yoffset 9 }
 tilefromtexture 459 { file "tiles/459.png" xoffset -4 yoffset 2 }
+tilefromtexture 460 { file "tiles/460.png" xoffset 0 yoffset 0 }
 tilefromtexture 461 { file "tiles/461.png" xoffset 0 yoffset 0 }
 tilefromtexture 462 { file "tiles/462.png" xoffset 11 yoffset 0 }
 animtilerange 462 466 5 2
@@ -308,21 +416,28 @@ tilefromtexture 464 { file "tiles/464.png" xoffset 8 yoffset 8 }
 tilefromtexture 465 { file "tiles/465.png" xoffset 11 yoffset 4 }
 tilefromtexture 466 { file "tiles/466.png" xoffset 10 yoffset 3 }
 tilefromtexture 467 { file "tiles/467.png" xoffset 0 yoffset 0 }
+tilefromtexture 468 { file "tiles/468.png" xoffset 0 yoffset 0 }
+tilefromtexture 469 { file "tiles/469.png" xoffset 0 yoffset 0 }
 tilefromtexture 470 { file "tiles/470.png" xoffset 2 yoffset -5 }
 tilefromtexture 471 { file "tiles/471.png" xoffset 2 yoffset -6 }
 tilefromtexture 472 { file "tiles/472.png" xoffset 0 yoffset 0 }
 tilefromtexture 473 { file "tiles/473.png" xoffset 0 yoffset 0 }
+tilefromtexture 474 { file "tiles/474.png" xoffset 0 yoffset 0 }
 tilefromtexture 475 { file "tiles/475.png" xoffset 0 yoffset 0 }
 tilefromtexture 476 { file "tiles/476.png" xoffset 0 yoffset 0 }
 tilefromtexture 477 { file "tiles/477.png" xoffset 0 yoffset 0 }
 tilefromtexture 478 { file "tiles/478.png" xoffset 0 yoffset 0 }
+tilefromtexture 479 { file "tiles/479.png" xoffset 0 yoffset 0 }
+tilefromtexture 480 { file "tiles/480.png" xoffset 0 yoffset 0 }
 tilefromtexture 481 { file "tiles/481.png" xoffset -2 yoffset 3 }
 tilefromtexture 482 { file "tiles/482.png" xoffset 3 yoffset 1 }
+tilefromtexture 483 { file "tiles/483.png" xoffset 1 yoffset 3 }
 tilefromtexture 484 { file "tiles/484.png" xoffset 0 yoffset 0 }
 tilefromtexture 485 { file "tiles/485.png" xoffset 0 yoffset 0 }
 tilefromtexture 486 { file "tiles/486.png" xoffset 0 yoffset 0 }
 tilefromtexture 487 { file "tiles/487.png" xoffset 0 yoffset 0 }
 tilefromtexture 488 { file "tiles/488.png" xoffset 0 yoffset 0 }
+tilefromtexture 489 { file "tiles/489.png" xoffset 1 yoffset 0 }
 tilefromtexture 490 { file "tiles/490.png" xoffset 0 yoffset 80 }
 animtilerange 490 494 5 2
 tilefromtexture 491 { file "tiles/491.png" xoffset 0 yoffset 79 }
@@ -335,16 +450,24 @@ tilefromtexture 496 { file "tiles/496.png" xoffset -1 yoffset -21 }
 animtilerange 496 498 5 1
 tilefromtexture 497 { file "tiles/497.png" xoffset -1 yoffset -21 }
 tilefromtexture 498 { file "tiles/498.png" xoffset -1 yoffset -21 }
+tilefromtexture 499 { file "tiles/499.png" xoffset 0 yoffset 0 }
 tilefromtexture 500 { file "tiles/500.png" xoffset -1 yoffset 0 }
 tilefromtexture 501 { file "tiles/501.png" xoffset 0 yoffset 0 }
 tilefromtexture 502 { file "tiles/502.png" xoffset 0 yoffset 0 }
 tilefromtexture 503 { file "tiles/503.png" xoffset 0 yoffset 0 }
 tilefromtexture 504 { file "tiles/504.png" xoffset 0 yoffset 0 }
+tilefromtexture 505 { file "tiles/505.png" xoffset 0 yoffset 0 }
+tilefromtexture 506 { file "tiles/506.png" xoffset 0 yoffset 0 }
+tilefromtexture 507 { file "tiles/507.png" xoffset 0 yoffset 0 }
+tilefromtexture 508 { file "tiles/508.png" xoffset 0 yoffset 0 }
 tilefromtexture 509 { file "tiles/509.png" xoffset 0 yoffset 0 }
 tilefromtexture 510 { file "tiles/510.png" xoffset 0 yoffset 0 }
 tilefromtexture 511 { file "tiles/511.png" xoffset 0 yoffset 0 }
 tilefromtexture 513 { file "tiles/513.png" xoffset 0 yoffset 0 }
 tilefromtexture 514 { file "tiles/514.png" xoffset 0 yoffset 0 }
+tilefromtexture 515 { file "tiles/515.png" xoffset 0 yoffset -3 }
+tilefromtexture 516 { file "tiles/516.png" xoffset 0 yoffset -3 }
+tilefromtexture 517 { file "tiles/517.png" xoffset 0 yoffset -2 }
 tilefromtexture 518 { file "tiles/518.png" xoffset -4 yoffset -4 }
 tilefromtexture 519 { file "tiles/519.png" xoffset -2 yoffset -1 }
 tilefromtexture 520 { file "tiles/520.png" xoffset -4 yoffset 0 }
@@ -365,6 +488,11 @@ animtilerange 534 537 4 2
 tilefromtexture 535 { file "tiles/535.png" xoffset 2 yoffset 0 }
 tilefromtexture 536 { file "tiles/536.png" xoffset 0 yoffset 0 }
 tilefromtexture 537 { file "tiles/537.png" xoffset -7 yoffset 0 }
+tilefromtexture 538 { file "tiles/538.png" xoffset 0 yoffset 0 }
+animtilerange 538 541 4 2
+tilefromtexture 539 { file "tiles/539.png" xoffset 0 yoffset 0 }
+tilefromtexture 540 { file "tiles/540.png" xoffset 0 yoffset 0 }
+tilefromtexture 541 { file "tiles/541.png" xoffset 0 yoffset 0 }
 tilefromtexture 542 { file "tiles/542.png" xoffset 1 yoffset 1 }
 tilefromtexture 543 { file "tiles/543.png" xoffset 0 yoffset 0 }
 tilefromtexture 544 { file "tiles/544.png" xoffset 1 yoffset 1 }
@@ -374,8 +502,26 @@ tilefromtexture 547 { file "tiles/547.png" xoffset -2 yoffset 1 }
 tilefromtexture 548 { file "tiles/548.png" xoffset 0 yoffset 0 }
 tilefromtexture 549 { file "tiles/549.png" xoffset 0 yoffset 0 }
 tilefromtexture 550 { file "tiles/550.png" xoffset 0 yoffset 0 }
+tilefromtexture 551 { file "tiles/551.png" xoffset -1 yoffset 0 }
+animtilerange 551 554 4 2
+tilefromtexture 552 { file "tiles/552.png" xoffset -1 yoffset 0 }
+tilefromtexture 553 { file "tiles/553.png" xoffset -1 yoffset 0 }
+tilefromtexture 554 { file "tiles/554.png" xoffset -1 yoffset 0 }
+tilefromtexture 555 { file "tiles/555.png" xoffset 0 yoffset 0 }
+tilefromtexture 556 { file "tiles/556.png" xoffset 0 yoffset 0 }
+tilefromtexture 557 { file "tiles/557.png" xoffset -1 yoffset -1 }
+tilefromtexture 558 { file "tiles/558.png" xoffset 1 yoffset 0 }
+tilefromtexture 559 { file "tiles/559.png" xoffset -1 yoffset 0 }
 tilefromtexture 560 { file "tiles/560.png" xoffset 0 yoffset 0 }
+tilefromtexture 561 { file "tiles/561.png" xoffset 0 yoffset 0 }
+tilefromtexture 562 { file "tiles/562.png" xoffset 0 yoffset 0 }
+tilefromtexture 563 { file "tiles/563.png" xoffset 0 yoffset 0 }
+tilefromtexture 564 { file "tiles/564.png" xoffset 0 yoffset 0 }
+tilefromtexture 565 { file "tiles/565.png" xoffset 0 yoffset 0 }
+tilefromtexture 566 { file "tiles/566.png" xoffset 0 yoffset 0 }
 tilefromtexture 567 { file "tiles/567.png" xoffset 0 yoffset -4 }
+tilefromtexture 568 { file "tiles/568.png" xoffset 0 yoffset 1 }
+tilefromtexture 569 { file "tiles/569.png" xoffset -1 yoffset 0 }
 tilefromtexture 571 { file "tiles/571.png" xoffset -1 yoffset 0 }
 tilefromtexture 572 { file "tiles/572.png" xoffset 0 yoffset 0 }
 tilefromtexture 573 { file "tiles/573.png" xoffset 0 yoffset 0 }
@@ -394,21 +540,35 @@ tilefromtexture 584 { file "tiles/584.png" xoffset 0 yoffset 1 }
 tilefromtexture 585 { file "tiles/585.png" xoffset 0 yoffset 0 }
 tilefromtexture 586 { file "tiles/586.png" xoffset 0 yoffset -7 }
 tilefromtexture 587 { file "tiles/587.png" xoffset -1 yoffset 0 }
+tilefromtexture 588 { file "tiles/588.png" xoffset 0 yoffset 2 }
 tilefromtexture 589 { file "tiles/589.png" xoffset 2 yoffset 1 }
+tilefromtexture 590 { file "tiles/590.png" xoffset 1 yoffset 0 }
 tilefromtexture 591 { file "tiles/591.png" xoffset 3 yoffset 1 }
 tilefromtexture 592 { file "tiles/592.png" xoffset -1 yoffset 0 }
 tilefromtexture 593 { file "tiles/593.png" xoffset -1 yoffset 1 }
+tilefromtexture 594 { file "tiles/594.png" xoffset -2 yoffset -1 }
 tilefromtexture 595 { file "tiles/595.png" xoffset -2 yoffset 0 }
 tilefromtexture 596 { file "tiles/596.png" xoffset -1 yoffset 0 }
+tilefromtexture 597 { file "tiles/597.png" xoffset 0 yoffset 0 }
 tilefromtexture 598 { file "tiles/598.png" xoffset 0 yoffset 0 }
 tilefromtexture 599 { file "tiles/599.png" xoffset -1 yoffset 1 }
 tilefromtexture 600 { file "tiles/600.png" xoffset -1 yoffset 1 }
 tilefromtexture 601 { file "tiles/601.png" xoffset 1 yoffset 0 }
+tilefromtexture 602 { file "tiles/602.png" xoffset 0 yoffset 0 }
+tilefromtexture 603 { file "tiles/603.png" xoffset 0 yoffset 0 }
+tilefromtexture 604 { file "tiles/604.png" xoffset 0 yoffset 0 }
+tilefromtexture 605 { file "tiles/605.png" xoffset 0 yoffset 0 }
+tilefromtexture 606 { file "tiles/606.png" xoffset 0 yoffset 0 }
+tilefromtexture 607 { file "tiles/607.png" xoffset 0 yoffset 0 }
+animtilerange 607 608 7 2
+tilefromtexture 608 { file "tiles/608.png" xoffset 0 yoffset 0 }
+tilefromtexture 609 { file "tiles/609.png" xoffset 56 yoffset 0 }
 tilefromtexture 610 { file "tiles/610.png" xoffset 0 yoffset 0 }
 tilefromtexture 611 { file "tiles/611.png" xoffset 0 yoffset 0 }
 tilefromtexture 612 { file "tiles/612.png" xoffset -1 yoffset -1 }
 tilefromtexture 613 { file "tiles/613.png" xoffset -1 yoffset -1 }
 tilefromtexture 614 { file "tiles/614.png" xoffset -1 yoffset -1 }
+tilefromtexture 615 { file "tiles/615.png" xoffset 0 yoffset 0 }
 tilefromtexture 616 { file "tiles/616.png" xoffset 0 yoffset 0 }
 tilefromtexture 617 { file "tiles/617.png" xoffset 0 yoffset 0 }
 tilefromtexture 618 { file "tiles/618.png" xoffset 0 yoffset 0 }
@@ -424,8 +584,13 @@ animtilerange 626 628 5 1
 tilefromtexture 627 { file "tiles/627.png" xoffset 0 yoffset -1 }
 tilefromtexture 628 { file "tiles/628.png" xoffset 0 yoffset 0 }
 tilefromtexture 630 { file "tiles/630.png" xoffset 0 yoffset 0 }
+tilefromtexture 631 { file "tiles/631.png" xoffset 0 yoffset 0 }
 tilefromtexture 632 { file "tiles/632.png" xoffset 0 yoffset 0 }
 tilefromtexture 633 { file "tiles/633.png" xoffset 0 yoffset 0 }
+tilefromtexture 634 { file "tiles/634.png" xoffset 0 yoffset 0 }
+tilefromtexture 635 { file "tiles/635.png" xoffset 0 yoffset 0 }
+tilefromtexture 636 { file "tiles/636.png" xoffset 0 yoffset 0 }
+tilefromtexture 637 { file "tiles/637.png" xoffset 0 yoffset 0 }
 tilefromtexture 638 { file "tiles/638.png" xoffset 0 yoffset 0 }
 tilefromtexture 639 { file "tiles/639.png" xoffset 0 yoffset 0 }
 tilefromtexture 640 { file "tiles/640.png" xoffset 1 yoffset 0 }
@@ -453,55 +618,118 @@ tilefromtexture 659 { file "tiles/659.png" xoffset 0 yoffset 0 }
 tilefromtexture 660 { file "tiles/660.png" xoffset 0 yoffset -14 }
 tilefromtexture 661 { file "tiles/661.png" xoffset 0 yoffset 0 }
 tilefromtexture 662 { file "tiles/662.png" xoffset 0 yoffset 0 }
+tilefromtexture 663 { file "tiles/663.png" xoffset 0 yoffset 0 }
+tilefromtexture 665 { file "tiles/665.png" xoffset 1 yoffset 1 }
 tilefromtexture 666 { file "tiles/666.png" xoffset 0 yoffset 0 }
 tilefromtexture 667 { file "tiles/667.png" xoffset 0 yoffset 0 }
 tilefromtexture 668 { file "tiles/668.png" xoffset 0 yoffset 0 }
+tilefromtexture 669 { file "tiles/669.png" xoffset 0 yoffset 0 }
+tilefromtexture 670 { file "tiles/670.png" xoffset 0 yoffset 0 }
+animtilerange 670 671 5 2
+tilefromtexture 671 { file "tiles/671.png" xoffset 0 yoffset 0 }
 tilefromtexture 672 { file "tiles/672.png" xoffset -8 yoffset 0 }
 animtilerange 672 672 6 2
 tilefromtexture 673 { file "tiles/673.png" xoffset 0 yoffset 0 }
 tilefromtexture 674 { file "tiles/674.png" xoffset 6 yoffset 0 }
 tilefromtexture 675 { file "tiles/675.png" xoffset 0 yoffset 0 }
+tilefromtexture 678 { file "tiles/678.png" xoffset 0 yoffset 0 }
+tilefromtexture 679 { file "tiles/679.png" xoffset 0 yoffset 0 }
+tilefromtexture 680 { file "tiles/680.png" xoffset -2 yoffset -4 }
+tilefromtexture 681 { file "tiles/681.png" xoffset -2 yoffset -4 }
+tilefromtexture 682 { file "tiles/682.png" xoffset -3 yoffset 1 }
+tilefromtexture 683 { file "tiles/683.png" xoffset -1 yoffset 1 }
+tilefromtexture 684 { file "tiles/684.png" xoffset 1 yoffset 0 }
+tilefromtexture 685 { file "tiles/685.png" xoffset 0 yoffset 0 }
+tilefromtexture 686 { file "tiles/686.png" xoffset 0 yoffset 0 }
+tilefromtexture 687 { file "tiles/687.png" xoffset 0 yoffset 0 }
+tilefromtexture 688 { file "tiles/688.png" xoffset 0 yoffset 0 }
+tilefromtexture 689 { file "tiles/689.png" xoffset 0 yoffset 0 }
+tilefromtexture 690 { file "tiles/690.png" xoffset 0 yoffset 0 }
+tilefromtexture 691 { file "tiles/691.png" xoffset 0 yoffset 0 }
 tilefromtexture 692 { file "tiles/692.png" xoffset 0 yoffset 0 }
+tilefromtexture 693 { file "tiles/693.png" xoffset 0 yoffset 0 }
 tilefromtexture 694 { file "tiles/694.png" xoffset 0 yoffset 0 }
 tilefromtexture 695 { file "tiles/695.png" xoffset 3 yoffset -3 }
 tilefromtexture 696 { file "tiles/696.png" xoffset 0 yoffset 0 }
+tilefromtexture 697 { file "tiles/697.png" xoffset 0 yoffset 0 }
+tilefromtexture 698 { file "tiles/698.png" xoffset 0 yoffset 0 }
 tilefromtexture 699 { file "tiles/699.png" xoffset 0 yoffset 0 }
 tilefromtexture 700 { file "tiles/700.png" xoffset 0 yoffset 0 }
+tilefromtexture 701 { file "tiles/701.png" xoffset 0 yoffset 0 }
+tilefromtexture 702 { file "tiles/702.png" xoffset 0 yoffset 0 }
+tilefromtexture 703 { file "tiles/703.png" xoffset 0 yoffset 0 }
+tilefromtexture 704 { file "tiles/704.png" xoffset 0 yoffset 0 }
+tilefromtexture 705 { file "tiles/705.png" xoffset 0 yoffset 0 }
+tilefromtexture 706 { file "tiles/706.png" xoffset 0 yoffset 0 }
+tilefromtexture 707 { file "tiles/707.png" xoffset 0 yoffset 0 }
+tilefromtexture 708 { file "tiles/708.png" xoffset 0 yoffset 0 }
 tilefromtexture 709 { file "tiles/709.png" xoffset 0 yoffset 0 }
+tilefromtexture 710 { file "tiles/710.png" xoffset 0 yoffset 0 }
+tilefromtexture 711 { file "tiles/711.png" xoffset 0 yoffset 0 }
 tilefromtexture 712 { file "tiles/712.png" xoffset 0 yoffset 0 }
 tilefromtexture 713 { file "tiles/713.png" xoffset 0 yoffset 0 }
+tilefromtexture 714 { file "tiles/714.png" xoffset 0 yoffset 0 }
 tilefromtexture 715 { file "tiles/715.png" xoffset 0 yoffset 0 }
 tilefromtexture 716 { file "tiles/716.png" xoffset 4 yoffset -1 }
 tilefromtexture 717 { file "tiles/717.png" xoffset 0 yoffset 0 }
+tilefromtexture 718 { file "tiles/718.png" xoffset 0 yoffset 0 }
 tilefromtexture 719 { file "tiles/719.png" xoffset 0 yoffset 0 }
 tilefromtexture 720 { file "tiles/720.png" xoffset 0 yoffset 0 }
 tilefromtexture 721 { file "tiles/721.png" xoffset 0 yoffset 0 }
+tilefromtexture 722 { file "tiles/722.png" xoffset 0 yoffset 0 }
+tilefromtexture 723 { file "tiles/723.png" xoffset 0 yoffset 0 }
 tilefromtexture 724 { file "tiles/724.png" xoffset 0 yoffset 0 }
+tilefromtexture 725 { file "tiles/725.png" xoffset 0 yoffset 0 }
+tilefromtexture 726 { file "tiles/726.png" xoffset 0 yoffset 0 }
+tilefromtexture 727 { file "tiles/727.png" xoffset 0 yoffset 0 }
 tilefromtexture 728 { file "tiles/728.png" xoffset 0 yoffset 0 }
+tilefromtexture 729 { file "tiles/729.png" xoffset 0 yoffset 0 }
 tilefromtexture 730 { file "tiles/730.png" xoffset 0 yoffset 0 }
 animtilerange 730 732 4 2
 tilefromtexture 731 { file "tiles/731.png" xoffset 0 yoffset 0 }
 tilefromtexture 732 { file "tiles/732.png" xoffset 0 yoffset 0 }
 tilefromtexture 733 { file "tiles/733.png" xoffset 1 yoffset 0 }
 tilefromtexture 734 { file "tiles/734.png" xoffset 0 yoffset 0 }
+tilefromtexture 735 { file "tiles/735.png" xoffset 0 yoffset 0 }
 tilefromtexture 736 { file "tiles/736.png" xoffset 0 yoffset 0 }
 animtilerange 736 738 4 2
 tilefromtexture 737 { file "tiles/737.png" xoffset 0 yoffset 0 }
 tilefromtexture 738 { file "tiles/738.png" xoffset 0 yoffset 0 }
+tilefromtexture 739 { file "tiles/739.png" xoffset 0 yoffset 0 }
+tilefromtexture 740 { file "tiles/740.png" xoffset 0 yoffset 0 }
 tilefromtexture 741 { file "tiles/741.png" xoffset 0 yoffset 0 }
+tilefromtexture 742 { file "tiles/742.png" xoffset 0 yoffset 0 }
+tilefromtexture 743 { file "tiles/743.png" xoffset 0 yoffset 0 }
+tilefromtexture 744 { file "tiles/744.png" xoffset 0 yoffset 0 }
+tilefromtexture 745 { file "tiles/745.png" xoffset 0 yoffset 0 }
+tilefromtexture 746 { file "tiles/746.png" xoffset 0 yoffset 0 }
+tilefromtexture 747 { file "tiles/747.png" xoffset 0 yoffset 0 }
+tilefromtexture 748 { file "tiles/748.png" xoffset 0 yoffset 0 }
+tilefromtexture 749 { file "tiles/749.png" xoffset 0 yoffset 0 }
 tilefromtexture 750 { file "tiles/750.png" xoffset 0 yoffset 0 }
 tilefromtexture 751 { file "tiles/751.png" xoffset 5 yoffset 0 }
 tilefromtexture 752 { file "tiles/752.png" xoffset 0 yoffset 0 }
+tilefromtexture 753 { file "tiles/753.png" xoffset 0 yoffset 0 }
+tilefromtexture 754 { file "tiles/754.png" xoffset 0 yoffset 0 }
 tilefromtexture 755 { file "tiles/755.png" xoffset 0 yoffset 0 }
 tilefromtexture 756 { file "tiles/756.png" xoffset 0 yoffset 0 }
+tilefromtexture 757 { file "tiles/757.png" xoffset 0 yoffset 0 }
+tilefromtexture 758 { file "tiles/758.png" xoffset 0 yoffset 0 }
+tilefromtexture 759 { file "tiles/759.png" xoffset 0 yoffset 0 }
 tilefromtexture 760 { file "tiles/760.png" xoffset 0 yoffset 0 }
 tilefromtexture 761 { file "tiles/761.png" xoffset 0 yoffset 0 }
 tilefromtexture 762 { file "tiles/762.png" xoffset 0 yoffset 0 }
 tilefromtexture 763 { file "tiles/763.png" xoffset 0 yoffset 0 }
+tilefromtexture 764 { file "tiles/764.png" xoffset 0 yoffset 0 }
 tilefromtexture 765 { file "tiles/765.png" xoffset 0 yoffset 0 }
+tilefromtexture 766 { file "tiles/766.png" xoffset -1 yoffset 1 }
+tilefromtexture 767 { file "tiles/767.png" xoffset 0 yoffset 0 }
 tilefromtexture 768 { file "tiles/768.png" xoffset 3 yoffset 5 }
 tilefromtexture 769 { file "tiles/769.png" xoffset 0 yoffset -2 }
 tilefromtexture 770 { file "tiles/770.png" xoffset 0 yoffset 0 }
+tilefromtexture 771 { file "tiles/771.png" xoffset 0 yoffset 0 }
+tilefromtexture 772 { file "tiles/772.png" xoffset 0 yoffset 0 }
+tilefromtexture 773 { file "tiles/773.png" xoffset 0 yoffset 0 }
 tilefromtexture 774 { file "tiles/774.png" xoffset 3 yoffset 3 }
 tilefromtexture 775 { file "tiles/775.png" xoffset 0 yoffset 0 }
 tilefromtexture 776 { file "tiles/776.png" xoffset 0 yoffset 0 }
@@ -509,23 +737,48 @@ tilefromtexture 777 { file "tiles/777.png" xoffset 0 yoffset 0 }
 tilefromtexture 778 { file "tiles/778.png" xoffset 0 yoffset 0 }
 tilefromtexture 779 { file "tiles/779.png" xoffset -7 yoffset -20 }
 tilefromtexture 780 { file "tiles/780.png" xoffset 0 yoffset 0 }
+tilefromtexture 781 { file "tiles/781.png" xoffset 0 yoffset 0 }
 tilefromtexture 782 { file "tiles/782.png" xoffset 0 yoffset 0 }
+tilefromtexture 783 { file "tiles/783.png" xoffset 0 yoffset 0 }
+tilefromtexture 784 { file "tiles/784.png" xoffset 0 yoffset 0 }
 tilefromtexture 785 { file "tiles/785.png" xoffset 0 yoffset 0 }
 tilefromtexture 786 { file "tiles/786.png" xoffset 0 yoffset 0 }
 tilefromtexture 787 { file "tiles/787.png" xoffset 0 yoffset 0 }
 tilefromtexture 788 { file "tiles/788.png" xoffset 0 yoffset 0 }
 tilefromtexture 789 { file "tiles/789.png" xoffset 0 yoffset 0 }
+tilefromtexture 790 { file "tiles/790.png" xoffset 0 yoffset 0 }
+tilefromtexture 791 { file "tiles/791.png" xoffset 0 yoffset 0 }
 tilefromtexture 792 { file "tiles/792.png" xoffset 0 yoffset 0 }
 tilefromtexture 793 { file "tiles/793.png" xoffset 0 yoffset 0 }
 animtilerange 793 795 3 1
 tilefromtexture 794 { file "tiles/794.png" xoffset 0 yoffset 0 }
 tilefromtexture 795 { file "tiles/795.png" xoffset 0 yoffset 0 }
+tilefromtexture 796 { file "tiles/796.png" xoffset 0 yoffset 0 }
+tilefromtexture 797 { file "tiles/797.png" xoffset 0 yoffset 0 }
+tilefromtexture 798 { file "tiles/798.png" xoffset 0 yoffset 0 }
+tilefromtexture 799 { file "tiles/799.png" xoffset 0 yoffset 0 }
+tilefromtexture 800 { file "tiles/800.png" xoffset 0 yoffset 0 }
+tilefromtexture 801 { file "tiles/801.png" xoffset 0 yoffset 0 }
+tilefromtexture 802 { file "tiles/802.png" xoffset 0 yoffset 0 }
+tilefromtexture 803 { file "tiles/803.png" xoffset 0 yoffset 0 }
+tilefromtexture 804 { file "tiles/804.png" xoffset 0 yoffset 0 }
+tilefromtexture 805 { file "tiles/805.png" xoffset 0 yoffset 0 }
+tilefromtexture 806 { file "tiles/806.png" xoffset 0 yoffset 0 }
+animtilerange 806 808 4 2
+tilefromtexture 807 { file "tiles/807.png" xoffset 0 yoffset 0 }
+tilefromtexture 808 { file "tiles/808.png" xoffset 0 yoffset 0 }
+tilefromtexture 809 { file "tiles/809.png" xoffset 0 yoffset 0 }
 tilefromtexture 810 { file "tiles/810.png" xoffset 0 yoffset 0 }
+tilefromtexture 811 { file "tiles/811.png" xoffset 0 yoffset 0 }
+tilefromtexture 812 { file "tiles/812.png" xoffset 0 yoffset 0 }
+tilefromtexture 813 { file "tiles/813.png" xoffset 0 yoffset 0 }
 tilefromtexture 814 { file "tiles/814.png" xoffset 0 yoffset 0 }
+tilefromtexture 815 { file "tiles/815.png" xoffset 0 yoffset 0 }
 tilefromtexture 816 { file "tiles/816.png" xoffset 1 yoffset 0 }
 animtilerange 816 818 5 1
 tilefromtexture 817 { file "tiles/817.png" xoffset 0 yoffset 0 }
 tilefromtexture 818 { file "tiles/818.png" xoffset -1 yoffset 1 }
+tilefromtexture 819 { file "tiles/819.png" xoffset 0 yoffset 0 }
 tilefromtexture 820 { file "tiles/820.png" xoffset 4 yoffset 0 }
 animtilerange 820 842 3 2
 tilefromtexture 821 { file "tiles/821.png" xoffset 4 yoffset 0 }
@@ -555,17 +808,29 @@ tilefromtexture 844 { file "tiles/844.png" xoffset 0 yoffset 0 }
 animtilerange 844 846 5 2
 tilefromtexture 845 { file "tiles/845.png" xoffset 0 yoffset 0 }
 tilefromtexture 846 { file "tiles/846.png" xoffset 0 yoffset 0 }
+tilefromtexture 848 { file "tiles/848.png" xoffset 0 yoffset 0 }
 tilefromtexture 849 { file "tiles/849.png" xoffset 0 yoffset 0 }
 tilefromtexture 850 { file "tiles/850.png" xoffset 0 yoffset 0 }
 tilefromtexture 851 { file "tiles/851.png" xoffset 0 yoffset 0 }
+tilefromtexture 852 { file "tiles/852.png" xoffset 0 yoffset 0 }
 tilefromtexture 853 { file "tiles/853.png" xoffset 0 yoffset 0 }
 animtilerange 853 855 4 2
 tilefromtexture 854 { file "tiles/854.png" xoffset 0 yoffset 0 }
 tilefromtexture 855 { file "tiles/855.png" xoffset 0 yoffset 0 }
 tilefromtexture 856 { file "tiles/856.png" xoffset 0 yoffset 0 }
+tilefromtexture 857 { file "tiles/857.png" xoffset 0 yoffset 0 }
 tilefromtexture 858 { file "tiles/858.png" xoffset 0 yoffset 0 }
 tilefromtexture 859 { file "tiles/859.png" xoffset 0 yoffset 0 }
+tilefromtexture 860 { file "tiles/860.png" xoffset 0 yoffset 0 }
+tilefromtexture 861 { file "tiles/861.png" xoffset 0 yoffset 0 }
+tilefromtexture 862 { file "tiles/862.png" xoffset 0 yoffset 0 }
+tilefromtexture 863 { file "tiles/863.png" xoffset 0 yoffset 0 }
+tilefromtexture 864 { file "tiles/864.png" xoffset 0 yoffset 0 }
+tilefromtexture 865 { file "tiles/865.png" xoffset 0 yoffset 0 }
 tilefromtexture 866 { file "tiles/866.png" xoffset 0 yoffset 0 }
+tilefromtexture 867 { file "tiles/867.png" xoffset 0 yoffset 0 }
+tilefromtexture 868 { file "tiles/868.png" xoffset 0 yoffset 0 }
+tilefromtexture 869 { file "tiles/869.png" xoffset 2 yoffset 0 }
 tilefromtexture 870 { file "tiles/870.png" xoffset -1 yoffset 0 }
 animtilerange 870 887 3 2
 tilefromtexture 871 { file "tiles/871.png" xoffset -1 yoffset 1 }
@@ -586,13 +851,37 @@ tilefromtexture 884 { file "tiles/884.png" xoffset 5 yoffset 0 }
 tilefromtexture 885 { file "tiles/885.png" xoffset 1 yoffset 1 }
 tilefromtexture 886 { file "tiles/886.png" xoffset -4 yoffset 0 }
 tilefromtexture 887 { file "tiles/887.png" xoffset -4 yoffset -3 }
+tilefromtexture 888 { file "tiles/888.png" xoffset 0 yoffset 0 }
+tilefromtexture 889 { file "tiles/889.png" xoffset 0 yoffset 0 }
+animtilerange 889 892 4 2
+tilefromtexture 890 { file "tiles/890.png" xoffset 0 yoffset 0 }
+tilefromtexture 891 { file "tiles/891.png" xoffset 0 yoffset 0 }
+tilefromtexture 892 { file "tiles/892.png" xoffset 0 yoffset 0 }
+tilefromtexture 893 { file "tiles/893.png" xoffset 0 yoffset 0 }
+animtilerange 893 895 4 2
+tilefromtexture 894 { file "tiles/894.png" xoffset 0 yoffset 0 }
+tilefromtexture 895 { file "tiles/895.png" xoffset 0 yoffset 0 }
+tilefromtexture 897 { file "tiles/897.png" xoffset 0 yoffset 0 }
+tilefromtexture 898 { file "tiles/898.png" xoffset 0 yoffset 0 }
+tilefromtexture 899 { file "tiles/899.png" xoffset 0 yoffset 0 }
 tilefromtexture 900 { file "tiles/900.png" xoffset 0 yoffset 0 }
 tilefromtexture 901 { file "tiles/901.png" xoffset 0 yoffset 0 }
 tilefromtexture 902 { file "tiles/902.png" xoffset 0 yoffset 0 }
 tilefromtexture 903 { file "tiles/903.png" xoffset 0 yoffset 0 }
 tilefromtexture 904 { file "tiles/904.png" xoffset 0 yoffset 0 }
+tilefromtexture 908 { file "tiles/908.png" xoffset 7 yoffset 0 }
+animtilerange 908 908 5 1
+tilefromtexture 909 { file "tiles/909.png" xoffset 0 yoffset 0 }
 tilefromtexture 910 { file "tiles/910.png" xoffset 0 yoffset 0 }
+tilefromtexture 911 { file "tiles/911.png" xoffset 0 yoffset 0 }
+tilefromtexture 912 { file "tiles/912.png" xoffset 0 yoffset 0 }
+tilefromtexture 913 { file "tiles/913.png" xoffset 0 yoffset 0 }
+tilefromtexture 914 { file "tiles/914.png" xoffset 0 yoffset 0 }
+tilefromtexture 915 { file "tiles/915.png" xoffset 0 yoffset 0 }
 tilefromtexture 916 { file "tiles/916.png" xoffset 0 yoffset 0 }
+tilefromtexture 917 { file "tiles/917.png" xoffset -11 yoffset 0 }
+tilefromtexture 918 { file "tiles/918.png" xoffset 6 yoffset 0 }
+tilefromtexture 919 { file "tiles/919.png" xoffset 0 yoffset 0 }
 tilefromtexture 920 { file "tiles/920.png" xoffset 0 yoffset 0 }
 tilefromtexture 921 { file "tiles/921.png" xoffset -6 yoffset -2 }
 animtilerange 921 924 5 2
@@ -600,6 +889,8 @@ tilefromtexture 922 { file "tiles/922.png" xoffset -6 yoffset -2 }
 tilefromtexture 923 { file "tiles/923.png" xoffset -6 yoffset -2 }
 tilefromtexture 924 { file "tiles/924.png" xoffset -6 yoffset -2 }
 tilefromtexture 925 { file "tiles/925.png" xoffset -4 yoffset 6 }
+tilefromtexture 926 { file "tiles/926.png" xoffset 0 yoffset 0 }
+tilefromtexture 927 { file "tiles/927.png" xoffset 2 yoffset -1 }
 tilefromtexture 928 { file "tiles/928.png" xoffset 6 yoffset -3 }
 animtilerange 928 934 5 2
 tilefromtexture 929 { file "tiles/929.png" xoffset -1 yoffset -8 }
@@ -610,17 +901,32 @@ tilefromtexture 933 { file "tiles/933.png" xoffset -4 yoffset 12 }
 tilefromtexture 934 { file "tiles/934.png" xoffset 3 yoffset 22 }
 tilefromtexture 936 { file "tiles/936.png" xoffset 0 yoffset 0 }
 tilefromtexture 937 { file "tiles/937.png" xoffset 0 yoffset 0 }
+tilefromtexture 938 { file "tiles/938.png" xoffset 0 yoffset 0 }
+tilefromtexture 939 { file "tiles/939.png" xoffset 2 yoffset 0 }
 tilefromtexture 940 { file "tiles/940.png" xoffset -1 yoffset 0 }
 animtilerange 940 942 4 2
 tilefromtexture 941 { file "tiles/941.png" xoffset 0 yoffset 0 }
 tilefromtexture 942 { file "tiles/942.png" xoffset -1 yoffset 0 }
 tilefromtexture 943 { file "tiles/943.png" xoffset -1 yoffset 4 }
+tilefromtexture 944 { file "tiles/944.png" xoffset 0 yoffset 0 }
 tilefromtexture 945 { file "tiles/945.png" xoffset 0 yoffset 0 }
+tilefromtexture 946 { file "tiles/946.png" xoffset 0 yoffset 0 }
 tilefromtexture 947 { file "tiles/947.png" xoffset 0 yoffset 0 }
+tilefromtexture 948 { file "tiles/948.png" xoffset 0 yoffset 0 }
+tilefromtexture 949 { file "tiles/949.png" xoffset 0 yoffset 0 }
+tilefromtexture 950 { file "tiles/950.png" xoffset 0 yoffset 0 }
+tilefromtexture 951 { file "tiles/951.png" xoffset -4 yoffset 2 }
 tilefromtexture 952 { file "tiles/952.png" xoffset 0 yoffset 1 }
+tilefromtexture 953 { file "tiles/953.png" xoffset -4 yoffset 2 }
+tilefromtexture 954 { file "tiles/954.png" xoffset 0 yoffset 0 }
 tilefromtexture 955 { file "tiles/955.png" xoffset 0 yoffset 0 }
+tilefromtexture 956 { file "tiles/956.png" xoffset 0 yoffset 0 }
+tilefromtexture 957 { file "tiles/957.png" xoffset 0 yoffset 0 }
+tilefromtexture 958 { file "tiles/958.png" xoffset 0 yoffset 0 }
+tilefromtexture 959 { file "tiles/959.png" xoffset 0 yoffset 0 }
 tilefromtexture 960 { file "tiles/960.png" xoffset 0 yoffset 0 }
 tilefromtexture 961 { file "tiles/961.png" xoffset 1 yoffset 1 }
+tilefromtexture 962 { file "tiles/962.png" xoffset 0 yoffset 0 }
 tilefromtexture 963 { file "tiles/963.png" xoffset 0 yoffset 0 }
 animtilerange 963 968 4 2
 tilefromtexture 964 { file "tiles/964.png" xoffset 0 yoffset 0 }
@@ -628,25 +934,63 @@ tilefromtexture 965 { file "tiles/965.png" xoffset 0 yoffset 0 }
 tilefromtexture 966 { file "tiles/966.png" xoffset 0 yoffset 0 }
 tilefromtexture 967 { file "tiles/967.png" xoffset 0 yoffset 0 }
 tilefromtexture 968 { file "tiles/968.png" xoffset 0 yoffset 0 }
+tilefromtexture 969 { file "tiles/969.png" xoffset 0 yoffset 2 }
+tilefromtexture 970 { file "tiles/970.png" xoffset 0 yoffset 0 }
+tilefromtexture 971 { file "tiles/971.png" xoffset 0 yoffset 0 }
+tilefromtexture 972 { file "tiles/972.png" xoffset 0 yoffset 0 }
+tilefromtexture 973 { file "tiles/973.png" xoffset 0 yoffset 0 }
+tilefromtexture 974 { file "tiles/974.png" xoffset 0 yoffset 0 }
+tilefromtexture 975 { file "tiles/975.png" xoffset 0 yoffset 0 }
+tilefromtexture 976 { file "tiles/976.png" xoffset 0 yoffset 0 }
+tilefromtexture 977 { file "tiles/977.png" xoffset 0 yoffset 0 }
+tilefromtexture 978 { file "tiles/978.png" xoffset 0 yoffset 0 }
 tilefromtexture 979 { file "tiles/979.png" xoffset 0 yoffset 0 }
 tilefromtexture 980 { file "tiles/980.png" xoffset 0 yoffset 0 }
+tilefromtexture 981 { file "tiles/981.png" xoffset 0 yoffset 0 }
+tilefromtexture 983 { file "tiles/983.png" xoffset 0 yoffset 0 }
 tilefromtexture 984 { file "tiles/984.png" xoffset 1 yoffset 1 }
 tilefromtexture 985 { file "tiles/985.png" xoffset 1 yoffset 2 }
 tilefromtexture 986 { file "tiles/986.png" xoffset 0 yoffset 0 }
+tilefromtexture 987 { file "tiles/987.png" xoffset 0 yoffset 0 }
+tilefromtexture 988 { file "tiles/988.png" xoffset 0 yoffset 0 }
+tilefromtexture 989 { file "tiles/989.png" xoffset 0 yoffset 0 }
+tilefromtexture 990 { file "tiles/990.png" xoffset 0 yoffset 0 }
+tilefromtexture 991 { file "tiles/991.png" xoffset 0 yoffset 0 }
 tilefromtexture 992 { file "tiles/992.png" xoffset 0 yoffset 0 }
 tilefromtexture 993 { file "tiles/993.png" xoffset 0 yoffset 0 }
 tilefromtexture 994 { file "tiles/994.png" xoffset 1 yoffset 0 }
+tilefromtexture 995 { file "tiles/995.png" xoffset 0 yoffset 0 }
 tilefromtexture 996 { file "tiles/996.png" xoffset 0 yoffset 2 }
 tilefromtexture 997 { file "tiles/997.png" xoffset 2 yoffset 4 }
+tilefromtexture 998 { file "tiles/998.png" xoffset 0 yoffset 0 }
+tilefromtexture 999 { file "tiles/999.png" xoffset 0 yoffset 0 }
 tilefromtexture 1000 { file "tiles/1000.png" xoffset 0 yoffset 0 }
 tilefromtexture 1001 { file "tiles/1001.png" xoffset 0 yoffset 0 }
 tilefromtexture 1002 { file "tiles/1002.png" xoffset 0 yoffset 0 }
+tilefromtexture 1003 { file "tiles/1003.png" xoffset -1 yoffset 11 }
+tilefromtexture 1004 { file "tiles/1004.png" xoffset 0 yoffset 0 }
 tilefromtexture 1005 { file "tiles/1005.png" xoffset 0 yoffset 0 }
+tilefromtexture 1006 { file "tiles/1006.png" xoffset 0 yoffset 0 }
+tilefromtexture 1007 { file "tiles/1007.png" xoffset 0 yoffset 0 }
+tilefromtexture 1008 { file "tiles/1008.png" xoffset 0 yoffset 0 }
+tilefromtexture 1009 { file "tiles/1009.png" xoffset 0 yoffset 0 }
+animtilerange 1009 1011 5 2
+tilefromtexture 1010 { file "tiles/1010.png" xoffset 0 yoffset 0 }
+tilefromtexture 1011 { file "tiles/1011.png" xoffset 0 yoffset 0 }
+tilefromtexture 1012 { file "tiles/1012.png" xoffset 0 yoffset 0 }
+tilefromtexture 1013 { file "tiles/1013.png" xoffset 0 yoffset 0 }
+tilefromtexture 1014 { file "tiles/1014.png" xoffset 0 yoffset 0 }
+tilefromtexture 1015 { file "tiles/1015.png" xoffset 0 yoffset 0 }
+tilefromtexture 1016 { file "tiles/1016.png" xoffset 0 yoffset 0 }
 tilefromtexture 1017 { file "tiles/1017.png" xoffset 0 yoffset 0 }
 animtilerange 1017 1019 4 2
 tilefromtexture 1018 { file "tiles/1018.png" xoffset 0 yoffset 0 }
 tilefromtexture 1019 { file "tiles/1019.png" xoffset 0 yoffset 0 }
+tilefromtexture 1020 { file "tiles/1020.png" xoffset 0 yoffset 0 }
+tilefromtexture 1021 { file "tiles/1021.png" xoffset 0 yoffset 0 }
 tilefromtexture 1022 { file "tiles/1022.png" xoffset 0 yoffset 0 }
+tilefromtexture 1023 { file "tiles/1023.png" xoffset 0 yoffset 0 }
+tilefromtexture 1024 { file "tiles/1024.png" xoffset 0 yoffset 0 }
 tilefromtexture 1025 { file "tiles/1025.png" xoffset 1 yoffset 2 }
 tilefromtexture 1026 { file "tiles/1026.png" xoffset 0 yoffset 0 }
 tilefromtexture 1027 { file "tiles/1027.png" xoffset 0 yoffset 0 }
@@ -656,6 +1000,9 @@ tilefromtexture 1030 { file "tiles/1030.png" xoffset 0 yoffset 0 }
 tilefromtexture 1031 { file "tiles/1031.png" xoffset 0 yoffset 0 }
 tilefromtexture 1032 { file "tiles/1032.png" xoffset 0 yoffset 0 }
 tilefromtexture 1033 { file "tiles/1033.png" xoffset 0 yoffset 0 }
+tilefromtexture 1034 { file "tiles/1034.png" xoffset 0 yoffset 0 }
+tilefromtexture 1035 { file "tiles/1035.png" xoffset 0 yoffset 0 }
+tilefromtexture 1036 { file "tiles/1036.png" xoffset 0 yoffset 0 }
 tilefromtexture 1037 { file "tiles/1037.png" xoffset 0 yoffset 0 }
 animtilerange 1037 1051 3 2
 tilefromtexture 1038 { file "tiles/1038.png" xoffset 0 yoffset 0 }
@@ -672,12 +1019,23 @@ tilefromtexture 1048 { file "tiles/1048.png" xoffset 0 yoffset 0 }
 tilefromtexture 1049 { file "tiles/1049.png" xoffset 0 yoffset 0 }
 tilefromtexture 1050 { file "tiles/1050.png" xoffset 0 yoffset 0 }
 tilefromtexture 1051 { file "tiles/1051.png" xoffset 0 yoffset 0 }
+tilefromtexture 1052 { file "tiles/1052.png" xoffset -2 yoffset 0 }
+animtilerange 1052 1058 3 1
+tilefromtexture 1053 { file "tiles/1053.png" xoffset 0 yoffset 0 }
+tilefromtexture 1054 { file "tiles/1054.png" xoffset -5 yoffset -7 }
+tilefromtexture 1055 { file "tiles/1055.png" xoffset -3 yoffset -6 }
+tilefromtexture 1056 { file "tiles/1056.png" xoffset 2 yoffset 1 }
+tilefromtexture 1057 { file "tiles/1057.png" xoffset 0 yoffset -1 }
+tilefromtexture 1058 { file "tiles/1058.png" xoffset -1 yoffset -2 }
+tilefromtexture 1059 { file "tiles/1059.png" xoffset 0 yoffset 0 }
 tilefromtexture 1060 { file "tiles/1060.png" xoffset 0 yoffset 0 }
+tilefromtexture 1061 { file "tiles/1061.png" xoffset 0 yoffset 0 }
 tilefromtexture 1062 { file "tiles/1062.png" xoffset 0 yoffset 0 }
 tilefromtexture 1064 { file "tiles/1064.png" xoffset 0 yoffset 0 }
 tilefromtexture 1065 { file "tiles/1065.png" xoffset 0 yoffset 0 }
 tilefromtexture 1066 { file "tiles/1066.png" xoffset 0 yoffset 0 }
 tilefromtexture 1067 { file "tiles/1067.png" xoffset 0 yoffset 0 }
+tilefromtexture 1068 { file "tiles/1068.png" xoffset 0 yoffset -13 }
 tilefromtexture 1069 { file "tiles/1069.png" xoffset 0 yoffset 0 }
 animtilerange 1069 1074 4 2
 tilefromtexture 1070 { file "tiles/1070.png" xoffset 0 yoffset 0 }
@@ -687,6 +1045,8 @@ tilefromtexture 1073 { file "tiles/1073.png" xoffset 0 yoffset 0 }
 tilefromtexture 1074 { file "tiles/1074.png" xoffset 0 yoffset 0 }
 tilefromtexture 1075 { file "tiles/1075.png" xoffset 0 yoffset 0 }
 tilefromtexture 1076 { file "tiles/1076.png" xoffset 0 yoffset 0 }
+tilefromtexture 1077 { file "tiles/1077.png" xoffset 0 yoffset 0 }
+tilefromtexture 1078 { file "tiles/1078.png" xoffset 0 yoffset 0 }
 tilefromtexture 1079 { file "tiles/1079.png" xoffset 0 yoffset 0 }
 animtilerange 1079 1081 4 2
 tilefromtexture 1080 { file "tiles/1080.png" xoffset 0 yoffset 0 }
@@ -698,27 +1058,65 @@ tilefromtexture 1084 { file "tiles/1084.png" xoffset 0 yoffset 0 }
 tilefromtexture 1085 { file "tiles/1085.png" xoffset 0 yoffset 0 }
 tilefromtexture 1086 { file "tiles/1086.png" xoffset 0 yoffset 0 }
 tilefromtexture 1087 { file "tiles/1087.png" xoffset 0 yoffset 0 }
+tilefromtexture 1088 { file "tiles/1088.png" xoffset -2 yoffset 0 }
+animtilerange 1088 1091 3 2
+tilefromtexture 1089 { file "tiles/1089.png" xoffset -2 yoffset 0 }
+tilefromtexture 1090 { file "tiles/1090.png" xoffset -2 yoffset 0 }
+tilefromtexture 1091 { file "tiles/1091.png" xoffset -2 yoffset 0 }
+tilefromtexture 1092 { file "tiles/1092.png" xoffset 0 yoffset 0 }
+animtilerange 1092 1095 3 2
+tilefromtexture 1093 { file "tiles/1093.png" xoffset 0 yoffset 0 }
+tilefromtexture 1094 { file "tiles/1094.png" xoffset 0 yoffset 0 }
+tilefromtexture 1095 { file "tiles/1095.png" xoffset 0 yoffset 0 }
+tilefromtexture 1096 { file "tiles/1096.png" xoffset 0 yoffset 0 }
 tilefromtexture 1097 { file "tiles/1097.png" xoffset -11 yoffset 0 }
+tilefromtexture 1098 { file "tiles/1098.png" xoffset 0 yoffset 0 }
 tilefromtexture 1099 { file "tiles/1099.png" xoffset 0 yoffset 1 }
+tilefromtexture 1100 { file "tiles/1100.png" xoffset 0 yoffset 0 }
 tilefromtexture 1101 { file "tiles/1101.png" xoffset 0 yoffset 0 }
 tilefromtexture 1102 { file "tiles/1102.png" xoffset 0 yoffset 0 }
 tilefromtexture 1103 { file "tiles/1103.png" xoffset 0 yoffset 0 }
+tilefromtexture 1104 { file "tiles/1104.png" xoffset 0 yoffset 0 }
 tilefromtexture 1105 { file "tiles/1105.png" xoffset 0 yoffset 0 }
 tilefromtexture 1106 { file "tiles/1106.png" xoffset 0 yoffset 0 }
+tilefromtexture 1107 { file "tiles/1107.png" xoffset 0 yoffset 0 }
+tilefromtexture 1108 { file "tiles/1108.png" xoffset 0 yoffset 0 }
+tilefromtexture 1109 { file "tiles/1109.png" xoffset 0 yoffset 0 }
+tilefromtexture 1110 { file "tiles/1110.png" xoffset 0 yoffset 0 }
+tilefromtexture 1111 { file "tiles/1111.png" xoffset 0 yoffset 0 }
+tilefromtexture 1112 { file "tiles/1112.png" xoffset 0 yoffset 0 }
 tilefromtexture 1113 { file "tiles/1113.png" xoffset 0 yoffset 0 }
 tilefromtexture 1114 { file "tiles/1114.png" xoffset 0 yoffset 0 }
 tilefromtexture 1115 { file "tiles/1115.png" xoffset 0 yoffset 0 }
 tilefromtexture 1116 { file "tiles/1116.png" xoffset 0 yoffset 0 }
+tilefromtexture 1117 { file "tiles/1117.png" xoffset 0 yoffset 0 }
+tilefromtexture 1118 { file "tiles/1118.png" xoffset 0 yoffset 0 }
+tilefromtexture 1119 { file "tiles/1119.png" xoffset 0 yoffset 0 }
+tilefromtexture 1120 { file "tiles/1120.png" xoffset 0 yoffset 0 }
 tilefromtexture 1121 { file "tiles/1121.png" xoffset 0 yoffset 0 }
+tilefromtexture 1122 { file "tiles/1122.png" xoffset 0 yoffset 0 }
+tilefromtexture 1123 { file "tiles/1123.png" xoffset 0 yoffset 0 }
+tilefromtexture 1124 { file "tiles/1124.png" xoffset 0 yoffset 0 }
+tilefromtexture 1125 { file "tiles/1125.png" xoffset 0 yoffset 0 }
+tilefromtexture 1126 { file "tiles/1126.png" xoffset 0 yoffset 0 }
+tilefromtexture 1127 { file "tiles/1127.png" xoffset 0 yoffset 0 }
 tilefromtexture 1128 { file "tiles/1128.png" xoffset 0 yoffset 0 }
+tilefromtexture 1129 { file "tiles/1129.png" xoffset 0 yoffset 0 }
 tilefromtexture 1130 { file "tiles/1130.png" xoffset 0 yoffset 0 }
 animtilerange 1130 1132 4 2
 tilefromtexture 1131 { file "tiles/1131.png" xoffset 0 yoffset 0 }
 tilefromtexture 1132 { file "tiles/1132.png" xoffset 0 yoffset 0 }
+tilefromtexture 1133 { file "tiles/1133.png" xoffset 0 yoffset 0 }
+tilefromtexture 1134 { file "tiles/1134.png" xoffset 0 yoffset 0 }
+tilefromtexture 1135 { file "tiles/1135.png" xoffset 0 yoffset 0 }
+tilefromtexture 1136 { file "tiles/1136.png" xoffset 0 yoffset 0 }
 tilefromtexture 1137 { file "tiles/1137.png" xoffset 0 yoffset 0 }
 tilefromtexture 1138 { file "tiles/1138.png" xoffset 0 yoffset 0 }
 tilefromtexture 1139 { file "tiles/1139.png" xoffset 0 yoffset 0 }
+tilefromtexture 1140 { file "tiles/1140.png" xoffset 0 yoffset 0 }
 tilefromtexture 1141 { file "tiles/1141.png" xoffset 0 yoffset 0 }
+tilefromtexture 1142 { file "tiles/1142.png" xoffset 0 yoffset 0 }
+tilefromtexture 1143 { file "tiles/1143.png" xoffset 0 yoffset 0 }
 tilefromtexture 1144 { file "tiles/1144.png" xoffset 0 yoffset 0 }
 tilefromtexture 1145 { file "tiles/1145.png" xoffset 1 yoffset 2 }
 animtilerange 1145 1154 4 2
@@ -733,21 +1131,52 @@ tilefromtexture 1153 { file "tiles/1153.png" xoffset 3 yoffset 1 }
 tilefromtexture 1154 { file "tiles/1154.png" xoffset 5 yoffset 0 }
 tilefromtexture 1155 { file "tiles/1155.png" xoffset 0 yoffset 0 }
 tilefromtexture 1156 { file "tiles/1156.png" xoffset 0 yoffset 0 }
+tilefromtexture 1157 { file "tiles/1157.png" xoffset 0 yoffset 0 }
 tilefromtexture 1158 { file "tiles/1158.png" xoffset -1 yoffset 7 }
+tilefromtexture 1159 { file "tiles/1159.png" xoffset 0 yoffset 0 }
 tilefromtexture 1160 { file "tiles/1160.png" xoffset 0 yoffset 0 }
 tilefromtexture 1161 { file "tiles/1161.png" xoffset 0 yoffset 0 }
 tilefromtexture 1162 { file "tiles/1162.png" xoffset 0 yoffset 0 }
 tilefromtexture 1163 { file "tiles/1163.png" xoffset 0 yoffset 0 }
+tilefromtexture 1164 { file "tiles/1164.png" xoffset 0 yoffset 0 }
+tilefromtexture 1165 { file "tiles/1165.png" xoffset 0 yoffset 0 }
+tilefromtexture 1166 { file "tiles/1166.png" xoffset 0 yoffset 0 }
+tilefromtexture 1167 { file "tiles/1167.png" xoffset 0 yoffset 0 }
+tilefromtexture 1168 { file "tiles/1168.png" xoffset 0 yoffset 0 }
+tilefromtexture 1169 { file "tiles/1169.png" xoffset 0 yoffset 0 }
+tilefromtexture 1170 { file "tiles/1170.png" xoffset 0 yoffset 0 }
+tilefromtexture 1171 { file "tiles/1171.png" xoffset 0 yoffset 0 }
+tilefromtexture 1172 { file "tiles/1172.png" xoffset 0 yoffset 0 }
 tilefromtexture 1173 { file "tiles/1173.png" xoffset 0 yoffset 0 }
+tilefromtexture 1174 { file "tiles/1174.png" xoffset 0 yoffset 0 }
+tilefromtexture 1175 { file "tiles/1175.png" xoffset 0 yoffset 0 }
+tilefromtexture 1176 { file "tiles/1176.png" xoffset 0 yoffset 0 }
+tilefromtexture 1177 { file "tiles/1177.png" xoffset 0 yoffset 0 }
+tilefromtexture 1178 { file "tiles/1178.png" xoffset 0 yoffset 0 }
+tilefromtexture 1179 { file "tiles/1179.png" xoffset 0 yoffset 0 }
 tilefromtexture 1180 { file "tiles/1180.png" xoffset 0 yoffset 0 }
 animtilerange 1180 1183 1 1
 tilefromtexture 1181 { file "tiles/1181.png" xoffset 0 yoffset 0 }
 tilefromtexture 1182 { file "tiles/1182.png" xoffset 0 yoffset 0 }
 tilefromtexture 1183 { file "tiles/1183.png" xoffset 0 yoffset 0 }
 tilefromtexture 1184 { file "tiles/1184.png" xoffset 0 yoffset 0 }
+tilefromtexture 1185 { file "tiles/1185.png" xoffset 0 yoffset 0 }
+tilefromtexture 1186 { file "tiles/1186.png" xoffset 0 yoffset 0 }
 tilefromtexture 1187 { file "tiles/1187.png" xoffset 0 yoffset 0 }
 tilefromtexture 1188 { file "tiles/1188.png" xoffset 0 yoffset 0 }
+tilefromtexture 1189 { file "tiles/1189.png" xoffset 0 yoffset 0 }
 tilefromtexture 1190 { file "tiles/1190.png" xoffset 0 yoffset 0 }
+tilefromtexture 1191 { file "tiles/1191.png" xoffset 0 yoffset 0 }
+tilefromtexture 1192 { file "tiles/1192.png" xoffset 0 yoffset 0 }
+tilefromtexture 1193 { file "tiles/1193.png" xoffset 0 yoffset 0 }
+tilefromtexture 1194 { file "tiles/1194.png" xoffset 0 yoffset 0 }
+tilefromtexture 1195 { file "tiles/1195.png" xoffset 0 yoffset 0 }
+tilefromtexture 1196 { file "tiles/1196.png" xoffset 0 yoffset 0 }
+tilefromtexture 1197 { file "tiles/1197.png" xoffset 0 yoffset 0 }
+tilefromtexture 1198 { file "tiles/1198.png" xoffset 0 yoffset 0 }
+tilefromtexture 1199 { file "tiles/1199.png" xoffset 0 yoffset 0 }
+tilefromtexture 1200 { file "tiles/1200.png" xoffset 0 yoffset 0 }
+tilefromtexture 1201 { file "tiles/1201.png" xoffset 0 yoffset 0 }
 tilefromtexture 1202 { file "tiles/1202.png" xoffset 0 yoffset 0 }
 animtilerange 1202 1203 6 2
 tilefromtexture 1203 { file "tiles/1203.png" xoffset 0 yoffset 0 }
@@ -787,9 +1216,17 @@ tilefromtexture 1233 { file "tiles/1233.png" xoffset 29 yoffset 4 }
 animtilerange 1233 1235 5 1
 tilefromtexture 1234 { file "tiles/1234.png" xoffset 0 yoffset 0 }
 tilefromtexture 1235 { file "tiles/1235.png" xoffset -22 yoffset -2 }
+tilefromtexture 1236 { file "tiles/1236.png" xoffset 0 yoffset 0 }
+tilefromtexture 1237 { file "tiles/1237.png" xoffset 0 yoffset 0 }
+tilefromtexture 1238 { file "tiles/1238.png" xoffset 0 yoffset 0 }
+tilefromtexture 1239 { file "tiles/1239.png" xoffset -1 yoffset 0 }
 tilefromtexture 1240 { file "tiles/1240.png" xoffset 0 yoffset 0 }
 tilefromtexture 1242 { file "tiles/1242.png" xoffset 0 yoffset 0 }
 tilefromtexture 1243 { file "tiles/1243.png" xoffset 1 yoffset 0 }
+tilefromtexture 1244 { file "tiles/1244.png" xoffset 0 yoffset 0 }
+animtilerange 1244 1246 5 2
+tilefromtexture 1245 { file "tiles/1245.png" xoffset 0 yoffset 0 }
+tilefromtexture 1246 { file "tiles/1246.png" xoffset 0 yoffset 0 }
 tilefromtexture 1247 { file "tiles/1247.png" xoffset -1 yoffset 0 }
 tilefromtexture 1248 { file "tiles/1248.png" xoffset 0 yoffset 0 }
 tilefromtexture 1249 { file "tiles/1249.png" xoffset 3 yoffset 0 }
@@ -804,6 +1241,7 @@ animtilerange 1256 1259 4 1
 tilefromtexture 1257 { file "tiles/1257.png" xoffset 0 yoffset 0 }
 tilefromtexture 1258 { file "tiles/1258.png" xoffset 0 yoffset 0 }
 tilefromtexture 1259 { file "tiles/1259.png" xoffset 0 yoffset 0 }
+tilefromtexture 1260 { file "tiles/1260.png" xoffset 0 yoffset 0 }
 tilefromtexture 1261 { file "tiles/1261.png" xoffset -1 yoffset 6 }
 tilefromtexture 1262 { file "tiles/1262.png" xoffset -6 yoffset -8 }
 tilefromtexture 1263 { file "tiles/1263.png" xoffset -6 yoffset -7 }
@@ -824,6 +1262,21 @@ tilefromtexture 1276 { file "tiles/1276.png" xoffset -1 yoffset 0 }
 tilefromtexture 1277 { file "tiles/1277.png" xoffset 0 yoffset 0 }
 tilefromtexture 1278 { file "tiles/1278.png" xoffset -1 yoffset -1 }
 tilefromtexture 1279 { file "tiles/1279.png" xoffset 0 yoffset 0 }
+tilefromtexture 1280 { file "tiles/1280.png" xoffset 0 yoffset 0 }
+animtilerange 1280 1288 3 1
+tilefromtexture 1281 { file "tiles/1281.png" xoffset 0 yoffset 0 }
+tilefromtexture 1282 { file "tiles/1282.png" xoffset 0 yoffset 0 }
+tilefromtexture 1283 { file "tiles/1283.png" xoffset 0 yoffset 0 }
+tilefromtexture 1284 { file "tiles/1284.png" xoffset 0 yoffset 0 }
+tilefromtexture 1285 { file "tiles/1285.png" xoffset 0 yoffset 0 }
+tilefromtexture 1286 { file "tiles/1286.png" xoffset 0 yoffset 0 }
+tilefromtexture 1287 { file "tiles/1287.png" xoffset 0 yoffset 0 }
+tilefromtexture 1288 { file "tiles/1288.png" xoffset 0 yoffset 0 }
+tilefromtexture 1289 { file "tiles/1289.png" xoffset 0 yoffset 0 }
+animtilerange 1289 1292 4 1
+tilefromtexture 1290 { file "tiles/1290.png" xoffset 0 yoffset 0 }
+tilefromtexture 1291 { file "tiles/1291.png" xoffset 0 yoffset 0 }
+tilefromtexture 1292 { file "tiles/1292.png" xoffset 0 yoffset 0 }
 tilefromtexture 1293 { file "tiles/1293.png" xoffset 0 yoffset 0 }
 tilefromtexture 1294 { file "tiles/1294.png" xoffset 0 yoffset 0 }
 tilefromtexture 1298 { file "tiles/1298.png" xoffset 0 yoffset 0 }
@@ -1145,6 +1598,15 @@ tilefromtexture 1666 { file "tiles/1666.png" xoffset 2 yoffset -17 }
 tilefromtexture 1667 { file "tiles/1667.png" xoffset -23 yoffset 0 }
 tilefromtexture 1668 { file "tiles/1668.png" xoffset 0 yoffset 20 }
 tilefromtexture 1669 { file "tiles/1669.png" xoffset 1 yoffset 0 }
+tilefromtexture 1671 { file "tiles/1671.png" xoffset 0 yoffset 1 }
+tilefromtexture 1672 { file "tiles/1672.png" xoffset 0 yoffset 1 }
+tilefromtexture 1673 { file "tiles/1673.png" xoffset 0 yoffset 0 }
+tilefromtexture 1674 { file "tiles/1674.png" xoffset 0 yoffset 1 }
+tilefromtexture 1675 { file "tiles/1675.png" xoffset 1 yoffset 2 }
+tilefromtexture 1676 { file "tiles/1676.png" xoffset 1 yoffset 1 }
+tilefromtexture 1677 { file "tiles/1677.png" xoffset 1 yoffset 1 }
+tilefromtexture 1678 { file "tiles/1678.png" xoffset 1 yoffset 0 }
+tilefromtexture 1679 { file "tiles/1679.png" xoffset 0 yoffset 1 }
 tilefromtexture 1680 { file "tiles/1680.png" xoffset 0 yoffset 0 }
 tilefromtexture 1681 { file "tiles/1681.png" xoffset 0 yoffset 0 }
 tilefromtexture 1682 { file "tiles/1682.png" xoffset 0 yoffset 0 }
@@ -1263,8 +1725,54 @@ tilefromtexture 1818 { file "tiles/1818.png" xoffset 0 yoffset 0 }
 tilefromtexture 1819 { file "tiles/1819.png" xoffset 0 yoffset 0 }
 tilefromtexture 1820 { file "tiles/1820.png" xoffset -3 yoffset 1 }
 tilefromtexture 1821 { file "tiles/1821.png" xoffset 0 yoffset 0 }
+tilefromtexture 1822 { file "tiles/1822.png" xoffset -4 yoffset 1 }
+tilefromtexture 1823 { file "tiles/1823.png" xoffset -5 yoffset 2 }
+tilefromtexture 1824 { file "tiles/1824.png" xoffset -9 yoffset 8 }
+tilefromtexture 1825 { file "tiles/1825.png" xoffset -1 yoffset -4 }
+tilefromtexture 1826 { file "tiles/1826.png" xoffset -3 yoffset -2 }
+tilefromtexture 1827 { file "tiles/1827.png" xoffset 1 yoffset -1 }
+tilefromtexture 1828 { file "tiles/1828.png" xoffset -4 yoffset -3 }
+tilefromtexture 1829 { file "tiles/1829.png" xoffset -9 yoffset -1 }
+tilefromtexture 1830 { file "tiles/1830.png" xoffset 3 yoffset -6 }
+tilefromtexture 1831 { file "tiles/1831.png" xoffset -3 yoffset -3 }
+tilefromtexture 1832 { file "tiles/1832.png" xoffset 4 yoffset -25 }
+tilefromtexture 1833 { file "tiles/1833.png" xoffset 4 yoffset -24 }
+tilefromtexture 1834 { file "tiles/1834.png" xoffset -5 yoffset -29 }
+tilefromtexture 1835 { file "tiles/1835.png" xoffset 0 yoffset -38 }
+tilefromtexture 1836 { file "tiles/1836.png" xoffset 3 yoffset -38 }
+tilefromtexture 1837 { file "tiles/1837.png" xoffset 2 yoffset -66 }
+tilefromtexture 1838 { file "tiles/1838.png" xoffset -4 yoffset -66 }
+tilefromtexture 1839 { file "tiles/1839.png" xoffset 2 yoffset -44 }
+tilefromtexture 1840 { file "tiles/1840.png" xoffset 4 yoffset -79 }
+tilefromtexture 1841 { file "tiles/1841.png" xoffset -4 yoffset -51 }
+tilefromtexture 1842 { file "tiles/1842.png" xoffset 1 yoffset -81 }
+tilefromtexture 1843 { file "tiles/1843.png" xoffset -6 yoffset -86 }
+tilefromtexture 1844 { file "tiles/1844.png" xoffset 1 yoffset -48 }
+tilefromtexture 1845 { file "tiles/1845.png" xoffset 1 yoffset -81 }
+tilefromtexture 1846 { file "tiles/1846.png" xoffset -1 yoffset -75 }
+tilefromtexture 1847 { file "tiles/1847.png" xoffset 0 yoffset -65 }
+tilefromtexture 1848 { file "tiles/1848.png" xoffset -4 yoffset -80 }
+tilefromtexture 1849 { file "tiles/1849.png" xoffset -1 yoffset -47 }
+tilefromtexture 1850 { file "tiles/1850.png" xoffset 9 yoffset -66 }
+tilefromtexture 1851 { file "tiles/1851.png" xoffset -1 yoffset -78 }
+tilefromtexture 1852 { file "tiles/1852.png" xoffset -7 yoffset -48 }
+tilefromtexture 1853 { file "tiles/1853.png" xoffset -2 yoffset -61 }
+tilefromtexture 1854 { file "tiles/1854.png" xoffset 4 yoffset -47 }
+tilefromtexture 1855 { file "tiles/1855.png" xoffset 5 yoffset -63 }
+tilefromtexture 1856 { file "tiles/1856.png" xoffset 4 yoffset -56 }
+tilefromtexture 1857 { file "tiles/1857.png" xoffset 2 yoffset 3 }
+tilefromtexture 1858 { file "tiles/1858.png" xoffset -4 yoffset -11 }
+tilefromtexture 1859 { file "tiles/1859.png" xoffset 1 yoffset -77 }
 tilefromtexture 1860 { file "tiles/1860.png" xoffset -1 yoffset -15 }
 tilefromtexture 1861 { file "tiles/1861.png" xoffset 1 yoffset 3 }
+tilefromtexture 1862 { file "tiles/1862.png" xoffset 0 yoffset 0 }
+tilefromtexture 1863 { file "tiles/1863.png" xoffset 0 yoffset 0 }
+tilefromtexture 1864 { file "tiles/1864.png" xoffset 0 yoffset 0 }
+tilefromtexture 1865 { file "tiles/1865.png" xoffset 0 yoffset 0 }
+tilefromtexture 1866 { file "tiles/1866.png" xoffset 0 yoffset -1 }
+tilefromtexture 1867 { file "tiles/1867.png" xoffset -1 yoffset 0 }
+tilefromtexture 1868 { file "tiles/1868.png" xoffset 0 yoffset 0 }
+tilefromtexture 1869 { file "tiles/1869.png" xoffset 0 yoffset 0 }
 tilefromtexture 1880 { file "tiles/1880.png" xoffset 1 yoffset 7 }
 animtilerange 1880 1886 3 2
 tilefromtexture 1881 { file "tiles/1881.png" xoffset 2 yoffset 4 }
@@ -1293,6 +1801,7 @@ tilefromtexture 1906 { file "tiles/1906.png" xoffset 0 yoffset 0 }
 tilefromtexture 1907 { file "tiles/1907.png" xoffset 0 yoffset 0 }
 tilefromtexture 1908 { file "tiles/1908.png" xoffset 1 yoffset 1 }
 tilefromtexture 1909 { file "tiles/1909.png" xoffset 0 yoffset 0 }
+tilefromtexture 1910 { file "tiles/1910.png" xoffset 1 yoffset 0 }
 tilefromtexture 1912 { file "tiles/1912.png" xoffset 0 yoffset 0 }
 tilefromtexture 1913 { file "tiles/1913.png" xoffset 0 yoffset 0 }
 tilefromtexture 1914 { file "tiles/1914.png" xoffset 0 yoffset 0 }
@@ -1435,6 +1944,7 @@ tilefromtexture 2057 { file "tiles/2057.png" xoffset 0 yoffset 0 }
 tilefromtexture 2058 { file "tiles/2058.png" xoffset 0 yoffset 0 }
 tilefromtexture 2059 { file "tiles/2059.png" xoffset 0 yoffset 0 }
 tilefromtexture 2060 { file "tiles/2060.png" xoffset 0 yoffset 0 }
+tilefromtexture 2061 { file "tiles/2061.png" xoffset 0 yoffset 0 }
 tilefromtexture 2062 { file "tiles/2062.png" xoffset 0 yoffset 0 }
 tilefromtexture 2063 { file "tiles/2063.png" xoffset 0 yoffset 0 }
 tilefromtexture 2064 { file "tiles/2064.png" xoffset 0 yoffset 0 }
@@ -1527,6 +2037,7 @@ tilefromtexture 2151 { file "tiles/2151.png" xoffset -10 yoffset 0 }
 tilefromtexture 2155 { file "tiles/2155.png" xoffset 11 yoffset 0 }
 tilefromtexture 2156 { file "tiles/2156.png" xoffset 4 yoffset 0 }
 tilefromtexture 2160 { file "tiles/2160.png" xoffset 11 yoffset 0 }
+tilefromtexture 2161 { file "tiles/2161.png" xoffset 4 yoffset 0 }
 tilefromtexture 2165 { file "tiles/2165.png" xoffset -3 yoffset 0 }
 tilefromtexture 2166 { file "tiles/2166.png" xoffset 1 yoffset 0 }
 tilefromtexture 2167 { file "tiles/2167.png" xoffset 0 yoffset 0 }
@@ -1637,6 +2148,14 @@ tilefromtexture 2296 { file "tiles/2296.png" xoffset -1 yoffset -1 }
 tilefromtexture 2297 { file "tiles/2297.png" xoffset -6 yoffset 0 }
 tilefromtexture 2299 { file "tiles/2299.png" xoffset 0 yoffset 0 }
 tilefromtexture 2300 { file "tiles/2300.png" xoffset 0 yoffset 0 }
+tilefromtexture 2301 { file "tiles/2301.png" xoffset 0 yoffset 0 }
+tilefromtexture 2302 { file "tiles/2302.png" xoffset 2 yoffset -1 }
+tilefromtexture 2303 { file "tiles/2303.png" xoffset -1 yoffset 0 }
+tilefromtexture 2304 { file "tiles/2304.png" xoffset -1 yoffset 0 }
+tilefromtexture 2305 { file "tiles/2305.png" xoffset 1 yoffset -2 }
+tilefromtexture 2306 { file "tiles/2306.png" xoffset 1 yoffset -2 }
+tilefromtexture 2307 { file "tiles/2307.png" xoffset 2 yoffset -2 }
+tilefromtexture 2308 { file "tiles/2308.png" xoffset -1 yoffset -4 }
 tilefromtexture 2310 { file "tiles/2310.png" xoffset 1 yoffset 33 }
 animtilerange 2310 2322 4 2
 tilefromtexture 2311 { file "tiles/2311.png" xoffset 1 yoffset 35 }
@@ -1802,6 +2321,9 @@ tilefromtexture 2496 { file "tiles/2496.png" xoffset 1 yoffset 0 }
 tilefromtexture 2497 { file "tiles/2497.png" xoffset 0 yoffset 22 }
 tilefromtexture 2498 { file "tiles/2498.png" xoffset 0 yoffset 10 }
 tilefromtexture 2499 { file "tiles/2499.png" xoffset 0 yoffset 0 }
+// Hide the Atomic Edition badges in the intro and menus.
+tilefromtexture 2502 { file "tiles/2502.png" xoffset 0 yoffset 0 }
+tilefromtexture 2503 { file "tiles/2503.png" xoffset 0 yoffset 0 }
 tilefromtexture 2510 { file "tiles/2510.png" xoffset 0 yoffset 0 }
 tilefromtexture 2511 { file "tiles/2511.png" xoffset 0 yoffset 0 }
 tilefromtexture 2521 { file "tiles/2521.png" xoffset -81 yoffset -75 }
@@ -2005,6 +2527,9 @@ tilefromtexture 2779 { file "tiles/2779.png" xoffset 0 yoffset 0 }
 tilefromtexture 2780 { file "tiles/2780.png" xoffset 5 yoffset 0 }
 tilefromtexture 2781 { file "tiles/2781.png" xoffset -4 yoffset 0 }
 tilefromtexture 2782 { file "tiles/2782.png" xoffset 2 yoffset 0 }
+tilefromtexture 2785 { file "tiles/2785.png" xoffset -7 yoffset 0 }
+tilefromtexture 2786 { file "tiles/2786.png" xoffset 5 yoffset 0 }
+tilefromtexture 2787 { file "tiles/2787.png" xoffset 2 yoffset 0 }
 tilefromtexture 2790 { file "tiles/2790.png" xoffset 1 yoffset 0 }
 tilefromtexture 2791 { file "tiles/2791.png" xoffset 9 yoffset 0 }
 tilefromtexture 2792 { file "tiles/2792.png" xoffset 3 yoffset 0 }
@@ -2513,12 +3038,49 @@ tilefromtexture 3371 { file "tiles/3371.png" xoffset 1 yoffset 1 }
 tilefromtexture 3372 { file "tiles/3372.png" xoffset 1 yoffset 0 }
 tilefromtexture 3373 { file "tiles/3373.png" xoffset 0 yoffset 0 }
 tilefromtexture 3374 { file "tiles/3374.png" xoffset 0 yoffset 0 }
+tilefromtexture 3375 { file "tiles/3375.png" xoffset 0 yoffset 0 }
+animtilerange 3375 3378 4 2
+tilefromtexture 3376 { file "tiles/3376.png" xoffset 0 yoffset 0 }
+tilefromtexture 3377 { file "tiles/3377.png" xoffset 0 yoffset 0 }
+tilefromtexture 3378 { file "tiles/3378.png" xoffset 0 yoffset 0 }
+tilefromtexture 3380 { file "tiles/3380.png" xoffset 0 yoffset 0 }
+animtilerange 3380 3383 6 2
+tilefromtexture 3381 { file "tiles/3381.png" xoffset 0 yoffset 0 }
+tilefromtexture 3382 { file "tiles/3382.png" xoffset 0 yoffset 0 }
+tilefromtexture 3383 { file "tiles/3383.png" xoffset 0 yoffset 0 }
+tilefromtexture 3384 { file "tiles/3384.png" xoffset 0 yoffset 0 }
+tilefromtexture 3385 { file "tiles/3385.png" xoffset 0 yoffset 0 }
+tilefromtexture 3386 { file "tiles/3386.png" xoffset 0 yoffset 0 }
+tilefromtexture 3387 { file "tiles/3387.png" xoffset 0 yoffset 0 }
+tilefromtexture 3390 { file "tiles/3390.png" xoffset 0 yoffset 0 }
+tilefromtexture 3391 { file "tiles/3391.png" xoffset 0 yoffset 0 }
+tilefromtexture 3392 { file "tiles/3392.png" xoffset 0 yoffset 0 }
 tilefromtexture 3394 { file "tiles/3394.png" xoffset 0 yoffset 0 }
+tilefromtexture 3395 { file "tiles/3395.png" xoffset 0 yoffset 0 }
+tilefromtexture 3396 { file "tiles/3396.png" xoffset 0 yoffset 0 }
+tilefromtexture 3397 { file "tiles/3397.png" xoffset 0 yoffset 0 }
+tilefromtexture 3398 { file "tiles/3398.png" xoffset 0 yoffset 0 }
+tilefromtexture 3399 { file "tiles/3399.png" xoffset 0 yoffset 0 }
 tilefromtexture 3400 { file "tiles/3400.png" xoffset 0 yoffset 1 }
+tilefromtexture 3401 { file "tiles/3401.png" xoffset 0 yoffset 0 }
+tilefromtexture 3402 { file "tiles/3402.png" xoffset 0 yoffset 0 }
+tilefromtexture 3403 { file "tiles/3403.png" xoffset 0 yoffset 0 }
+tilefromtexture 3404 { file "tiles/3404.png" xoffset 0 yoffset 0 }
+tilefromtexture 3405 { file "tiles/3405.png" xoffset 0 yoffset 0 }
+tilefromtexture 3406 { file "tiles/3406.png" xoffset 0 yoffset 0 }
 tilefromtexture 3407 { file "tiles/3407.png" xoffset 0 yoffset 0 }
 tilefromtexture 3408 { file "tiles/3408.png" xoffset 0 yoffset 0 }
 tilefromtexture 3409 { file "tiles/3409.png" xoffset 0 yoffset 0 }
+tilefromtexture 3410 { file "tiles/3410.png" xoffset 0 yoffset 0 }
+tilefromtexture 3411 { file "tiles/3411.png" xoffset 0 yoffset 0 }
+tilefromtexture 3412 { file "tiles/3412.png" xoffset 0 yoffset 0 }
+tilefromtexture 3413 { file "tiles/3413.png" xoffset 0 yoffset 0 }
+tilefromtexture 3414 { file "tiles/3414.png" xoffset 0 yoffset 0 }
+tilefromtexture 3415 { file "tiles/3415.png" xoffset 0 yoffset 0 }
 tilefromtexture 3416 { file "tiles/3416.png" xoffset 0 yoffset 0 }
+tilefromtexture 3417 { file "tiles/3417.png" xoffset 0 yoffset 0 }
+tilefromtexture 3418 { file "tiles/3418.png" xoffset 0 yoffset 0 }
+tilefromtexture 3419 { file "tiles/3419.png" xoffset 0 yoffset 0 }
 tilefromtexture 3420 { file "tiles/3420.png" xoffset 0 yoffset 0 }
 animtilerange 3420 3423 4 2
 tilefromtexture 3421 { file "tiles/3421.png" xoffset 0 yoffset 0 }
@@ -2530,6 +3092,7 @@ tilefromtexture 3425 { file "tiles/3425.png" xoffset 0 yoffset 0 }
 tilefromtexture 3426 { file "tiles/3426.png" xoffset 0 yoffset 0 }
 tilefromtexture 3427 { file "tiles/3427.png" xoffset 0 yoffset 0 }
 tilefromtexture 3428 { file "tiles/3428.png" xoffset 0 yoffset 0 }
+tilefromtexture 3429 { file "tiles/3429.png" xoffset 0 yoffset 0 }
 tilefromtexture 3430 { file "tiles/3430.png" xoffset 0 yoffset 0 }
 animtilerange 3430 3434 4 2
 tilefromtexture 3431 { file "tiles/3431.png" xoffset 0 yoffset 0 }
@@ -2546,10 +3109,33 @@ tilefromtexture 3441 { file "tiles/3441.png" xoffset 0 yoffset 0 }
 tilefromtexture 3442 { file "tiles/3442.png" xoffset 0 yoffset 0 }
 tilefromtexture 3443 { file "tiles/3443.png" xoffset 0 yoffset 0 }
 tilefromtexture 3444 { file "tiles/3444.png" xoffset 0 yoffset 0 }
+tilefromtexture 3446 { file "tiles/3446.png" xoffset 0 yoffset 0 }
+animtilerange 3446 3449 4 2
+tilefromtexture 3447 { file "tiles/3447.png" xoffset 0 yoffset 0 }
+animtilerange 3447 3449 4 2
+tilefromtexture 3448 { file "tiles/3448.png" xoffset 0 yoffset 0 }
+tilefromtexture 3449 { file "tiles/3449.png" xoffset 0 yoffset 0 }
 tilefromtexture 3450 { file "tiles/3450.png" xoffset 0 yoffset 0 }
+tilefromtexture 3451 { file "tiles/3451.png" xoffset 0 yoffset 0 }
+tilefromtexture 3452 { file "tiles/3452.png" xoffset 0 yoffset 0 }
+tilefromtexture 3453 { file "tiles/3453.png" xoffset 0 yoffset 0 }
+tilefromtexture 3454 { file "tiles/3454.png" xoffset 0 yoffset 0 }
+tilefromtexture 3455 { file "tiles/3455.png" xoffset 0 yoffset 0 }
+tilefromtexture 3459 { file "tiles/3459.png" xoffset 0 yoffset 0 }
+tilefromtexture 3460 { file "tiles/3460.png" xoffset 0 yoffset 0 }
+tilefromtexture 3461 { file "tiles/3461.png" xoffset 0 yoffset 0 }
 tilefromtexture 3462 { file "tiles/3462.png" xoffset 2 yoffset 0 }
+tilefromtexture 3463 { file "tiles/3463.png" xoffset 0 yoffset 2 }
+tilefromtexture 3464 { file "tiles/3464.png" xoffset 0 yoffset 0 }
+tilefromtexture 3465 { file "tiles/3465.png" xoffset 0 yoffset 0 }
+tilefromtexture 3466 { file "tiles/3466.png" xoffset 0 yoffset 0 }
 tilefromtexture 3467 { file "tiles/3467.png" xoffset 0 yoffset 0 }
+tilefromtexture 3468 { file "tiles/3468.png" xoffset 0 yoffset 0 }
+tilefromtexture 3469 { file "tiles/3469.png" xoffset 0 yoffset 0 }
 tilefromtexture 3470 { file "tiles/3470.png" xoffset 0 yoffset 0 }
+tilefromtexture 3471 { file "tiles/3471.png" xoffset 0 yoffset 0 }
+tilefromtexture 3472 { file "tiles/3472.png" xoffset 0 yoffset 0 }
+tilefromtexture 3473 { file "tiles/3473.png" xoffset 0 yoffset 0 }
 tilefromtexture 3474 { file "tiles/3474.png" xoffset 0 yoffset 0 }
 tilefromtexture 3475 { file "tiles/3475.png" xoffset 0 yoffset 0 }
 animtilerange 3475 3477 5 1
@@ -2569,7 +3155,20 @@ tilefromtexture 3487 { file "tiles/3487.png" xoffset 0 yoffset 0 }
 tilefromtexture 3488 { file "tiles/3488.png" xoffset 0 yoffset 0 }
 tilefromtexture 3489 { file "tiles/3489.png" xoffset 0 yoffset 1 }
 tilefromtexture 3490 { file "tiles/3490.png" xoffset 0 yoffset 0 }
+tilefromtexture 3491 { file "tiles/3491.png" xoffset 0 yoffset 0 }
+tilefromtexture 3492 { file "tiles/3492.png" xoffset 0 yoffset 0 }
+tilefromtexture 3493 { file "tiles/3493.png" xoffset 0 yoffset 8 }
+animtilerange 3493 3495 5 1
+tilefromtexture 3494 { file "tiles/3494.png" xoffset 0 yoffset 8 }
+tilefromtexture 3495 { file "tiles/3495.png" xoffset 0 yoffset 8 }
+tilefromtexture 3496 { file "tiles/3496.png" xoffset 0 yoffset 0 }
+tilefromtexture 3497 { file "tiles/3497.png" xoffset 0 yoffset 0 }
 tilefromtexture 3498 { file "tiles/3498.png" xoffset 0 yoffset 0 }
+tilefromtexture 3499 { file "tiles/3499.png" xoffset -2 yoffset 0 }
+tilefromtexture 3500 { file "tiles/3500.png" xoffset 0 yoffset 0 }
+animtilerange 3500 3501 6 1
+tilefromtexture 3501 { file "tiles/3501.png" xoffset 0 yoffset 0 }
+tilefromtexture 3502 { file "tiles/3502.png" xoffset 0 yoffset 0 }
 tilefromtexture 3503 { file "tiles/3503.png" xoffset 0 yoffset 0 }
 animtilerange 3503 3511 4 1
 tilefromtexture 3504 { file "tiles/3504.png" xoffset 0 yoffset 0 }
@@ -2584,6 +3183,9 @@ tilefromtexture 3513 { file "tiles/3513.png" xoffset -2 yoffset 0 }
 animtilerange 3513 3514 5 1
 tilefromtexture 3514 { file "tiles/3514.png" xoffset 0 yoffset -1 }
 tilefromtexture 3515 { file "tiles/3515.png" xoffset 0 yoffset 0 }
+tilefromtexture 3516 { file "tiles/3516.png" xoffset 0 yoffset 0 }
+tilefromtexture 3517 { file "tiles/3517.png" xoffset 0 yoffset 0 }
+tilefromtexture 3518 { file "tiles/3518.png" xoffset 0 yoffset 0 }
 tilefromtexture 3519 { file "tiles/3519.png" xoffset 1 yoffset 2 }
 tilefromtexture 3520 { file "tiles/3520.png" xoffset -10 yoffset 0 }
 tilefromtexture 3521 { file "tiles/3521.png" xoffset -9 yoffset -2 }
@@ -2609,11 +3211,21 @@ tilefromtexture 3540 { file "tiles/3540.png" xoffset 0 yoffset 0 }
 animtilerange 3540 3542 4 2
 tilefromtexture 3541 { file "tiles/3541.png" xoffset 0 yoffset 0 }
 tilefromtexture 3542 { file "tiles/3542.png" xoffset 0 yoffset 0 }
+tilefromtexture 3543 { file "tiles/3543.png" xoffset -13 yoffset 7 }
+animtilerange 3543 3548 4 2
+tilefromtexture 3544 { file "tiles/3544.png" xoffset 12 yoffset -13 }
+tilefromtexture 3545 { file "tiles/3545.png" xoffset -11 yoffset -9 }
+tilefromtexture 3546 { file "tiles/3546.png" xoffset -7 yoffset -3 }
+tilefromtexture 3547 { file "tiles/3547.png" xoffset -4 yoffset 2 }
+tilefromtexture 3548 { file "tiles/3548.png" xoffset -3 yoffset -9 }
 tilefromtexture 3549 { file "tiles/3549.png" xoffset 24 yoffset -18 }
 tilefromtexture 3550 { file "tiles/3550.png" xoffset 4 yoffset -13 }
 animtilerange 3550 3552 4 2
 tilefromtexture 3551 { file "tiles/3551.png" xoffset 2 yoffset -16 }
 tilefromtexture 3552 { file "tiles/3552.png" xoffset 3 yoffset -15 }
+tilefromtexture 3553 { file "tiles/3553.png" xoffset 2 yoffset -17 }
+tilefromtexture 3554 { file "tiles/3554.png" xoffset 4 yoffset -16 }
+tilefromtexture 3555 { file "tiles/3555.png" xoffset 4 yoffset -13 }
 tilefromtexture 3556 { file "tiles/3556.png" xoffset 0 yoffset 0 }
 tilefromtexture 3557 { file "tiles/3557.png" xoffset 2 yoffset 0 }
 tilefromtexture 3558 { file "tiles/3558.png" xoffset 9 yoffset 0 }
@@ -2622,8 +3234,18 @@ tilefromtexture 3560 { file "tiles/3560.png" xoffset 0 yoffset 0 }
 animtilerange 3560 3562 4 2
 tilefromtexture 3561 { file "tiles/3561.png" xoffset 0 yoffset 0 }
 tilefromtexture 3562 { file "tiles/3562.png" xoffset 0 yoffset 0 }
+tilefromtexture 3563 { file "tiles/3563.png" xoffset 0 yoffset 0 }
+animtilerange 3563 3565 4 2
+tilefromtexture 3564 { file "tiles/3564.png" xoffset 0 yoffset 0 }
+tilefromtexture 3565 { file "tiles/3565.png" xoffset 0 yoffset 0 }
+tilefromtexture 3566 { file "tiles/3566.png" xoffset 1 yoffset 3 }
 tilefromtexture 3567 { file "tiles/3567.png" xoffset 0 yoffset 1 }
+tilefromtexture 3568 { file "tiles/3568.png" xoffset 2 yoffset -2 }
+tilefromtexture 3569 { file "tiles/3569.png" xoffset 0 yoffset 0 }
+tilefromtexture 3570 { file "tiles/3570.png" xoffset 0 yoffset 0 }
+tilefromtexture 3571 { file "tiles/3571.png" xoffset 0 yoffset 0 }
 tilefromtexture 3572 { file "tiles/3572.png" xoffset 0 yoffset 0 }
+tilefromtexture 3573 { file "tiles/3573.png" xoffset 0 yoffset 0 }
 tilefromtexture 3574 { file "tiles/3574.png" xoffset 0 yoffset 0 }
 tilefromtexture 3575 { file "tiles/3575.png" xoffset 0 yoffset 0 }
 tilefromtexture 3576 { file "tiles/3576.png" xoffset 0 yoffset -3 }
@@ -2642,6 +3264,7 @@ tilefromtexture 3588 { file "tiles/3588.png" xoffset 1 yoffset 0 }
 tilefromtexture 3589 { file "tiles/3589.png" xoffset 0 yoffset 0 }
 tilefromtexture 3590 { file "tiles/3590.png" xoffset 0 yoffset 0 }
 tilefromtexture 3591 { file "tiles/3591.png" xoffset 0 yoffset 0 }
+tilefromtexture 3592 { file "tiles/3592.png" xoffset 0 yoffset 0 }
 tilefromtexture 3593 { file "tiles/3593.png" xoffset 0 yoffset 0 }
 animtilerange 3593 3595 5 1
 tilefromtexture 3594 { file "tiles/3594.png" xoffset 0 yoffset 0 }
@@ -2659,30 +3282,73 @@ tilefromtexture 3605 { file "tiles/3605.png" xoffset 0 yoffset 0 }
 tilefromtexture 3606 { file "tiles/3606.png" xoffset 0 yoffset 0 }
 tilefromtexture 3607 { file "tiles/3607.png" xoffset 2 yoffset 0 }
 tilefromtexture 3608 { file "tiles/3608.png" xoffset 1 yoffset -1 }
+tilefromtexture 3609 { file "tiles/3609.png" xoffset 2 yoffset 1 }
+animtilerange 3609 3612 5 1
+tilefromtexture 3610 { file "tiles/3610.png" xoffset 6 yoffset 2 }
+animtilerange 3610 3610 5 3
+tilefromtexture 3611 { file "tiles/3611.png" xoffset 4 yoffset 1 }
+tilefromtexture 3612 { file "tiles/3612.png" xoffset 2 yoffset -8 }
+tilefromtexture 3613 { file "tiles/3613.png" xoffset 0 yoffset 0 }
 tilefromtexture 3614 { file "tiles/3614.png" xoffset 0 yoffset 0 }
 animtilerange 3614 3617 4 2
 tilefromtexture 3615 { file "tiles/3615.png" xoffset 0 yoffset 0 }
 tilefromtexture 3616 { file "tiles/3616.png" xoffset 0 yoffset 0 }
 tilefromtexture 3617 { file "tiles/3617.png" xoffset 0 yoffset 0 }
 tilefromtexture 3618 { file "tiles/3618.png" xoffset 2 yoffset 0 }
+tilefromtexture 3619 { file "tiles/3619.png" xoffset 0 yoffset 0 }
 tilefromtexture 3620 { file "tiles/3620.png" xoffset 0 yoffset 0 }
 animtilerange 3620 3624 4 2
 tilefromtexture 3621 { file "tiles/3621.png" xoffset 0 yoffset 0 }
 tilefromtexture 3622 { file "tiles/3622.png" xoffset 0 yoffset 0 }
 tilefromtexture 3623 { file "tiles/3623.png" xoffset 0 yoffset 0 }
 tilefromtexture 3624 { file "tiles/3624.png" xoffset 0 yoffset 0 }
+tilefromtexture 3625 { file "tiles/3625.png" xoffset 0 yoffset 0 }
+tilefromtexture 3626 { file "tiles/3626.png" xoffset 1 yoffset 1 }
+tilefromtexture 3627 { file "tiles/3627.png" xoffset -18 yoffset 0 }
+animtilerange 3627 3629 5 2
+tilefromtexture 3628 { file "tiles/3628.png" xoffset -6 yoffset 3 }
+tilefromtexture 3629 { file "tiles/3629.png" xoffset 0 yoffset 0 }
+tilefromtexture 3630 { file "tiles/3630.png" xoffset -19 yoffset 16 }
+tilefromtexture 3631 { file "tiles/3631.png" xoffset 0 yoffset 0 }
+tilefromtexture 3632 { file "tiles/3632.png" xoffset 2 yoffset -5 }
+tilefromtexture 3633 { file "tiles/3633.png" xoffset 0 yoffset 0 }
 tilefromtexture 3634 { file "tiles/3634.png" xoffset 0 yoffset 0 }
 tilefromtexture 3635 { file "tiles/3635.png" xoffset 0 yoffset 0 }
 tilefromtexture 3636 { file "tiles/3636.png" xoffset 0 yoffset 0 }
+tilefromtexture 3637 { file "tiles/3637.png" xoffset 0 yoffset 0 }
+tilefromtexture 3638 { file "tiles/3638.png" xoffset 4 yoffset 12 }
+tilefromtexture 3639 { file "tiles/3639.png" xoffset 0 yoffset 0 }
+tilefromtexture 3640 { file "tiles/3640.png" xoffset -1 yoffset -4 }
+animtilerange 3640 3642 4 2
+tilefromtexture 3641 { file "tiles/3641.png" xoffset -1 yoffset -4 }
+tilefromtexture 3642 { file "tiles/3642.png" xoffset -1 yoffset -4 }
 tilefromtexture 3644 { file "tiles/3644.png" xoffset -1 yoffset -4 }
+tilefromtexture 3645 { file "tiles/3645.png" xoffset 0 yoffset 0 }
+tilefromtexture 3646 { file "tiles/3646.png" xoffset 0 yoffset 0 }
+animtilerange 3646 3648 4 2
+tilefromtexture 3647 { file "tiles/3647.png" xoffset 0 yoffset 0 }
+tilefromtexture 3648 { file "tiles/3648.png" xoffset 0 yoffset 0 }
+tilefromtexture 3649 { file "tiles/3649.png" xoffset 1 yoffset 1 }
+tilefromtexture 3650 { file "tiles/3650.png" xoffset 0 yoffset 0 }
+tilefromtexture 3651 { file "tiles/3651.png" xoffset 0 yoffset 0 }
+tilefromtexture 3652 { file "tiles/3652.png" xoffset 0 yoffset 0 }
+tilefromtexture 3653 { file "tiles/3653.png" xoffset 8 yoffset 6 }
 tilefromtexture 3654 { file "tiles/3654.png" xoffset 3 yoffset 2 }
+tilefromtexture 3655 { file "tiles/3655.png" xoffset -34 yoffset 2 }
+tilefromtexture 3656 { file "tiles/3656.png" xoffset 7 yoffset 6 }
 tilefromtexture 3657 { file "tiles/3657.png" xoffset -36 yoffset 1 }
+tilefromtexture 3658 { file "tiles/3658.png" xoffset -1 yoffset 0 }
+tilefromtexture 3659 { file "tiles/3659.png" xoffset 0 yoffset 0 }
 tilefromtexture 3660 { file "tiles/3660.png" xoffset 0 yoffset 0 }
 animtilerange 3660 3663 4 2
 tilefromtexture 3661 { file "tiles/3661.png" xoffset 0 yoffset 0 }
 tilefromtexture 3662 { file "tiles/3662.png" xoffset 0 yoffset 0 }
 tilefromtexture 3663 { file "tiles/3663.png" xoffset 0 yoffset 0 }
 tilefromtexture 3665 { file "tiles/3665.png" xoffset 0 yoffset 0 }
+tilefromtexture 3666 { file "tiles/3666.png" xoffset 0 yoffset 0 }
+tilefromtexture 3667 { file "tiles/3667.png" xoffset 0 yoffset 0 }
+tilefromtexture 3668 { file "tiles/3668.png" xoffset 0 yoffset 0 }
+tilefromtexture 3669 { file "tiles/3669.png" xoffset 0 yoffset 0 }
 tilefromtexture 3670 { file "tiles/3670.png" xoffset 0 yoffset 0 }
 animtilerange 3670 3681 3 2
 tilefromtexture 3671 { file "tiles/3671.png" xoffset 0 yoffset 0 }
@@ -2697,8 +3363,22 @@ tilefromtexture 3679 { file "tiles/3679.png" xoffset 0 yoffset 0 }
 tilefromtexture 3680 { file "tiles/3680.png" xoffset 0 yoffset 0 }
 tilefromtexture 3681 { file "tiles/3681.png" xoffset 0 yoffset 0 }
 tilefromtexture 3682 { file "tiles/3682.png" xoffset 0 yoffset 0 }
+tilefromtexture 3683 { file "tiles/3683.png" xoffset -5 yoffset 3 }
+tilefromtexture 3684 { file "tiles/3684.png" xoffset -1 yoffset -3 }
+tilefromtexture 3685 { file "tiles/3685.png" xoffset -5 yoffset -12 }
+tilefromtexture 3686 { file "tiles/3686.png" xoffset -4 yoffset -1 }
+tilefromtexture 3687 { file "tiles/3687.png" xoffset 50 yoffset -4 }
+tilefromtexture 3688 { file "tiles/3688.png" xoffset 3 yoffset 2 }
 tilefromtexture 3689 { file "tiles/3689.png" xoffset -9 yoffset 4 }
+tilefromtexture 3690 { file "tiles/3690.png" xoffset 0 yoffset 0 }
+animtilerange 3690 3692 4 2
+tilefromtexture 3691 { file "tiles/3691.png" xoffset 0 yoffset 0 }
+tilefromtexture 3692 { file "tiles/3692.png" xoffset 0 yoffset 0 }
+tilefromtexture 3694 { file "tiles/3694.png" xoffset 0 yoffset 0 }
+tilefromtexture 3695 { file "tiles/3695.png" xoffset 0 yoffset 0 }
 tilefromtexture 3696 { file "tiles/3696.png" xoffset 0 yoffset -2 }
+tilefromtexture 3697 { file "tiles/3697.png" xoffset 2 yoffset 6 }
+tilefromtexture 3698 { file "tiles/3698.png" xoffset 0 yoffset 0 }
 tilefromtexture 3699 { file "tiles/3699.png" xoffset 0 yoffset 0 }
 tilefromtexture 3700 { file "tiles/3700.png" xoffset -1 yoffset 23 }
 animtilerange 3700 3713 3 2
@@ -2716,7 +3396,31 @@ tilefromtexture 3711 { file "tiles/3711.png" xoffset -1 yoffset 21 }
 tilefromtexture 3712 { file "tiles/3712.png" xoffset -1 yoffset 23 }
 tilefromtexture 3713 { file "tiles/3713.png" xoffset -1 yoffset 16 }
 tilefromtexture 3714 { file "tiles/3714.png" xoffset 0 yoffset 0 }
+tilefromtexture 3715 { file "tiles/3715.png" xoffset 0 yoffset 0 }
+tilefromtexture 3716 { file "tiles/3716.png" xoffset 0 yoffset 0 }
 tilefromtexture 3717 { file "tiles/3717.png" xoffset 0 yoffset 0 }
+tilefromtexture 3718 { file "tiles/3718.png" xoffset 0 yoffset 0 }
+tilefromtexture 3719 { file "tiles/3719.png" xoffset 0 yoffset 0 }
+tilefromtexture 3720 { file "tiles/3720.png" xoffset 69 yoffset 40 }
+animtilerange 3720 3724 4 2
+tilefromtexture 3721 { file "tiles/3721.png" xoffset -2 yoffset 31 }
+tilefromtexture 3722 { file "tiles/3722.png" xoffset 38 yoffset 26 }
+tilefromtexture 3723 { file "tiles/3723.png" xoffset -3 yoffset 1 }
+tilefromtexture 3724 { file "tiles/3724.png" xoffset -4 yoffset 26 }
+tilefromtexture 3725 { file "tiles/3725.png" xoffset 0 yoffset 0 }
+animtilerange 3725 3729 4 2
+tilefromtexture 3726 { file "tiles/3726.png" xoffset 0 yoffset 0 }
+tilefromtexture 3727 { file "tiles/3727.png" xoffset 0 yoffset 0 }
+tilefromtexture 3728 { file "tiles/3728.png" xoffset 0 yoffset 0 }
+tilefromtexture 3729 { file "tiles/3729.png" xoffset 0 yoffset 0 }
+tilefromtexture 3730 { file "tiles/3730.png" xoffset 0 yoffset 0 }
+tilefromtexture 3731 { file "tiles/3731.png" xoffset 0 yoffset 0 }
+tilefromtexture 3732 { file "tiles/3732.png" xoffset 0 yoffset 0 }
+tilefromtexture 3734 { file "tiles/3734.png" xoffset 11 yoffset 0 }
+animtilerange 3734 3737 6 2
+tilefromtexture 3735 { file "tiles/3735.png" xoffset 6 yoffset 0 }
+tilefromtexture 3736 { file "tiles/3736.png" xoffset -4 yoffset 0 }
+tilefromtexture 3737 { file "tiles/3737.png" xoffset -1 yoffset -1 }
 tilefromtexture 3738 { file "tiles/3738.png" xoffset 0 yoffset 0 }
 tilefromtexture 3740 { file "tiles/3740.png" xoffset 0 yoffset 0 }
 animtilerange 3740 3743 5 2
@@ -2728,12 +3432,26 @@ animtilerange 3745 3747 5 1
 tilefromtexture 3746 { file "tiles/3746.png" xoffset 0 yoffset 0 }
 tilefromtexture 3747 { file "tiles/3747.png" xoffset 0 yoffset 0 }
 tilefromtexture 3748 { file "tiles/3748.png" xoffset 1 yoffset -7 }
+tilefromtexture 3750 { file "tiles/3750.png" xoffset 36 yoffset 2 }
+animtilerange 3750 3758 3 2
+tilefromtexture 3751 { file "tiles/3751.png" xoffset 5 yoffset 3 }
+tilefromtexture 3752 { file "tiles/3752.png" xoffset 28 yoffset 27 }
+tilefromtexture 3753 { file "tiles/3753.png" xoffset 112 yoffset 43 }
+tilefromtexture 3754 { file "tiles/3754.png" xoffset -2 yoffset 3 }
+tilefromtexture 3755 { file "tiles/3755.png" xoffset -3 yoffset 5 }
+tilefromtexture 3756 { file "tiles/3756.png" xoffset -3 yoffset 3 }
+tilefromtexture 3757 { file "tiles/3757.png" xoffset -2 yoffset 4 }
+tilefromtexture 3758 { file "tiles/3758.png" xoffset -2 yoffset 3 }
 tilefromtexture 3760 { file "tiles/3760.png" xoffset 48 yoffset 2 }
 animtilerange 3760 3763 4 2
 tilefromtexture 3761 { file "tiles/3761.png" xoffset 45 yoffset 0 }
 tilefromtexture 3762 { file "tiles/3762.png" xoffset 40 yoffset -8 }
 tilefromtexture 3763 { file "tiles/3763.png" xoffset 46 yoffset 4 }
 animtilerange 3763 3760 4 3
+tilefromtexture 3765 { file "tiles/3765.png" xoffset 0 yoffset 0 }
+animtilerange 3765 3767 6 1
+tilefromtexture 3766 { file "tiles/3766.png" xoffset -1 yoffset 0 }
+tilefromtexture 3767 { file "tiles/3767.png" xoffset 0 yoffset 0 }
 tilefromtexture 3770 { file "tiles/3770.png" xoffset -1 yoffset 0 }
 tilefromtexture 3771 { file "tiles/3771.png" xoffset -3 yoffset 1 }
 tilefromtexture 3772 { file "tiles/3772.png" xoffset 3 yoffset 0 }
@@ -2753,6 +3471,19 @@ tilefromtexture 3798 { file "tiles/3798.png" xoffset 0 yoffset 0 }
 tilefromtexture 3799 { file "tiles/3799.png" xoffset 0 yoffset 0 }
 tilefromtexture 3800 { file "tiles/3800.png" xoffset 0 yoffset 0 }
 tilefromtexture 3801 { file "tiles/3801.png" xoffset 0 yoffset 0 }
+tilefromtexture 3803 { file "tiles/3803.png" xoffset 0 yoffset 0 }
+animtilerange 3803 3805 4 2
+tilefromtexture 3804 { file "tiles/3804.png" xoffset 0 yoffset 0 }
+tilefromtexture 3805 { file "tiles/3805.png" xoffset 0 yoffset 0 }
+tilefromtexture 3806 { file "tiles/3806.png" xoffset 0 yoffset 0 }
+tilefromtexture 3810 { file "tiles/3810.png" xoffset 0 yoffset 0 }
+animtilerange 3810 3815 4 2
+tilefromtexture 3811 { file "tiles/3811.png" xoffset 0 yoffset 0 }
+animtilerange 3811 3815 4 2
+tilefromtexture 3812 { file "tiles/3812.png" xoffset 0 yoffset 0 }
+tilefromtexture 3813 { file "tiles/3813.png" xoffset 0 yoffset 0 }
+tilefromtexture 3814 { file "tiles/3814.png" xoffset 0 yoffset 0 }
+tilefromtexture 3815 { file "tiles/3815.png" xoffset 0 yoffset 0 }
 tilefromtexture 3820 { file "tiles/3820.png" xoffset 0 yoffset 0 }
 animtilerange 3820 3833 4 2
 tilefromtexture 3821 { file "tiles/3821.png" xoffset 0 yoffset 0 }
