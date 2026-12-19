@@ -1,3 +1,0 @@
-music { id "intro" file "MENU.MID" }
-
-include liquid.def
