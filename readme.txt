@@ -103,6 +103,8 @@ Version 2.0 (TBA)
   separate folder
 * Fixed oversized pickup icons on the native HUD in both ports
 * Restored the original DOS sizes for ammo and armor pickups
+* Cheats no longer give unused Duke inventory items or ammunition for
+  unused weapons. Rednukem can still briefly select an empty weapon
 * Fixed oversized fruit pickups and fruit flashing at hidden map triggers
 * Skeletons now fire pairs of visible laser bolts that you can dodge
 * Fixed item respawning for pickups placed on maps or spawned by map

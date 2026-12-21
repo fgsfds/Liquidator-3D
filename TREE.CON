@@ -467,10 +467,12 @@ define pdead                        32768
 define pfacing                      65536
 
 // --- Inventory slots ---
+define GET_STEROIDS                     0
 define GET_SHIELD                       1
 define GET_SCUBA                        2
 define GET_REDKEY                       4
 define GET_ACCESS                       6
+define GET_HEATS                        7
 define GET_MEDICINE                     9
 define GET_BLUEPOISON                  10
 

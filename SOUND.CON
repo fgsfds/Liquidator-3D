@@ -17,9 +17,11 @@ define MAXCHAINGUNBULLET              500  // Макс. колл-во патро
 define MAXRPGBULLET                    20  // Макс. колл-во патронов для базуки (2 знака)
 define MAXHANDBOMBBULLET               20  // Макс. колл-во ручных гранат (2 знака)
 define MAXSHRINKERBULLET               50  // Макс. колл-во зарядов для напалма (2 знака)
-define MAXDEVISTATORAMMO               99
-define MAXFREEZEAMMO                  100
-define MAXTRIPBOMBAMMO                  5
+// Cheat ammo grants use these limits, including the Atomic Edition expander.
+define MAXDEVISTATORAMMO                0
+define MAXTRIPBOMBAMMO                  0
+define MAXFREEZEAMMO                    0
+define MAXGROWAMMO                      0
 
 // --- Timing and movement ---
 define RESPAWNACTORTIME               768  // Время порождения актера

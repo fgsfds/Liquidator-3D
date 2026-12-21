@@ -9,7 +9,28 @@ gamestartup DEFAULTVISIBILITY GENERICIMPACTDAMAGE MAXPLAYERHEALTH
             MORTERBLASTRADIUS BOUNCEMINEBLASTRADIUS SEENINEBLASTRADIUS
             MAXPISTOLBULLET MAXSHOTGUNBULLET MAXCHAINGUNBULLET
             MAXRPGBULLET MAXHANDBOMBBULLET MAXSHRINKERBULLET
-            MAXDEVISTATORAMMO MAXTRIPBOMBAMMO MAXFREEZEAMMO 50
+            MAXDEVISTATORAMMO MAXTRIPBOMBAMMO MAXFREEZEAMMO MAXGROWAMMO
             CAMERASDESTRUCTABLE NUMFREEZEBOUNCES FREEZERHURTOWNER 64 0
 
 include ACTORS.CON
+
+// Optional patches/cheat-weapons.patch reads this mask (slots 0-6 and detonator 10).
+gamevar CHEAT_WEAPON_MASK 1151 0
+
+// Shared EDuke event IDs. Rednukem needs numbers instead of the event names.
+// Returning -1 skips the grant without changing any other inventory slot.
+onevent 20 setvar RETURN -1 endevent  // Steroids
+onevent 21 setvar RETURN -1 endevent  // Night vision
+onevent 22 setvar RETURN -1 endevent  // Protective boots
+onevent 25 setvar RETURN -1 endevent  // HoloDuke
+onevent 26 setvar RETURN -1 endevent  // Jetpack
+
+// EDuke32 lets EVENT_CHANGEWEAPON reject empty slots granted by cheats.
+// Slot 10 is the detonator for Liquidator's explosive devices.
+onevent 16
+    ifvare RETURN DEVISTATOR_WEAPON setvar RETURN -1
+    ifvare RETURN TRIPBOMB_WEAPON setvar RETURN -1
+    ifvare RETURN FREEZE_WEAPON setvar RETURN -1
+    ifvare RETURN 11 setvar RETURN -1  // Expander
+    ifvare RETURN 12 setvar RETURN -1  // World Tour flamethrower
+endevent

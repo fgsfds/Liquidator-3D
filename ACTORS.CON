@@ -1626,6 +1626,9 @@ state check_pstandard
 ends
 
 actor APLAYER 100 PSTAND 0 0
+    // DNHYPER writes both items directly, bypassing the cheat inventory events.
+    ifpinventory GET_HEATS 0 addinventory GET_HEATS 0
+    ifpinventory GET_STEROIDS 0 addinventory GET_STEROIDS 0
     cstat 258
     ifaction 0 action PSTAND
     ifdead
@@ -1709,12 +1712,6 @@ actor APLAYER 100 PSTAND 0 0
     {
         strength -1
         break
-    }
-    ifp ponsteroids
-    {
-        ifp pstanding { }
-        else
-            spawn FRAMEEFFECT1
     }
     ifhitweapon
     {
