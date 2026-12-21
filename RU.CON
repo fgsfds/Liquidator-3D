@@ -1,0 +1,224 @@
+// Use -x RU.CON -h liquid.def -mh ru.def in EDuke32 or Rednukem.
+// Russian text is shown in the comments. Encoded strings use the shared message font.
+// АВЕКМНОРСТУХЗЖБЮЭФИПШЛДЬЩЙЫГЦЧЯ
+// ABEKMHOPCTYX3"<>@#[]=;\'~|&{}$`
+include LIQUID.CON
+
+// АВТОНАВОДКА
+definequote   0  ABTOHABO\KA
+// КАРТА ВЫКЛЮЧЕНА
+definequote   1  KAPTA B&K;>$EHA
+// АКТИВИРОВАНО
+definequote   2  AKT[B[POBAHO
+// ПОРТАТИВНАЯ АПТЕЧКА
+definequote   3  ]OPTAT[BHA` A]TE$KA
+// ЗАКРЫТО
+definequote   4  3AKP&TO
+// ВЫ ПОЛУЧИЛИ ВСЕ!
+definequote   5  B& ]O;Y$[;[ BCE!
+// ЛИМОН : ЖИЗНЬ +25
+definequote   6  ;[MOH : "[3H' +25
+// ( ПУСТО )
+definequote   7  ( ]YCTO )
+// ОТКРЫТО
+definequote   8  OTKP&TO
+// * * *  СЕКРЕТ  * * *
+definequote   9  * * *  CEKPET  * * *
+// ДУШЕРАЗДИРАЮЩЕЕ ЗРЕЛИЩЕ
+definequote  10  \Y=EPA3\[PA>~EE 3PE;[~E
+// ВСЕ ДВЕРИ ОТКРЫТЫ
+definequote  11  BCE \BEP[ OTKP&T&
+// ДЛЯ ПРОДОЛЖЕНИЯ ИГРЫ НАЖМИТЕ ПРОБЕЛ
+definequote  13  \;` ]PO\O;"EH[` [{P& HA"M[TE ]PO<E;
+// ОСТАНОВЛЕНО
+definequote  15  OCTAHOB;EHO
+// РЕЖИМ БОГА : ВКЛ
+definequote  17  PE"[M <O{A : BK;
+// РЕЖИМ БОГА : ВЫКЛ
+definequote  18  PE"[M <O{A : B&K;
+// * ЖИЗНЬ *
+definequote  19  * "[3H' *
+// ПРИЦЕЛ : ВКЛ
+definequote  20  ]P[}E; : BK;
+// ПРИЦЕЛ : ВЫКЛ
+definequote  21  ]P[}E; : B&K;
+// ВЫ И БЕЗ КОДОВ ОТЛИЧНО ИГРАЕТЕ!
+definequote  22  B& [ <E3 KO\OB OT;[$HO [{PAETE!
+// СООБЩЕНИЯ : ВКЛ
+definequote  23  COO<~EH[` : BK;
+// СООБЩЕНИЯ : ВЫКЛ
+definequote  24  COO<~EH[` : B&K;
+// ВВЕДИТЕ ЧИТ-КОД:
+definequote  25  BBE\[TE $[T-KO\:
+// ДЕТАЛИ : НИЗКИЕ
+definequote  26  \ETA;[ : H[3K[E
+// ДЕТАЛИ : ВЫСОКИЕ
+definequote  27  \ETA;[ : B&COK[E
+// ( ПУСТО )
+definequote  28  ( ]YCTO )
+// УРОВЕНЬ ЯРКОСТИ : 1
+definequote  29  YPOBEH' `PKOCT[ : 1
+// УРОВЕНЬ ЯРКОСТИ : 2
+definequote  30  YPOBEH' `PKOCT[ : 2
+// УРОВЕНЬ ЯРКОСТИ : 3
+definequote  31  YPOBEH' `PKOCT[ : 3
+// УРОВЕНЬ ЯРКОСТИ : 4
+definequote  32  YPOBEH' `PKOCT[ : 4
+// УРОВЕНЬ ЯРКОСТИ : 5
+definequote  33  YPOBEH' `PKOCT[ : 5
+// ЗВУК : ВКЛ
+definequote  34  3BYK : BK;
+// ЗВУК : ВЫКЛ
+definequote  35  3BYK : B&K;
+// СНИМОК ЭКРАНА СОХРАНЕН
+definequote  36  CH[MOK @KPAHA COXPAHEH
+// КИВИ : ЖИЗНЬ +15
+definequote  37  K[B[ : "[3H' +15
+// * ЗАЩИТА *
+definequote  38  * 3A~[TA *
+// АКВАЛАНГ
+definequote  39  AKBA;AH{
+// ВОСПОЛЬЗУЙТЕСЬ ПОМОЩЬЮ
+definequote  40  BOC]O;'3Y|TEC' ]OMO~'>
+// РЕАКТИВНЫЙ РАНЕЦ
+definequote  41  PEAKT[BH&| PAHE}
+// ЗАЩИТНЫЙ КОСТЮМ
+definequote  42  3A~[TH&| KOCT>M
+// * КЛЮЧ *
+definequote  43  * K;>$ *
+// МЫШЬ : УПРАВЛЕНИЕ ДВИЖЕНИЕМ
+definequote  44  M&=' : Y]PAB;EH[E \B["EH[EM
+// МЫШЬ : УПРАВЛЕНИЕ ПРИЦЕЛОМ
+definequote  45  M&=' : Y]PAB;EH[E ]P[}E;OM
+// НЕИЗВЕСТНЫЙ ЧИТ-КОД
+definequote  46  HE[3BECTH&| $[T-KO\
+// КУДА ПОЙДЕМ ?
+definequote  47  KY\A ]O|\EM ?
+// ШАГ В СТОРОНУ И ТЫ ПОКОЙНИК
+definequote  48  =A{ B CTOPOHY [ T& ]OKO|H[K
+// У ВАС СТРАННЫЕ НАКЛОННОСТИ...
+definequote  49  Y BAC CTPAHH&E HAK;OHHOCT[...
+// СПЯЩИЙ ГОРГУЛ БЕССМЕРТЕН
+definequote  50  C]`~[| {OP{Y; <ECCMEPTEH
+// ДЫШИ ГЛУБЖЕ
+definequote  51  \&=[ {;Y<"E
+// АВТОМАТ
+definequote  54  ABTOMAT
+// ВЗРЫВНОЕ УСТРОЙСТВО
+definequote  55  B3P&BHOE YCTPO|CTBO
+// БАЗУКА
+definequote  56  <A3YKA
+// ДРОБОВИК
+definequote  57  \PO<OB[K
+// МЫ НИЧЕГО НЕ ПРОПУСТИЛИ ?
+definequote  58  M& H[$E{O HE ]PO]YCT[;[ ?
+// НАПАЛМ
+definequote  60  HA]A;M
+// ВИНОГРАД : ЖИЗНЬ +10
+definequote  61  B[HO{PA\ : "[3H' +10
+// ЯБЛОКО : ЖИЗНЬ +30
+definequote  62  `<;OKO : "[3H' +30
+// ПАТРОНЫ ДЛЯ АВТОМАТА
+definequote  63  ]ATPOH& \;` ABTOMATA
+// ГРАНАТЫ ДЛЯ БАЗУКИ
+definequote  64  {PAHAT& \;` <A3YK[
+// ПАТРОНЫ ДЛЯ РЕВОЛЬВЕРА
+definequote  65  ]ATPOH& \;` PEBO;'BEPA
+// БРОНЕЖИЛЕТ
+definequote  67  <POHE"[;ET
+// РЕВОЛЬВЕР
+definequote  68  PEBO;'BEP
+// КАРТЕЧЬ
+definequote  69  KAPTE$'
+// ИЩИТЕ СИНИЙ КЛЮЧ
+definequote  70  [~[TE C[H[| K;>$
+// ИЩИТЕ КРАСНЫЙ КЛЮЧ
+definequote  71  [~[TE KPACH&| K;>$
+// ИЩИТЕ ЖЕЛТЫЙ КЛЮЧ
+definequote  72  [~[TE "E;T&| K;>$
+// ОРУЖИЕ : ОПУЩЕНО
+definequote  73  OPY"[E : O]Y~EHO
+// ОРУЖИЕ : ПОДНЯТО
+definequote  74  OPY"[E : ]O\H`TO
+// БЕРЕГИСЬ !
+definequote  75  <EPE{[C' !
+// АВТОМАТИЧЕСКОЕ УПРАВЛЕНИЕ
+definequote  76  ABTOMAT[$ECKOE Y]PAB;EH[E
+// ДОСТУП ЗАКРЫТ
+definequote  77  \OCTY] 3AKP&T
+// ТОПЛИВО ДЛЯ НАПАЛМА
+definequote  78  TO];[BO \;` HA]A;MA
+// СЕКРЕТНЫЙ ПРИЕМ
+definequote  80  CEKPETH&| ]P[EM
+// ОРУЖИЕ : ВКЛ
+definequote  81  OPY"[E : BK;
+// ОРУЖИЕ : ВЫКЛ
+definequote  82  OPY"[E : B&K;
+// СЛЕЖЕНИЕ ЗА ИГРОКОМ : ВЫКЛ
+definequote  83  C;E"EH[E 3A [{POKOM : B&K;
+// СЛЕЖЕНИЕ ЗА ИГРОКОМ : ВКЛ
+definequote  84  C;E"EH[E 3A [{POKOM : BK;
+// ХОДЬБА
+definequote  85  XO\'<A
+// БЕГ
+definequote  86  <E{
+// ЭТА ДВЕРЬ ОТКРЫВАЕТСЯ ИНАЧЕ
+definequote  87  @TA \BEP' OTKP&BAETC` [HA$E
+// ТАБЛЕТКА : ЖИЗНЬ +20
+definequote  88  TA<;ETKA : "[3H' +20
+// КИСЛОРОДНЫЙ БАЛЛОН
+definequote  89  K[C;OPO\H&| <A;;OH
+// МУЗЫКА : ВКЛ
+definequote  92  MY3&KA : BK;
+// МУЗЫКА : ВЫКЛ
+definequote  93  MY3&KA : B&K;
+// ПРОКРУТКА КАРТЫ : ВКЛ
+definequote  94  ]POKPYTKA KAPT& : BK;
+// ПРОКРУТКА КАРТЫ : ВЫКЛ
+definequote  95  ]POKPYTKA KAPT& : B&K;
+// УРОВЕНЬ ЯРКОСТИ : 6
+definequote  96  YPOBEH' `PKOCT[ : 6
+// УРОВЕНЬ ЯРКОСТИ : 7
+definequote  97  YPOBEH' `PKOCT[ : 7
+// УРОВЕНЬ ЯРКОСТИ : 8
+definequote  98  YPOBEH' `PKOCT[ : 8
+// ЗДЕСЬ МЫ УЖЕ БЫЛИ
+definequote 101  3\EC' M& Y"E <&;[
+// * ПАМЯТНОЕ ФОТО *
+definequote 103  * ]AM`THOE #OTO *
+// СИНИЙ ЯД : ЖИЗНЬ - 20
+definequote 106  C[H[| `\ : "[3H' - 20
+// КРАСНЫЙ ЯД : ЖИЗНЬ - 20
+definequote 107  KPACH&| `\ : "[3H' - 20
+// ЖАРКОВАТО !
+definequote 108  "APKOBATO !
+// ВИД СО СТОРОНЫ : ВЫКЛ
+definequote 109  B[\ CO CTOPOH& : B&K;
+// ВИД СО СТОРОНЫ : ВКЛ
+definequote 110  B[\ CO CTOPOH& : BK;
+// КАРТА ВКЛЮЧЕНА
+definequote 111  KAPTA BK;>$EHA
+// СТОЛКНОВЕНИЯ : ВКЛ
+definequote 112  CTO;KHOBEH[` : BK;
+// СТОЛКНОВЕНИЯ : ВЫКЛ
+definequote 113  CTO;KHOBEH[` : B&K;
+// !!! НЕСОВМЕСТИМАЯ ВЕРСИЯ !!!
+definequote 114  !!! HECOBMECT[MA` BEPC[` !!!
+// ОСТАВЬТЕ ПУСТЫМ (резерв движка)
+definequote 115
+// ОСТАВЬТЕ ПУСТЫМ (резерв движка)
+definequote 116
+// ОСТАВЬТЕ ПУСТЫМ (резерв движка)
+definequote 117
+// СОХРАНЯЕМ ТОЛЬКО ЖИВЫХ
+definequote 118  COXPAH`EM TO;'KO "[B&X
+// ПОЛУЧЕНЫ ВСЕ ОРУЖИЕ И БОЕПРИПАСЫ
+definequote 119  ]O;Y$EH& BCE OPY"[E [ <OE]P[]AC&
+// ПОЛУЧЕНЫ ВСЕ ПРЕДМЕТЫ
+definequote 120  ]O;Y$EH& BCE ]PE\MET&
+// ПОЛУЧЕНЫ ВСЕ КЛЮЧИ
+definequote 121  ]O;Y$EH& BCE K;>$[
+// ОСТАВЬТЕ ПУСТЫМ (резерв движка)
+definequote 122
+// В СОХРАНЕНИИ ДРУГОЕ ЧИСЛО ИГРОКОВ
+definequote 124  B COXPAHEH[[ \PY{OE $[C;O [{POKOB

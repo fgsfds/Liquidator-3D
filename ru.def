@@ -1,0 +1,459 @@
+// Optional Russian translation. Load after liquid.def.
+// Use -x RU.CON for Russian gameplay messages in both ports.
+
+// Artwork
+tilefromtexture 30 { file "tiles/ru/30.png" xoffset 0 yoffset 0 }
+tilefromtexture 31 { file "tiles/ru/31.png" xoffset 0 yoffset 0 }
+tilefromtexture 33 { file "tiles/ru/33.png" xoffset 0 yoffset 0 }
+tilefromtexture 69 { file "tiles/ru/69.png" xoffset 0 yoffset 0 }
+tilefromtexture 86 { file "tiles/ru/86.png" xoffset 9 yoffset 0 }
+tilefromtexture 87 { file "tiles/ru/87.png" xoffset -2 yoffset 4 }
+tilefromtexture 88 { file "tiles/ru/88.png" xoffset 1 yoffset 0 }
+tilefromtexture 89 { file "tiles/ru/89.png" xoffset 0 yoffset 0 }
+tilefromtexture 91 { file "tiles/ru/91.png" xoffset 3 yoffset 8 }
+tilefromtexture 92 { file "tiles/ru/92.png" xoffset 2 yoffset -3 }
+tilefromtexture 96 { file "tiles/ru/96.png" xoffset 0 yoffset 0 }
+tilefromtexture 123 { file "tiles/ru/123.png" xoffset 0 yoffset 0 }
+tilefromtexture 277 { file "tiles/ru/277.png" xoffset 0 yoffset 0 }
+tilefromtexture 284 { file "tiles/ru/284.png" xoffset -1 yoffset -2 }
+tilefromtexture 325 { file "tiles/ru/325.png" xoffset 0 yoffset 0 }
+tilefromtexture 335 { file "tiles/ru/335.png" xoffset 0 yoffset 0 }
+tilefromtexture 369 { file "tiles/ru/369.png" xoffset 0 yoffset 0 }
+tilefromtexture 428 { file "tiles/ru/428.png" xoffset 0 yoffset 0 }
+tilefromtexture 467 { file "tiles/ru/467.png" xoffset 0 yoffset 0 }
+tilefromtexture 542 { file "tiles/ru/542.png" xoffset 1 yoffset 1 }
+tilefromtexture 544 { file "tiles/ru/544.png" xoffset 1 yoffset 1 }
+tilefromtexture 555 { file "tiles/ru/555.png" xoffset 0 yoffset 0 }
+tilefromtexture 600 { file "tiles/ru/600.png" xoffset -1 yoffset 1 }
+tilefromtexture 721 { file "tiles/ru/721.png" xoffset 0 yoffset 0 }
+tilefromtexture 724 { file "tiles/ru/724.png" xoffset 0 yoffset 0 }
+tilefromtexture 760 { file "tiles/ru/760.png" xoffset 0 yoffset 0 }
+tilefromtexture 761 { file "tiles/ru/761.png" xoffset 0 yoffset 0 }
+tilefromtexture 961 { file "tiles/ru/961.png" xoffset 1 yoffset 1 }
+tilefromtexture 984 { file "tiles/ru/984.png" xoffset 1 yoffset 1 }
+tilefromtexture 1076 { file "tiles/ru/1076.png" xoffset 0 yoffset 0 }
+tilefromtexture 1097 { file "tiles/ru/1097.png" xoffset -11 yoffset 0 }
+tilefromtexture 1116 { file "tiles/ru/1116.png" xoffset 0 yoffset 0 }
+tilefromtexture 1202 { file "tiles/ru/1202.png" xoffset 0 yoffset 0 }
+animtilerange 1202 1203 6 2
+tilefromtexture 1203 { file "tiles/ru/1203.png" xoffset 0 yoffset 0 }
+tilefromtexture 1209 { file "tiles/ru/1209.png" xoffset 0 yoffset 0 }
+tilefromtexture 1210 { file "tiles/ru/1210.png" xoffset 0 yoffset 0 }
+animtilerange 1210 1211 6 2
+tilefromtexture 1211 { file "tiles/ru/1211.png" xoffset 0 yoffset 0 }
+tilefromtexture 2445 { file "tiles/ru/2445.png" xoffset 0 yoffset 0 }
+tilefromtexture 2462 { file "tiles/ru/2462.png" xoffset 0 yoffset 14 }
+animtilerange 2462 2464 5 2
+tilefromtexture 2463 { file "tiles/ru/2463.png" xoffset 0 yoffset 14 }
+tilefromtexture 2464 { file "tiles/ru/2464.png" xoffset 0 yoffset 14 }
+tilefromtexture 2492 { file "tiles/ru/2492.png" xoffset 0 yoffset 0 }
+tilefromtexture 2497 { file "tiles/ru/2497.png" xoffset 0 yoffset 22 }
+tilefromtexture 2499 { file "tiles/ru/2499.png" xoffset 0 yoffset 0 }
+tilefromtexture 3260 { file "tiles/ru/3260.png" xoffset 0 yoffset 0 }
+tilefromtexture 3261 { file "tiles/ru/3261.png" xoffset 0 yoffset 0 }
+tilefromtexture 3262 { file "tiles/ru/3262.png" xoffset 0 yoffset 0 }
+tilefromtexture 3268 { file "tiles/ru/3268.png" xoffset 0 yoffset 0 }
+tilefromtexture 3270 { file "tiles/ru/3270.png" xoffset 0 yoffset 0 }
+tilefromtexture 3271 { file "tiles/ru/3271.png" xoffset 0 yoffset 0 }
+tilefromtexture 3272 { file "tiles/ru/3272.png" xoffset 0 yoffset 0 }
+tilefromtexture 3273 { file "tiles/ru/3273.png" xoffset 0 yoffset 0 }
+tilefromtexture 3279 { file "tiles/ru/3279.png" xoffset 0 yoffset 0 }
+tilefromtexture 3280 { file "tiles/ru/3280.png" xoffset 0 yoffset 0 }
+tilefromtexture 3291 { file "tiles/ru/3291.png" xoffset 1 yoffset 0 }
+tilefromtexture 3292 { file "tiles/ru/3292.png" xoffset 0 yoffset 0 }
+tilefromtexture 3293 { file "tiles/ru/3293.png" xoffset 0 yoffset 0 }
+tilefromtexture 3294 { file "tiles/ru/3294.png" xoffset 0 yoffset 0 }
+tilefromtexture 3295 { file "tiles/ru/3295.png" xoffset 0 yoffset 0 }
+tilefromtexture 9220 { file "tiles/ru/9220.png" xoffset 0 yoffset 0 }
+tilefromtexture 9221 { file "tiles/ru/9221.png" xoffset 0 yoffset 0 }
+
+// Shared message glyphs for RU.CON
+// The message font starts at 2822 for ASCII 33. Only punctuation slots change.
+// Latin letters, numbers, menu titles and the mini font keep their original tiles.
+tilefromtexture 2823 { file "tiles/ru/fonts/2823.png" xoffset 0 yoffset 0 } // Ж
+tilefromtexture 2849 { file "tiles/ru/fonts/2849.png" xoffset 0 yoffset 0 } // Б
+tilefromtexture 2851 { file "tiles/ru/fonts/2851.png" xoffset 0 yoffset 0 } // Ю
+tilefromtexture 2853 { file "tiles/ru/fonts/2853.png" xoffset 0 yoffset 0 } // Э
+tilefromtexture 2824 { file "tiles/ru/fonts/2854.png" xoffset 0 yoffset 0 } // Ф
+tilefromtexture 2880 { file "tiles/ru/fonts/2855.png" xoffset 0 yoffset 0 } // И
+tilefromtexture 2882 { file "tiles/ru/fonts/2860.png" xoffset 0 yoffset 0 } // П
+tilefromtexture 2850 { file "tiles/ru/fonts/2862.png" xoffset 0 yoffset 0 } // Ш
+tilefromtexture 2848 { file "tiles/ru/fonts/2864.png" xoffset 0 yoffset 0 } // Л
+tilefromtexture 2881 { file "tiles/ru/fonts/2865.png" xoffset 0 yoffset 0 } // Д
+tilefromtexture 2828 { file "tiles/ru/fonts/2866.png" xoffset 0 yoffset 0 } // Ь
+tilefromtexture 2915 { file "tiles/ru/fonts/2868.png" xoffset 0 yoffset 0 } // Щ
+tilefromtexture 2913 { file "tiles/ru/fonts/2870.png" xoffset 0 yoffset 0 } // Й
+tilefromtexture 2827 { file "tiles/ru/fonts/2872.png" xoffset 0 yoffset 0 } // Ы
+tilefromtexture 2912 { file "tiles/ru/fonts/2874.png" xoffset 0 yoffset 0 } // Г
+tilefromtexture 2914 { file "tiles/ru/fonts/2876.png" xoffset 0 yoffset 0 } // Ц
+tilefromtexture 2825 { file "tiles/ru/fonts/2877.png" xoffset 0 yoffset 0 } // Ч
+tilefromtexture 2885 { file "tiles/ru/fonts/2879.png" xoffset 0 yoffset 0 } // Я
+
+// EDuke32 menus, titles and messages
+// Use separate Unicode glyphs so Latin menu labels and filenames remain readable.
+
+tilefromtexture 9500 { file "tiles/ru/fonts/2940.png" xoffset 0 yoffset 0 }
+tilefromtexture 9501 { file "tiles/ru/fonts/2941.png" xoffset 0 yoffset 0 }
+tilefromtexture 9502 { file "tiles/ru/fonts/2942.png" xoffset 0 yoffset 0 }
+tilefromtexture 9503 { file "tiles/ru/fonts/2943.png" xoffset 0 yoffset 0 }
+tilefromtexture 9504 { file "tiles/ru/fonts/2944.png" xoffset 0 yoffset 0 }
+tilefromtexture 9505 { file "tiles/ru/fonts/2945.png" xoffset 0 yoffset 0 }
+tilefromtexture 9506 { file "tiles/ru/fonts/2946.png" xoffset 0 yoffset 0 }
+tilefromtexture 9507 { file "tiles/ru/fonts/2947.png" xoffset 0 yoffset 0 }
+tilefromtexture 9508 { file "tiles/ru/fonts/2948.png" xoffset 0 yoffset 0 }
+tilefromtexture 9509 { file "tiles/ru/fonts/2949.png" xoffset 0 yoffset 0 }
+tilefromtexture 9510 { file "tiles/ru/fonts/2950.png" xoffset 0 yoffset 0 }
+tilefromtexture 9511 { file "tiles/ru/fonts/2951.png" xoffset 0 yoffset 0 }
+tilefromtexture 9512 { file "tiles/ru/fonts/2952.png" xoffset 0 yoffset 0 }
+tilefromtexture 9513 { file "tiles/ru/fonts/2953.png" xoffset 0 yoffset 0 }
+tilefromtexture 9514 { file "tiles/ru/fonts/2954.png" xoffset 0 yoffset 0 }
+tilefromtexture 9515 { file "tiles/ru/fonts/2955.png" xoffset 0 yoffset 0 }
+tilefromtexture 9516 { file "tiles/ru/fonts/2956.png" xoffset 0 yoffset 0 }
+tilefromtexture 9517 { file "tiles/ru/fonts/2957.png" xoffset 0 yoffset 0 }
+tilefromtexture 9518 { file "tiles/ru/fonts/2958.png" xoffset 0 yoffset 0 }
+tilefromtexture 9519 { file "tiles/ru/fonts/2959.png" xoffset 0 yoffset 0 }
+tilefromtexture 9520 { file "tiles/ru/fonts/2960.png" xoffset 0 yoffset 0 }
+tilefromtexture 9521 { file "tiles/ru/fonts/2961.png" xoffset 0 yoffset 0 }
+tilefromtexture 9522 { file "tiles/ru/fonts/2962.png" xoffset 0 yoffset 0 }
+tilefromtexture 9523 { file "tiles/ru/fonts/2963.png" xoffset 0 yoffset 0 }
+tilefromtexture 9524 { file "tiles/ru/fonts/2964.png" xoffset 0 yoffset 0 }
+tilefromtexture 9525 { file "tiles/ru/fonts/2965.png" xoffset 0 yoffset 0 }
+tilefromtexture 9526 { file "tiles/ru/fonts/3004.png" xoffset 0 yoffset 0 }
+tilefromtexture 9527 { file "tiles/ru/fonts/3005.png" xoffset 0 yoffset 0 }
+tilefromtexture 9528 { file "tiles/ru/fonts/3006.png" xoffset 0 yoffset 0 }
+tilefromtexture 9529 { file "tiles/ru/fonts/3007.png" xoffset 0 yoffset 0 }
+
+tilefont 2940 {
+    character "Ф" 9500
+    character "И" 9501
+    character "С" 9502
+    character "В" 9503
+    character "У" 9504
+    character "А" 9505
+    character "П" 9506
+    character "Р" 9507
+    character "Ш" 9508
+    character "О" 9509
+    character "Л" 9510
+    character "Д" 9511
+    character "Ь" 9512
+    character "Т" 9513
+    character "Щ" 9514
+    character "З" 9515
+    character "Й" 9516
+    character "К" 9517
+    character "Ы" 9518
+    character "Е" 9519
+    character "Г" 9520
+    character "М" 9521
+    character "Ц" 9522
+    character "Ч" 9523
+    character "Н" 9524
+    character "Я" 9525
+    character "Б" 9526
+    character "Х" 9527
+    character "Ж" 9528
+    character "Ю" 9529
+}
+
+tilefromtexture 9530 { file "tiles/ru/fonts/2854.png" xoffset 0 yoffset 0 }
+tilefromtexture 9531 { file "tiles/ru/fonts/2855.png" xoffset 0 yoffset 0 }
+tilefromtexture 9532 { file "tiles/ru/fonts/2856.png" xoffset 0 yoffset 0 }
+tilefromtexture 9533 { file "tiles/ru/fonts/2857.png" xoffset 0 yoffset 0 }
+tilefromtexture 9534 { file "tiles/ru/fonts/2858.png" xoffset 0 yoffset 0 }
+tilefromtexture 9535 { file "tiles/ru/fonts/2859.png" xoffset 0 yoffset 0 }
+tilefromtexture 9536 { file "tiles/ru/fonts/2860.png" xoffset 0 yoffset 0 }
+tilefromtexture 9537 { file "tiles/ru/fonts/2861.png" xoffset 0 yoffset 0 }
+tilefromtexture 9538 { file "tiles/ru/fonts/2862.png" xoffset 0 yoffset 0 }
+tilefromtexture 9539 { file "tiles/ru/fonts/2863.png" xoffset 0 yoffset 0 }
+tilefromtexture 9540 { file "tiles/ru/fonts/2864.png" xoffset 0 yoffset 0 }
+tilefromtexture 9541 { file "tiles/ru/fonts/2865.png" xoffset 0 yoffset 0 }
+tilefromtexture 9542 { file "tiles/ru/fonts/2866.png" xoffset 0 yoffset 0 }
+tilefromtexture 9543 { file "tiles/ru/fonts/2827.png" xoffset 0 yoffset 0 }
+tilefromtexture 9544 { file "tiles/ru/fonts/2868.png" xoffset 0 yoffset 0 }
+tilefromtexture 9545 { file "tiles/ru/fonts/2869.png" xoffset 0 yoffset 0 }
+tilefromtexture 9546 { file "tiles/ru/fonts/2870.png" xoffset 0 yoffset 0 }
+tilefromtexture 9547 { file "tiles/ru/fonts/2871.png" xoffset 0 yoffset 0 }
+tilefromtexture 9548 { file "tiles/ru/fonts/2872.png" xoffset 0 yoffset 0 }
+tilefromtexture 9549 { file "tiles/ru/fonts/2873.png" xoffset 0 yoffset 0 }
+tilefromtexture 9550 { file "tiles/ru/fonts/2874.png" xoffset 0 yoffset 0 }
+tilefromtexture 9551 { file "tiles/ru/fonts/2875.png" xoffset 0 yoffset 0 }
+tilefromtexture 9552 { file "tiles/ru/fonts/2876.png" xoffset 0 yoffset 0 }
+tilefromtexture 9553 { file "tiles/ru/fonts/2877.png" xoffset 0 yoffset 0 }
+tilefromtexture 9554 { file "tiles/ru/fonts/2824.png" xoffset 0 yoffset 0 }
+tilefromtexture 9555 { file "tiles/ru/fonts/2879.png" xoffset 0 yoffset 0 }
+tilefromtexture 9556 { file "tiles/ru/fonts/2849.png" xoffset 0 yoffset 0 }
+tilefromtexture 9557 { file "tiles/ru/fonts/2848.png" xoffset 0 yoffset 0 }
+tilefromtexture 9558 { file "tiles/ru/fonts/2823.png" xoffset 0 yoffset 0 }
+tilefromtexture 9559 { file "tiles/ru/fonts/2851.png" xoffset 0 yoffset 0 }
+
+tilefromtexture 9589 { file "tiles/ru/fonts/2853.png" xoffset 0 yoffset 0 }
+
+tilefont 2822 {
+    character "Э" 9589
+    character "Ф" 9530
+    character "И" 9531
+    character "С" 9532
+    character "В" 9533
+    character "У" 9534
+    character "А" 9535
+    character "П" 9536
+    character "Р" 9537
+    character "Ш" 9538
+    character "О" 9539
+    character "Л" 9540
+    character "Д" 9541
+    character "Ь" 9542
+    character "Т" 9543
+    character "Щ" 9544
+    character "З" 9545
+    character "Й" 9546
+    character "К" 9547
+    character "Ы" 9548
+    character "Е" 9549
+    character "Г" 9550
+    character "М" 9551
+    character "Ц" 9552
+    character "Ч" 9553
+    character "Н" 9554
+    character "Я" 9555
+    character "Б" 9556
+    character "Х" 9557
+    character "Ж" 9558
+    character "Ю" 9559
+}
+
+tilefromtexture 9560 { file "tiles/ru/fonts/3104.png" xoffset 0 yoffset 0 }
+tilefromtexture 9561 { file "tiles/ru/fonts/3105.png" xoffset 0 yoffset 0 }
+tilefromtexture 9562 { file "tiles/ru/fonts/3106.png" xoffset 0 yoffset 0 }
+tilefromtexture 9563 { file "tiles/ru/fonts/3107.png" xoffset 0 yoffset 0 }
+tilefromtexture 9564 { file "tiles/ru/fonts/3108.png" xoffset 0 yoffset 0 }
+tilefromtexture 9565 { file "tiles/ru/fonts/3109.png" xoffset 0 yoffset 0 }
+tilefromtexture 9566 { file "tiles/ru/fonts/3110.png" xoffset 0 yoffset 0 }
+tilefromtexture 9567 { file "tiles/ru/fonts/3111.png" xoffset 0 yoffset 0 }
+tilefromtexture 9568 { file "tiles/ru/fonts/3112.png" xoffset 0 yoffset 0 }
+tilefromtexture 9569 { file "tiles/ru/fonts/3113.png" xoffset 0 yoffset 0 }
+tilefromtexture 9570 { file "tiles/ru/fonts/3114.png" xoffset 0 yoffset 0 }
+tilefromtexture 9571 { file "tiles/ru/fonts/3115.png" xoffset 0 yoffset 0 }
+tilefromtexture 9572 { file "tiles/ru/fonts/3116.png" xoffset 0 yoffset 0 }
+tilefromtexture 9573 { file "tiles/ru/fonts/3117.png" xoffset 0 yoffset 0 }
+tilefromtexture 9574 { file "tiles/ru/fonts/3118.png" xoffset 0 yoffset 0 }
+tilefromtexture 9575 { file "tiles/ru/fonts/3119.png" xoffset 0 yoffset 0 }
+tilefromtexture 9576 { file "tiles/ru/fonts/3120.png" xoffset 0 yoffset 0 }
+tilefromtexture 9577 { file "tiles/ru/fonts/3121.png" xoffset 0 yoffset 0 }
+tilefromtexture 9578 { file "tiles/ru/fonts/3122.png" xoffset 0 yoffset 0 }
+tilefromtexture 9579 { file "tiles/ru/fonts/3123.png" xoffset 0 yoffset 0 }
+tilefromtexture 9580 { file "tiles/ru/fonts/3124.png" xoffset 0 yoffset 0 }
+tilefromtexture 9581 { file "tiles/ru/fonts/3125.png" xoffset 0 yoffset 0 }
+tilefromtexture 9582 { file "tiles/ru/fonts/3126.png" xoffset 0 yoffset 0 }
+tilefromtexture 9583 { file "tiles/ru/fonts/3127.png" xoffset 0 yoffset 0 }
+tilefromtexture 9584 { file "tiles/ru/fonts/3128.png" xoffset 0 yoffset 0 }
+tilefromtexture 9585 { file "tiles/ru/fonts/3129.png" xoffset 0 yoffset 0 }
+tilefromtexture 9586 { file "tiles/ru/fonts/3072.png" xoffset 0 yoffset 0 }
+tilefromtexture 9587 { file "tiles/ru/fonts/3102.png" xoffset 0 yoffset 0 }
+tilefromtexture 9588 { file "tiles/ru/fonts/3098.png" xoffset 0 yoffset 0 }
+
+tilefont 3072 {
+    character "Ф" 9560
+    character "И" 9561
+    character "С" 9562
+    character "В" 9563
+    character "У" 9564
+    character "А" 9565
+    character "П" 9566
+    character "Р" 9567
+    character "Ш" 9568
+    character "О" 9569
+    character "Л" 9570
+    character "Д" 9571
+    character "Ь" 9572
+    character "Т" 9573
+    character "Щ" 9574
+    character "З" 9575
+    character "Й" 9576
+    character "К" 9577
+    character "Ы" 9578
+    character "Е" 9579
+    character "Г" 9580
+    character "М" 9581
+    character "Ц" 9582
+    character "Ч" 9583
+    character "Н" 9584
+    character "Я" 9585
+    character "Б" 9586
+    character "Х" 9587
+    character "Ж" 9588
+}
+
+localization "en" {
+    string "New Game" "НОВАЯ ИГРА"
+    string "Resume Game" "ПРОДОЛЖИТЬ"
+    string "Continue" "ПРОДОЛЖИТЬ"
+    string "Save Game" "СОХРАНИТЬ ИГРУ"
+    string "Load Game" "ЗАГРУЗИТЬ ИГРУ"
+    string "Options" "НАСТРОЙКИ"
+    string "Help" "ПОМОЩЬ"
+    string "Read me!" "ПОМОЩЬ"
+    string "Credits" "АВТОРЫ"
+    string "End Game" "ЗАВЕРШИТЬ ИГРУ"
+    string "Quit" "ВЫХОД"
+    string "Quit Game" "ВЫХОД ИЗ ИГРЫ"
+    string "Select An Episode" "ВЫБОР ГЛАВЫ"
+    string "THE SWAMPS" "БОЛОТА"
+    string "HELL GROUNDS" "ЗЕМЛИ АДА"
+    string "THE LOST CITY" "ПОТЕРЯННЫЙ ГОРОД"
+    string "User Map" "СВОЯ КАРТА"
+    string "Select A User Map" "ВЫБОР КАРТЫ"
+    string "Select Skill" "ВЫБОР СЛОЖНОСТИ"
+    string "VOLUNTEER" "ДОБРОВОЛЕЦ"
+    string "COMBATANT" "БОЕЦ"
+    string "SKILLED" "МАСТЕР"
+    string "SUPERMAN" "СУПЕРМЕН"
+    string "WELCOME" "ДОБРО ПОЖАЛОВАТЬ"
+    string "REMOTE SETTLEMENT" "ДАЛЬНИЙ ПОСЕЛОК"
+    string "GUARDIANS OF THE SWAMP GODS" "СТРАЖИ БОЛОТНЫХ БОГОВ"
+    string "RED DEMONS" "КРАСНЫЕ БЕСЫ"
+    string "HELLISH GRINDER" "АДСКАЯ МЕЛЬНИЦА"
+    string "THE FACELESS BROTHERS" "БЕЗЛИКИЕ БРАТЬЯ"
+    string "NIGHT OF A THOUSAND HORRORS" "НОЧЬ ТЫСЯЧИ УЖАСОВ"
+    string "Game Setup" "ИГРА"
+    string "Sound Setup" "ЗВУК"
+    string "Display Setup" "ИЗОБРАЖЕНИЕ"
+    string "Player Setup" "ИГРОК"
+    string "Control Setup" "УПРАВЛЕНИЕ"
+    string "Keyboard Setup" "КЛАВИАТУРА"
+    string "Mouse Setup" "МЫШЬ"
+    string "Controller Setup" "ГЕЙМПАД"
+    string "Cheats" "КОДЫ"
+    string "Save Setup" "СОХРАНЕНИЯ"
+    string "HUD Setup" "ИНТЕРФЕЙС"
+    string "Video Mode" "ВИДЕОРЕЖИМ"
+    string "Renderer Setup" "ГРАФИКА"
+    string "Configure Keys" "НАЗНАЧЕНИЕ КЛАВИШ"
+    string "Key Configuration" "НАЗНАЧЕНИЕ КЛАВИШ"
+    string "Mouse Buttons" "КНОПКИ МЫШИ"
+    string "Controller Buttons" "КНОПКИ ГЕЙМПАДА"
+    string "Are you sure you want to quit?" "ВЫЙТИ ИЗ ИГРЫ?"
+    string "End game and return to title screen?" "ЗАВЕРШИТЬ ИГРУ?"
+    string "Abort this game?" "ПРЕРВАТЬ ИГРУ?"
+    string "Overwrite previous saved game?" "ЗАМЕНИТЬ СОХРАНЕНИЕ?"
+    string "(New Save Game)" "НОВОЕ СОХРАНЕНИЕ"
+    string "Loading User Map" "ЗАГРУЗКА КАРТЫ"
+    string "Loading..." "ЗАГРУЗКА..."
+    string "Paused" "ПАУЗА"
+    string "Level:" "УРОВЕНЬ:"
+    string "Skill:" "СЛОЖНОСТЬ:"
+    string "Episode:" "ГЛАВА:"
+    string "On" "ВКЛ"
+    string "Off" "ВЫКЛ"
+    string "Yes" "ДА"
+    string "No" "НЕТ"
+
+    // Gameplay messages from SOUND.CON
+    string "AUTO AIMING" "АВТОНАВОДКА"
+    string "SHOW MAP: OFF" "КАРТА ВЫКЛЮЧЕНА"
+    string "ACTIVATED" "АКТИВИРОВАНО"
+    string "PORTABLE MEDKIT" "ПОРТАТИВНАЯ АПТЕЧКА"
+    string "LOCKED" "ЗАКРЫТО"
+    string "GIVING EVERYTHING!" "ВЫ ПОЛУЧИЛИ ВСЕ!"
+    string "LEMON: HEALTH +25" "ЛИМОН : ЖИЗНЬ +25"
+    string "WASTED!" "( ПУСТО )"
+    string "UNLOCKED" "ОТКРЫТО"
+    string "* * *  SECRET  * * *" "* * *  СЕКРЕТ  * * *"
+    string "HEARTBREAKING SIGHT" "ДУШЕРАЗДИРАЮЩЕЕ ЗРЕЛИЩЕ"
+    string "ALL DOORS UNLOCKED" "ВСЕ ДВЕРИ ОТКРЫТЫ"
+    string "PRESS SPACE TO RESTART LEVEL" "ДЛЯ ПРОДОЛЖЕНИЯ ИГРЫ НАЖМИТЕ ПРОБЕЛ"
+    string "PRESS Open TO RESTART LEVEL" "ДЛЯ ПРОДОЛЖЕНИЯ ИГРЫ НАЖМИТЕ ПРОБЕЛ"
+    string "DEACTIVATED" "ОСТАНОВЛЕНО"
+    string "GOD MODE: ON" "РЕЖИМ БОГА : ВКЛ"
+    string "GOD MODE: OFF" "РЕЖИМ БОГА : ВЫКЛ"
+    string "* HEALTH *" "* ЖИЗНЬ *"
+    string "CROSSHAIR: ON" "ПРИЦЕЛ : ВКЛ"
+    string "CROSSHAIR: OFF" "ПРИЦЕЛ : ВЫКЛ"
+    string "YOU'RE TOO GOOD TO BE CHEATING!" "ВЫ И БЕЗ КОДОВ ОТЛИЧНО ИГРАЕТЕ!"
+    string "MESSAGES: ON" "СООБЩЕНИЯ : ВКЛ"
+    string "MESSAGES: OFF" "СООБЩЕНИЯ : ВЫКЛ"
+    string "TYPE THE CHEAT CODE:" "ВВЕДИТЕ ЧИТ-КОД:"
+    string "DETAIL: LOW" "ДЕТАЛИ : НИЗКИЕ"
+    string "DETAIL: HIGH" "ДЕТАЛИ : ВЫСОКИЕ"
+    string "WILL ALWAYS HAVE NO FUTURE" "( ПУСТО )"
+    string "BRIGHTNESS LEVEL: ONE" "УРОВЕНЬ ЯРКОСТИ : 1"
+    string "BRIGHTNESS LEVEL: TWO" "УРОВЕНЬ ЯРКОСТИ : 2"
+    string "BRIGHTNESS LEVEL: THREE" "УРОВЕНЬ ЯРКОСТИ : 3"
+    string "BRIGHTNESS LEVEL: FOUR" "УРОВЕНЬ ЯРКОСТИ : 4"
+    string "BRIGHTNESS LEVEL: FIVE" "УРОВЕНЬ ЯРКОСТИ : 5"
+    string "SOUND: ON" "ЗВУК : ВКЛ"
+    string "SOUND: OFF" "ЗВУК : ВЫКЛ"
+    string "SCREEN CAPTURED" "СНИМОК ЭКРАНА СОХРАНЕН"
+    string "KIWI: HEALTH +15" "КИВИ : ЖИЗНЬ +15"
+    string "* ARMOR *" "* ЗАЩИТА *"
+    string "SCUBA GEAR" "АКВАЛАНГ"
+    string "Press F1 for Help" "ВОСПОЛЬЗУЙТЕСЬ ПОМОЩЬЮ"
+    string "JETPACK" "РЕАКТИВНЫЙ РАНЕЦ"
+    string "BODY SUIT" "ЗАЩИТНЫЙ КОСТЮМ"
+    string "* KEY *" "* КЛЮЧ *"
+    string "MOUSE AIMING OFF" "МЫШЬ : УПРАВЛЕНИЕ ДВИЖЕНИЕМ"
+    string "MOUSE AIMING ON" "МЫШЬ : УПРАВЛЕНИЕ ПРИЦЕЛОМ"
+    string "CHEAT CODE:  UNRECOGNIZED" "НЕИЗВЕСТНЫЙ ЧИТ-КОД"
+    string "WHERE ARE WE GOING?" "КУДА ПОЙДЕМ ?"
+    string "ONE WRONG STEP AND YOU ARE DEAD" "ШАГ В СТОРОНУ И ТЫ ПОКОЙНИК"
+    string "YOU HAVE WEIRD INCLINATIONS..." "У ВАС СТРАННЫЕ НАКЛОННОСТИ..."
+    string "SLEEPING GORGUL IS IMMORTAL" "СПЯЩИЙ ГОРГУЛ БЕССМЕРТЕН"
+    string "BREATHE DEEPER" "ДЫШИ ГЛУБЖЕ"
+    string "UZI" "АВТОМАТ"
+    string "EXPLOSIVE DEVICE" "ВЗРЫВНОЕ УСТРОЙСТВО"
+    string "BAZOOKA" "БАЗУКА"
+    string "SHOTGUN" "ДРОБОВИК"
+    string "HAVEN'T WE FORGOTTEN SOMETHING?" "МЫ НИЧЕГО НЕ ПРОПУСТИЛИ ?"
+    string "NAPALM" "НАПАЛМ"
+    string "GRAPE: HEALTH +10" "ВИНОГРАД : ЖИЗНЬ +10"
+    string "APPLE: HEALTH +30" "ЯБЛОКО : ЖИЗНЬ +30"
+    string "UZI AMMO" "ПАТРОНЫ ДЛЯ АВТОМАТА"
+    string "BAZOOKA ROCKET" "ГРАНАТЫ ДЛЯ БАЗУКИ"
+    string "REVOLVER AMMO" "ПАТРОНЫ ДЛЯ РЕВОЛЬВЕРА"
+    string "BULLETPROOF VEST" "БРОНЕЖИЛЕТ"
+    string "REVOLVER" "РЕВОЛЬВЕР"
+    string "BUCKSHOT" "КАРТЕЧЬ"
+    string "FIND THE BLUE KEY" "ИЩИТЕ СИНИЙ КЛЮЧ"
+    string "FIND THE RED KEY" "ИЩИТЕ КРАСНЫЙ КЛЮЧ"
+    string "FIND THE YELLOW KEY" "ИЩИТЕ ЖЕЛТЫЙ КЛЮЧ"
+    string "WEAPON LOWERED" "ОРУЖИЕ : ОПУЩЕНО"
+    string "WEAPON RAISED" "ОРУЖИЕ : ПОДНЯТО"
+    string "WATCH OUT!" "БЕРЕГИСЬ !"
+    string "AUTOMATIC CONTROL" "АВТОМАТИЧЕСКОЕ УПРАВЛЕНИЕ"
+    string "ACCESS DENIED" "ДОСТУП ЗАКРЫТ"
+    string "NAPALM FUEL" "ТОПЛИВО ДЛЯ НАПАЛМА"
+    string "SECRET MOVE" "СЕКРЕТНЫЙ ПРИЕМ"
+    string "WEAPON MODE ON" "ОРУЖИЕ : ВКЛ"
+    string "WEAPON MODE OFF" "ОРУЖИЕ : ВЫКЛ"
+    string "FOLLOW MODE OFF" "СЛЕЖЕНИЕ ЗА ИГРОКОМ : ВЫКЛ"
+    string "FOLLOW MODE ON" "СЛЕЖЕНИЕ ЗА ИГРОКОМ : ВКЛ"
+    string "WALK" "ХОДЬБА"
+    string "RUN" "БЕГ"
+    string "THIS DOOR OPENS ELSEWHERE" "ЭТА ДВЕРЬ ОТКРЫВАЕТСЯ ИНАЧЕ"
+    string "PILL: HEALTH +20" "ТАБЛЕТКА : ЖИЗНЬ +20"
+    string "AIRTANK" "КИСЛОРОДНЫЙ БАЛЛОН"
+    string "MUSIC: ON" "МУЗЫКА : ВКЛ"
+    string "MUSIC: OFF" "МУЗЫКА : ВЫКЛ"
+    string "SCROLL MODE: ON" "ПРОКРУТКА КАРТЫ : ВКЛ"
+    string "SCROLL MODE: OFF" "ПРОКРУТКА КАРТЫ : ВЫКЛ"
+    string "BRIGHTNESS LEVEL: SIX" "УРОВЕНЬ ЯРКОСТИ : 6"
+    string "BRIGHTNESS LEVEL: SEVEN" "УРОВЕНЬ ЯРКОСТИ : 7"
+    string "BRIGHTNESS LEVEL: EIGHT" "УРОВЕНЬ ЯРКОСТИ : 8"
+    string "WE'VE ALREADY BEEN HERE" "ЗДЕСЬ МЫ УЖЕ БЫЛИ"
+    string "* MEMORIAL PHOTO *" "* ПАМЯТНОЕ ФОТО *"
+    string "BLUE POISON: HEALTH -20" "СИНИЙ ЯД : ЖИЗНЬ - 20"
+    string "RED POISON: HEALTH -20" "КРАСНЫЙ ЯД : ЖИЗНЬ - 20"
+    string "TOO HOT!" "ЖАРКОВАТО !"
+    string "VIEW MODE OFF" "ВИД СО СТОРОНЫ : ВЫКЛ"
+    string "VIEW MODE ON" "ВИД СО СТОРОНЫ : ВКЛ"
+    string "SHOW MAP: ON" "КАРТА ВКЛЮЧЕНА"
+    string "CLIPPING: ON" "СТОЛКНОВЕНИЯ : ВКЛ"
+    string "CLIPPING: OFF" "СТОЛКНОВЕНИЯ : ВЫКЛ"
+    string "!!! INCORRECT VERSION !!!" "!!! НЕСОВМЕСТИМАЯ ВЕРСИЯ !!!"
+    string "CAN SAVE ONLY WHEN ALIVE" "СОХРАНЯЕМ ТОЛЬКО ЖИВЫХ"
+    string "GOT ALL WEAPONS/AMMO" "ПОЛУЧЕНЫ ВСЕ ОРУЖИЕ И БОЕПРИПАСЫ"
+    string "GOT ALL INVENTORY" "ПОЛУЧЕНЫ ВСЕ ПРЕДМЕТЫ"
+    string "GOT ALL KEYS" "ПОЛУЧЕНЫ ВСЕ КЛЮЧИ"
+    string "MAP HAS A DIFFERENT NUMBER OF PLAYERS" "В СОХРАНЕНИИ ДРУГОЕ ЧИСЛО ИГРОКОВ"
+}

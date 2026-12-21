@@ -60,6 +60,30 @@ BuildLauncher:
 - put liquidator.zip into Data\Addons\Duke3D\Campaigns folder
 - launch from the Duke Nukem 3D Campaigns menu
 
+Optional Russian translation for EDuke32 and Rednukem
+
+In BuildLauncher, enable "Russian translation" in the campaign options.
+Leave it unchecked for English. This requires a BuildLauncher version
+that supports CON options. The Russian option sets RU.CON as the main
+script and loads ru.def after liquid.def. Both language options use the
+original voice recordings.
+
+For manual launches, use these commands with the game data available.
+
+  eduke32 -x RU.CON -h liquid.def -mh ru.def
+  rednukem -x RU.CON -h liquid.def -mh ru.def
+
+EDuke32 uses the default language (en) for the translation. It covers
+gameplay messages, main menus, episode and difficulty names, level titles
+and common prompts. Some settings and engine messages remain in English.
+
+Rednukem uses Russian gameplay messages and artwork. Its menus
+and level titles remain in English.
+
+The original DOS controls screen may differ from your key bindings.
+The message font uses 18 punctuation slots for Cyrillic letters, so some
+punctuation in chat or custom messages can appear as Cyrillic.
+
 
 ==========================================================================
 LINKS
@@ -97,6 +121,7 @@ CHANGELOG
 Version 2.0 (TBA)
 ---------------------------
 + Added Rednukem support using the same game scripts as EDuke32
++ Added an optional Russian translation for EDuke32 and Rednukem
 * Translated more signs, graffiti, logos and interface graphics into English
 * Fixed a startup hang after the Liquidator logo in Rednukem
 * Hid the Duke Nukem 3D Atomic Edition logo and disabled the Duke demo
@@ -133,6 +158,7 @@ Version 2.0 (TBA)
   damaging you through walls
 * Red crystals now stay in place after the warning and explode once
   with a smaller blast radius and less damage
+* Restored the original Russian voice recordings for both languages
 * Restored VICTORIA.MID from the original CD
 * Fixed the missing bat alert sound in Night of a Thousand Horrors
 * Fixed the missing sound when recovering from low health
