@@ -3446,7 +3446,7 @@ ifspritepal 0
 		ifcount 96
 			{
 				action ALUZA10 cstat 257 spritepal 8
-				ifactioncount 1 { soundonce MEMA_RECOG }
+                soundonce MEMA_RECOG
 			}
 	}
 
@@ -3454,13 +3454,13 @@ ifspritepal 2
 	{
 		sizeto 11 15 sizeto 11 15 sizeto 11 15
 		ifcansee ifpdistl 5000 ifaction 0
-		ifcount 96
-							{
-								strength MERCURYSTRENGTH
-								action ALUZA10 cstat 257 spritepal 2
-								ifactioncount 1 { soundonce MEMA_RECOG }
-							}
-	}
+        ifcount 96
+        {
+            strength MERCURYSTRENGTH
+            action ALUZA10 cstat 257 spritepal 2
+            soundonce MEMA_RECOG
+        }
+    }
 
 	ifactioncount 3 ifrnd 16 ifspritepal 2 { addphealth -2 spawn APPLE soundonce SHORT_CIRCUIT }
 	ifactioncount 8	{ cactor MERCURY }

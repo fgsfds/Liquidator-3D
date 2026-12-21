@@ -113,6 +113,7 @@ Version 2.0 (TBA)
 * Fixed Shadows surviving lethal explosions
 * Fixed sharks getting stuck in their attack when unable to reach you
 * Fixed LBALLE dodging upward into low ceilings
+* Fixed electrical puddle effects and restored their activation sound
 * Fixed repeated reload sounds during enemy attacks
 
 
