@@ -110,6 +110,11 @@ Version 2.0 (TBA)
 * Fixed scuba gear running its pickup effect twice
 * Blue potions now restore 100 health, capped at 200 HP
 * Fixed incorrect kill counts when enemies took nonlethal damage
+* Enemies now die at exactly 0 HP in both EDuke32 and Rednukem
+* Fixed Demons, Green Demons and Spectrals counting as multiple kills
+  when hit during their death animations
+* Fixed Sandman split forms starting at 0 HP. They now have 1 HP
+* Sandmen no longer deal contact damage while dying
 * Fixed Shadows surviving lethal explosions
 * Fixed sharks getting stuck in their attack when unable to reach you
 * Fixed LBALLE dodging upward into low ceilings

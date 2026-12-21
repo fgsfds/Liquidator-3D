@@ -69,6 +69,7 @@ state getcode
     state hidepickup
 ends
 
+// Use ifstrength 0 for lethal hits. Rednukem ifdead requires negative HP for enemies.
 state delete_enemy
     killit
 ends
@@ -747,7 +748,7 @@ state flower10
     }
     ifhitweapon
     {
-        ifdead
+        ifstrength 0
         {
             spritepal 8
             addkills 1
@@ -1951,6 +1952,7 @@ enda
 
 move NEWSANMY
 
+// The two split forms inherit zero HP from their shells. Keep them one-hit enemies.
 state del10
     ifspawnedby SANDMAN
     {
@@ -1961,6 +1963,7 @@ state del10
         {
             move NEWSANMY geth
             cstat 257
+            strength 1
             cactor SANDMAN
         }
     }
@@ -1995,6 +1998,7 @@ state del11
         {
             move NEWSANMY geth
             cstat 257
+            strength 1
             cactor SANDMAN
         }
     }
@@ -2441,7 +2445,7 @@ state checkspecthit
         action ASPECTSUFFERDEAD
         break
     }
-    ifdead
+    ifstrength 0
     {
         addkills 1
         ifwasweapon RPG
@@ -2589,6 +2593,8 @@ state spectcode
                 cstat 258
             }
         }
+        // The initial lethal hit already awarded this kill.
+        break
     }
     else ifaction ASPECTDYING
     {
@@ -2598,6 +2604,7 @@ state spectcode
     else ifaction ASPECTSUFFERING
     {
         state spectsufferingstate
+        ifaction ASPECTSUFFERDEAD break
         ifhitweapon state checkspecthit
         break
     }
@@ -2826,7 +2833,7 @@ ends
 
 state checkdemonhit
     ifrnd 24 { spawn EXPLOSION2BOT }
-    ifdead
+    ifstrength 0
     {
         addkills 1
         ifwasweapon RPG
@@ -2917,7 +2924,10 @@ actor DEMON DEMSTRENGTH
         else ifai AIDEMTHINK
             state demonthinkstate
         else ifai AIDEMDYING
+        {
             state demondyingstate
+            break
+        }
         else ifai AIDEMSPIT
         {
             ifcount 26
@@ -2952,7 +2962,7 @@ ai AILBALLEDODGE           LBALLEFRAMES LBALLEBULLVELS dodgebullet geth
 ai AILBALLEDODGEUP         LBALLEFRAMES LBALLERISE getv geth
 
 state checklinballhitstate
-    ifdead
+    ifstrength 0
     {
         addkills 1
         guts JIBS5 20
@@ -3750,7 +3760,7 @@ ends
 state checkwizzahitstate
     ai AIWIZZLOBBED
     ifspritepal 3 { ai AIWIZZGOBACK }
-    ifdead
+    ifstrength 0
     {
         addkills 1
         ai AIWIZZDYING
@@ -4053,7 +4063,7 @@ state mercuryshootenemy
 ends
 
 state checkmercuryhitstate
-    ifdead
+    ifstrength 0
     {
         sound MEMA_DYING
         addkills 1
@@ -4286,7 +4296,7 @@ ends
 
 state checksanmanhitstate
     ifspritepal 7 ifrnd 96 { spawn SNAKEMASK }
-    ifdead
+    ifstrength 0
     {
         ifspritepal 5
         {
@@ -4361,6 +4371,7 @@ state sanmancode
 ends
 
 state bossmy10
+    ifai AISANDMANDYING break
     ifpdistl 1024
     {
         addphealth -1
@@ -8043,7 +8054,7 @@ ends
 
 state checkngrdhit
     debris SCRAP3 1
-    ifdead
+    ifstrength 0
     {
         addkills 1
         ifwasweapon RPG
@@ -8118,7 +8129,11 @@ actor GREENDEMON 100
             state ngrdshootstate
         else ifai AINGRDFLEENEMY
             state ngrdfleestate
-        else ifai AINGRDDYING state ngrddyingstate
+        else ifai AINGRDDYING
+        {
+            state ngrddyingstate
+            break
+        }
     }
     ifhitweapon state checkngrdhit
 enda
