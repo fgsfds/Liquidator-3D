@@ -231,8 +231,6 @@ action ACRYSTAL20              0 4 1 1 40
 action ACRYSTAL30              0 4 1 1 40
 action ACRYSTAL40              0 4 1 1 40
 
-move CRYFACE                 30 -52
-
 state crystal20
     ifspawnedby WATERFOUNTAINBROKE
         sizeto 5 5
@@ -240,16 +238,16 @@ state crystal20
     else
         sizeto 5 5
     cstat 258
-    ifpdistl RETRIEVEDISTANCE ifcansee
+    ifpdistl RETRIEVEDISTANCE ifcanseetarget
     {
-        ifhitspace
+        ifhitspace ifphealthl MAXPLAYERHEALTH
         {
             addphealth 100
             soundonce HEALTH
         }
         ifmove RESPAWN_ACTOR_FLAG ifp pshrunk { }
         else ifp palive ifcount 6 ifpdistl RETRIEVEDISTANCE ifhitspace
-            ifpinventory GET_SHIELD SHIELD_AMOUNT ifcanseetarget
+            ifpinventory GET_SHIELD SHIELD_AMOUNT
             {
                 addinventory GET_SHIELD SHIELD_AMOUNT
                 ifspawnedby SHIELD state getcode
@@ -275,25 +273,21 @@ state crystal20
         }
         ifspritepal 9
         {
-            ifhitspace ifactioncount 4 { action ACRYSTAL10 }
+            ifhitspace ifactioncount 4
+            {
+                // Leave the armed crystal in place so the player can retreat.
+                action ACRYSTAL10
+                spritepal 10
+                soundonce MAGICRYSTALL
+            }
         }
     }
-    ifaction ACRYSTAL10 { spritepal 10 }
-    ifspritepal 10
+    ifaction ACRYSTAL10 ifactioncount 16
     {
-        ifactioncount 0
-        {
-            soundonce MAGICRYSTALL
-            move CRYFACE faceplayer
-        }
-        ifactioncount 16
-        {
-            soundonce GLASS_HEAVYBREAK
-            spritepal 2
-            lotsofglass 30
-            hitradius 4096 1000 1000 1000 1000
-        }
-        ifactioncount 18 { killit }
+        soundonce GLASS_HEAVYBREAK
+        lotsofglass 30
+        hitradius 1536 10 20 35 50
+        killit
     }
 ends
 

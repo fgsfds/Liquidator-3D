@@ -121,6 +121,8 @@ Version 2.0 (TBA)
 * Fixed sharks getting stuck in their attack when unable to reach you
 * Fixed LBALLE dodging upward into low ceilings
 * Fixed electrical puddle effects and restored their activation sound
+* Red crystals now stay in place after the warning and explode once
+  with a smaller blast radius and less damage
 * Restored VICTORIA.MID from the original CD
 * Fixed repeated reload sounds during enemy attacks
 
