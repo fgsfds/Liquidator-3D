@@ -2,7 +2,7 @@
 Liquidator
 ==========================================================================
 
-Version:                   1.5
+Version:                   2.0
 Release Date:              TBA
 Original developer:        А.В.Т., Partizan Software
 Publisher:                 Акелла / Akella Company
@@ -93,6 +93,17 @@ Dzierzan (https://twitter.com/Dzierzan23)
 ==========================================================================
 CHANGELOG
 ==========================================================================
+
+Version 2.0 (TBA)
+---------------------------
++ Added Rednukem support using the same game scripts as EDuke32
+* Fixed a startup hang after the Liquidator logo in Rednukem
+* Hid the Duke Nukem 3D Atomic Edition logo and disabled the Duke demo
+* Converted ART files to indexed PNG tiles and moved unused art to a
+  separate folder
+* Fixed oversized pickup icons on the native HUD in both ports
+* Restored the original DOS sizes for ammo and armor pickups
+
 
 Version 1.5 (02.10.2025)
 ---------------------------
