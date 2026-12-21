@@ -36,15 +36,30 @@ ends
 
 move RESPAWN_ACTOR_FLAG
 
-state getcode
-     soundonce HERO_GET
-     ifrespawn
+// Both ports reset the actor count on move. Keep hidden pickups out of
+// pickup and damage logic until the delay has elapsed.
+state waitforpickup
+    ifcount RESPAWNITEMTIME
+    {
+        move 0
+        cstat 0
+    }
+    else cstat 32768
+ends
+
+state hidepickup
+    ifrespawn
     {
         move RESPAWN_ACTOR_FLAG
-        spawn RESPAWNMARKERRED
         cstat 32768
+        spawn RESPAWNMARKERRED
     }
     else killit
+ends
+
+state getcode
+    soundonce HERO_GET
+    state hidepickup
 ends
 
 state delete_enemy killit ends
@@ -499,13 +514,7 @@ state getweaponcode
 	state randgetweapsnds
 	palfrom 32 0 32
     ifgotweaponce 1 break
-    ifrespawn
-    {
-        move RESPAWN_ACTOR_FLAG
-        spawn RESPAWNMARKERRED
-        cstat 32768
-    }
-    else killit
+    state hidepickup
 ends
 
 state quikweaponget
@@ -515,93 +524,107 @@ state quikweaponget
     killit
 ends
 
-actor SHIELD sizeto 42 33
+actor SHIELD
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    sizeto 42 33
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifhitspace ifpdistl 900
     		ifpinventory GET_SHIELD SHIELD_AMOUNT
         ifcanseetarget
     {
         addinventory GET_SHIELD SHIELD_AMOUNT quote 67
-        ifspawnedby SHIELD state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby SHIELD state getcode
         else state quikget
     }
 enda
 
-actor AIRTANK sizeto 9 7
+actor AIRTANK
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    sizeto 9 7
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifhitspace ifpdistl 900 ifpinventory GET_SCUBA SCUBA_AMOUNT
         ifcanseetarget
     {
-        addinventory GET_SCUBA SCUBA_AMOUNT quote 39 state getcode
-        ifspawnedby AIRTANK state getcode
+        addinventory GET_SCUBA SCUBA_AMOUNT quote 39
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby AIRTANK state getcode
         else state quikget
     }
 enda
 
-actor BULLET cstat 257 sizeto 9 9
+actor BULLET
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257 sizeto 9 9
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifcount 6 ifpdistl RETRIEVEDISTANCE ifcanseetarget
     {
         addammo PISTOL_WEAPON PISTOLBULLETAMOUNT quote 65
-        ifspawnedby BULLET state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby BULLET state getcode
         else state quikget
     }
 state vz10
 enda
 
-actor SHOTGUNBULLET cstat 257
+actor SHOTGUNBULLET
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257
     fall sizeto 21 21
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifcount 6 ifpdistl RETRIEVEDISTANCE ifcanseetarget
     {
         addammo SHOTGUN_WEAPON SHOTGUNBULLETAMOUNT quote 69
-        ifspawnedby SHOTGUNBULLET state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby SHOTGUNBULLET state getcode
         else state quikget
     }
 state vz10
 enda
 
 actor BULLETLOTS
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifcount 6 ifpdistl RETRIEVEDISTANCE ifcanseetarget
     {
         addammo PISTOL_WEAPON 12 quote 65
-        ifspawnedby BULLETLOTS state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby BULLETLOTS state getcode
         else state quikget
     }
 enda
 
-actor BATTERYBULLET cstat 257 sizeto 23 23
+actor BATTERYBULLET
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257 sizeto 23 23
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
         addammo CHAINGUN_WEAPON CHAINGUNBULLETAMOUNT quote 63
-        ifspawnedby BATTERYBULLET state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby BATTERYBULLET state getcode
         else state quikget
     }
 state vz10
 enda
 
-actor RPGBULLET cstat 257 sizeto 30 22
+actor RPGBULLET
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257 sizeto 30 22
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
         addammo RPG_WEAPON RPGBULLETBOX quote 64
-        ifspawnedby RPGBULLET state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby RPGBULLET state getcode
         else state quikget
     }
 state vz10
 enda
 
-actor HBOMBBULLET cstat 257 sizeto 20 20
+actor HBOMBBULLET
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257 sizeto 20 20
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
         ifgotweaponce 0 break
@@ -609,29 +632,33 @@ actor HBOMBBULLET cstat 257 sizeto 20 20
         addweapon HANDBOMB_WEAPON 1 soundonce HERO_GET quote 55
         addammo HANDBOMB_WEAPON HANDBOMBBOX
 
-        ifspawnedby HBOMBBULLET state getweaponcode
+        ifspawnedby RESPAWN state getweaponcode
+        else ifspawnedby HBOMBBULLET state getweaponcode
         else state quikweaponget
     }
 state vz10
 enda
 
-actor RPGSPRITE cstat 257 sizeto 13 13
+actor RPGSPRITE
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257 sizeto 13 13
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
         ifgotweaponce 0 break
 
         addweapon RPG_WEAPON RPGBULLETBOX quote 56
-        ifspawnedby RPGSPRITE state getweaponcode
+        ifspawnedby RESPAWN state getweaponcode
+        else ifspawnedby RPGSPRITE state getweaponcode
         else state quikweaponget
     }
 state vzsp10
 enda
 
-actor SHOTGUNSPRITE cstat 257
+actor SHOTGUNSPRITE
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257
     fall sizeto 12 12
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
         ifspawnedby SKELETON
@@ -647,7 +674,8 @@ actor SHOTGUNSPRITE cstat 257
             ifgotweaponce 0 break
             addweapon SHOTGUN_WEAPON SHOTGUNBULLETAMOUNT quote 57
         }
-        ifspawnedby SHOTGUNSPRITE state getweaponcode
+        ifspawnedby RESPAWN state getweaponcode
+        else ifspawnedby SHOTGUNSPRITE state getweaponcode
         else state quikweaponget
     }
 state vzsp10
@@ -657,6 +685,7 @@ action AFLASHAPPLE     3668 5 1 1 15
 action AFLASHAPPL10     3668 5 1 1 10
 action AFLASHGRAPES  3699 9 1 1 10
 action AFLASHGRAP10  3699 9 1 1 10
+// AAPGR displays full-size fruit art. Apply pickup scale on the first tick.
 action AAPGR  -13
 action AAPSHADOW 48
 action ANEWFLASHAP1 1266 3 1 1 15
@@ -679,27 +708,37 @@ state agentget
 ends
 
 actor APPLE
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
 ifspawnedby RESPAWN
 {
 	action AAPGR
-	sizeto 2 2
+	sizeat 2 2
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifphealthl MAXPLAYERHEALTH
     {
         addphealth 30 quote 62
-        ifspawnedby APPLE state getcode
-        else state quikget
+        state getcode
     }
 }
 ifspritepal 3 ifactioncount 5 { killit }
 ifspawnedby PUDDLE
-	{
-		sizeto 5 5
-		ifmove 0 { cstat 32768 action ANEWFLASHAP1 ifactioncount 3 { move FLASHDOUN geth } }
-		ifmove FLASHDOUN iffloordistl 50 { move FLASHFLASH geth action ANEWFLASHAP2 cstat 128 }
-		ifactioncount 3 { killit }
-	}
+{
+    sizeto 5 5
+    ifmove 0
+    {
+        ifaction ANEWFLASHAP1
+        {
+            ifactioncount 3 { move FLASHDOUN getv resetactioncount }
+        }
+        else { cstat 32768 action ANEWFLASHAP1 }
+    }
+    ifmove FLASHDOUN
+    {
+        iffloordistl 50 { move FLASHFLASH geth action ANEWFLASHAP2 cstat 128 }
+        else ifactioncount 3 killit
+    }
+    ifaction ANEWFLASHAP2 ifactioncount 3 killit
+}
 ifspawnedby MERCURY
 	{
 		sizeto 5 5
@@ -711,38 +750,40 @@ state agentget
 enda
 
 actor GRAPES
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
 ifspawnedby RESPAWN
 {
 	action AAPGR
-	sizeto 3 3
+	sizeat 3 3
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifphealthl MAXPLAYERHEALTH
     {
         addphealth 10 quote 61
-        ifspawnedby GRAPES state getcode
-        else state quikget
+        state getcode
     }
 }
 ifspritepal 3 { ifactioncount 9 { killit } }
 enda
 
-actor MEDICINE sizeto 5 4
+actor MEDICINE
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    sizeto 5 4
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifhitspace ifpdistl 900
         ifpinventory GET_MEDICINE MEDICINE_AMOUNT ifcanseetarget
     {
         addinventory GET_MEDICINE MEDICINE_AMOUNT quote 3
 
-        ifspawnedby MEDICINE state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby MEDICINE state getcode
         else state quikget
     }
 enda
 
-actor REVOLVER cstat 257 sizeto 3 3
+actor REVOLVER
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257 sizeto 3 3
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
     	quote 68
@@ -750,7 +791,8 @@ actor REVOLVER cstat 257 sizeto 3 3
         ifgotweaponce 0 break
 
         addweapon PISTOL_WEAPON 12
-        ifspawnedby REVOLVER state getweaponcode
+        ifspawnedby RESPAWN state getweaponcode
+        else ifspawnedby REVOLVER state getweaponcode
         else state quikweaponget
     }
 state vzsp10
@@ -777,29 +819,33 @@ ends
 
 actor VERYHOT BOMBTOUGH fall state fire9 state fire10 state fire20 state fire30 enda
 
-actor UZISPRITE cstat 257
+actor UZISPRITE
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257
 	sizeto 10 10
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
         ifgotweaponce 0 break
 
         addweapon CHAINGUN_WEAPON 50 quote 54
-        ifspawnedby UZISPRITE state getweaponcode
+        ifspawnedby RESPAWN state getweaponcode
+        else ifspawnedby UZISPRITE state getweaponcode
         else state quikweaponget
     }
 state vzsp10
 enda
 
-actor FLAMETHROWER cstat 257 sizeto 12 12
+actor FLAMETHROWER
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    cstat 257 sizeto 12 12
    fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
         ifgotweaponce 0 break
         addweapon SHRINKER_WEAPON 10 quote 60
-        ifspawnedby FLAMETHROWER state getweaponcode
+        ifspawnedby RESPAWN state getweaponcode
+        else ifspawnedby FLAMETHROWER state getweaponcode
         else state quikweaponget
     }
 state vzsp10
@@ -2858,19 +2904,28 @@ state atom11
 state atom12
 enda
 
-state atom10 fall
-    ifmove RESPAWN_ACTOR_FLAG
-    ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
-        ifphealthl MAXPLAYERBLUEHEALTH
-		ifcansee ifhitspace ifpdistl 1024
-    { tip
-        { addphealth 100 palfrom 52 0 50 quote 19
-        ifspawnedby BLUEHEALTH state getcode soundonce HEALTH
-        killit }
+state atom10
+    fall
+    ifp pshrunk break
+    ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
+    ifphealthl MAXPLAYERBLUEHEALTH ifcansee ifhitspace
+    {
+        tip
+        // Both ports allow double health only while the actor is tile 100.
+        cactor BLUEHEALTH
+        addphealth 100
+        palfrom 52 0 50 quote 19
+        cactor FORPITCHER3
+        soundonce HEALTH
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby BLUEHEALTH state getcode
+        else killit
     }
 ends
 
-actor FORPITCHER3  fall sizeto 10 10 cstat 257
+actor FORPITCHER3
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    fall sizeto 10 10 cstat 257
 state atom10
 enda
 
@@ -2904,18 +2959,20 @@ enda
 
 state freez11
 	fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifcount 6 ifpdistl RETRIEVEDISTANCE ifpinventory GET_SHIELD SHIELD_AMOUNT
         ifcansee ifhitspace ifpdistl 1024
     { tip
        { addinventory GET_SHIELD SHIELD_AMOUNT palfrom 52 0 50 quote 38
         soundonce HEALTH
-        ifspawnedby SHIELD state getcode
-        killit }
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby SHIELD state getcode
+        else killit }
     }
 ends
 
-actor  FORPITCHER2  fall sizeto 10 10 cstat 257
+actor FORPITCHER2
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    fall sizeto 10 10 cstat 257
 state freez11
 enda
 
@@ -3290,13 +3347,15 @@ actor SNAKEMASK 30 ASNEMA10
 enda
 
 
-actor CRYSTALBULLET sizeto 17 17 cstat 257
+actor CRYSTALBULLET
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    sizeto 17 17 cstat 257
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
         addammo SHRINKER_WEAPON CRYSTALBULLETAMOUNT quote 78
-        ifspawnedby CRYSTALBULLET state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby CRYSTALBULLET state getcode
         else state quikget
     }
 state vz10
@@ -3447,8 +3506,9 @@ state palfall
 	ifspritepal 23 { fall }
 ends
 
-actor BLUEKEY state palfall sizeto 49 48
-    ifmove RESPAWN_ACTOR_FLAG
+actor BLUEKEY
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    state palfall sizeto 49 48
     ifp pshrunk { } else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     ifhitspace
     {
@@ -4006,28 +4066,30 @@ actor IDOL 0 ASHMOR smorh faceplayer cstat 0 state shmort sizeto 20 14 enda
 
 action ALIM -715
 actor LIMON
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
 	action ALIM
 	sizeto 5 5 cstat 0
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifpdistl RETRIEVEDISTANCE ifcount 6 ifphealthl MAXPLAYERHEALTH
     {
         addphealth 25 quote 6
-        ifspawnedby LIMON state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby LIMON state getcode
         else state quikget
     }
 enda
 
 action AKIWI -724
 actor KIWI
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
 	action AKIWI
 	sizeto 8 5 cstat 0
     fall
-    ifmove RESPAWN_ACTOR_FLAG
     ifp pshrunk { } else ifpdistl RETRIEVEDISTANCE ifcount 6 ifphealthl MAXPLAYERHEALTH
     {
         addphealth 15 quote 37
-        ifspawnedby KIWI state getcode
+        ifspawnedby RESPAWN state getcode
+        else ifspawnedby KIWI state getcode
         else state quikget
     }
 enda
@@ -4035,17 +4097,19 @@ enda
 action APER -1006 1 1 1 30
 action APER1 -679 1 1 1 30
 
-actor PEPER 0 APER sizeto 1 3 fall
+actor PEPER 0 APER
+    ifmove RESPAWN_ACTOR_FLAG { state waitforpickup break }
+    sizeto 1 3 fall
 	ifaction APER { cstat 32768 ifactioncount 5 { action APER1 } }
 	ifaction APER1
 	{
 		cstat 0
-		ifmove RESPAWN_ACTOR_FLAG
    		ifp pshrunk { } else ifpdistl RETRIEVEDISTANCE ifcount 96 ifphealthl MAXPLAYERHEALTH
     			{
         		addphealth 20 quote 88
-       			ifspawnedby PEPER state getcode
-        		else state quikget
+                ifspawnedby RESPAWN state getcode
+                else ifspawnedby PEPER state getcode
+                else state quikget
     			}
     }
 enda

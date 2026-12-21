@@ -23,6 +23,8 @@ tilefromtexture 30 { file "tiles/30.png" xoffset 0 yoffset 0 }
 tilefromtexture 31 { file "tiles/31.png" xoffset 0 yoffset 0 }
 tilefromtexture 33 { file "tiles/33.png" xoffset 0 yoffset 0 }
 tilefromtexture 37 { file "tiles/37.png" xoffset 0 yoffset 0 }
+// REPEATSPAWN needs a blank frame. Duke's FREEZEAMMO animates into the fruit tiles.
+animtilerange 37 37 0 0
 tilefromtexture 38 { file "tiles/38.png" xoffset 0 yoffset 0 }
 tilefromtexture 39 { file "tiles/39.png" xoffset 0 yoffset 0 }
 // Shared HUD and pickup tiles use small indexed bases and full-resolution overlays.
