@@ -109,6 +109,9 @@ Version 2.0 (TBA)
   triggers. Enemy drops remain single-use
 * Fixed scuba gear running its pickup effect twice
 * Blue potions now restore 100 health, capped at 200 HP
+* Fixed incorrect kill counts when enemies took nonlethal damage
+* Fixed Shadows surviving lethal explosions
+* Fixed sharks getting stuck in their attack when unable to reach you
 * Fixed LBALLE dodging upward into low ceilings
 * Fixed repeated reload sounds during enemy attacks
 

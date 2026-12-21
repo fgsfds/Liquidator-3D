@@ -92,7 +92,7 @@ state shark10
     {
         ifcount 2
         {
-       ifpdistl 1024 { spawn WATERBUBBLE spawn WATERBUBBLE spawn WATERBUBBLE spawn WATERBUBBLE }
+            ifpdistl 1024 { spawn WATERBUBBLE spawn WATERBUBBLE spawn WATERBUBBLE spawn WATERBUBBLE }
             ifpdistl 1280
             {
                 ifp palive ifcanshoottarget
@@ -106,18 +106,15 @@ state shark10
                 move SHARKFLEEVELS fleeenemy
             }
         }
-        else ifnotmoving
-            { ifcount 32 { action ASHARKCRUZING move SHARKVELS randomangle geth } }
-        else ifcount 48 ifrnd 2
-            { action ASHARKCRUZING move SHARKFASTVELS randomangle geth }
+        // A bite switches to flee. Only time out an attack still in progress.
+        ifaction ASHARKATACK ifcount 32
+        {
+            ifnotmoving { action ASHARKCRUZING move SHARKVELS randomangle geth }
+            else ifcount 48 { action ASHARKCRUZING move SHARKFASTVELS randomangle geth }
+        }
     }
-    ifhitweapon
-    	{
-    	   		addkills -1
-	       		ifdead
-       			addkills -1
-				ifstrength 0 { spritepal 2 sound SQUISHED debris SCRAP3 10 ifrnd 256 { killit } }
-    	}
+    // Sharks are excluded from the level's enemy total.
+    ifhitweapon ifstrength 0 { spritepal 2 sound SQUISHED debris SCRAP3 10 killit }
 sizeto 15 15
 ends
 
@@ -2045,10 +2042,10 @@ state skeldivestate
 ends
 
 state checkskelhitstate
-	addkills 1 guts JIBS2 5 guts JIBS1 1
+    guts JIBS2 5 guts JIBS1 1
     ifstrength 30 { move SKELSTOPPED geth action ASKELDY10 soundonce SKEL_ROAM2 }
 	ifstrength 10 { spritepal 11 action SKELDYMY }
-   ifdead
+    ifstrength 0
     {
     	state frower
         addkills 1
@@ -2794,16 +2791,13 @@ state holo9
 			action AHOLO20
 			sizeto 10 10 sizeto 10 10 sizeto 10 10 sizeto 10 10
 			move HOLOMER10 faceplayerslow
-			ifnotmoving { ifrnd 4 { strength 0 spritepal 20 } }
-			ifhitweapon
-				{
-				addkills 1
-				ifdead
-					{
-					strength 0 spritepal 20
-					addkills 1
-					}
-				}
+            // Check damage before stuck cleanup can set strength to zero.
+            ifhitweapon ifstrength 0
+            {
+                addkills 1
+                strength 0 spritepal 20
+            }
+            ifspritepal 11 ifnotmoving ifrnd 4 { strength 0 spritepal 20 }
 		}
 ends
 
@@ -2856,15 +2850,12 @@ state holo12
 		}
 ends
 state steWWW
-	ifhitweapon
-	{
-	   	addkills 1
-    	ifstrength 0
-    	{
-    		sound SQUISHED spawn TRASH spawn TRASH spawn TRASH spawn TRASH ifrnd 256 { killit }
-		}
-	}
-	ifpdistl 1024 iffloordistl 30 { move WEAMFLY jumptoplayer }
+    ifhitweapon ifstrength 0
+    {
+        addkills 1
+        sound SQUISHED spawn TRASH spawn TRASH spawn TRASH spawn TRASH killit
+    }
+    ifpdistl 1024 iffloordistl 30 { move WEAMFLY jumptoplayer }
 ends
 state holo13
 		ifspritepal 3 { state holo11 }
@@ -3021,15 +3012,18 @@ state mer11
 		soundonce RPG_EXPLODE ifrnd 256 { killit }
 	}
 ends
+state bombdestroyed
+    addkills 1
+    soundonce RPG_EXPLODE
+    killit
+ends
+
 state mer12
     ifhitweapon
     {
-    addkills 1
-    ifstrength 0 { spawn EXPLOSION2 soundonce RPG_EXPLODE killit }
-    	{
-        	ifwasweapon RADIUSEXPLOSION { soundonce RPG_EXPLODE killit }
-        	ifwasweapon RPG { soundonce RPG_EXPLODE killit }
-    	}
+        ifstrength 0 { spawn EXPLOSION2 state bombdestroyed }
+        else ifwasweapon RADIUSEXPLOSION state bombdestroyed
+        else ifwasweapon RPG state bombdestroyed
     }
 ends
 actor NEWBOMB state mer11 state mer12 enda
@@ -3060,20 +3054,12 @@ state fish20
 ends
 
 state newfish10
-	ifhitweapon
-			{
-				move FISH10 dodgebullet
-    			addkills 1
-    			soundonce SQUISHED
-    			ifstrength 0 { debris SCRAP3 2 killit }
-	ifdead
-        				{
-            				addkills 1
-            				ifwasweapon RADIUSEXPLOSION { sound SQUISHED state delete_enemy }
-            				else ifwasweapon RPG { sound SQUISHED state delete_enemy }
-							sound SQUISHED
-        				}
-			}
+    ifhitweapon
+    {
+        move FISH10 dodgebullet
+        soundonce SQUISHED
+        ifstrength 0 { addkills 1 debris SCRAP3 2 killit }
+    }
 ends
 
 actor ALLFISH FISHSTRENGTH AFISH30
@@ -3328,11 +3314,11 @@ ifspritepal 4 { spritepal 2 sound SQUISHED debris SCRAP3 5 ifrnd 256 { killit } 
 ends
 
 state masksna20
-	ifhitweapon
-	{
-	   	addkills 1
-    	ifstrength 0 { spritepal 2 sound SQUISHED debris SCRAP3 5 ifrnd 256 { killit } }
-	}
+    ifhitweapon ifstrength 0
+    {
+        addkills 1
+        spritepal 2 sound SQUISHED debris SCRAP3 5 killit
+    }
 	ifpdistl 1024
 		{
 			iffloordistl 100
@@ -3480,23 +3466,18 @@ ifspritepal 2
 	ifactioncount 8	{ cactor MERCURY }
 ends
 state newmerdead10
-				ifhitweapon
-			{
-    			addkills 1
-    			soundonce SQUISHED
-    			ifstrength 0
-    				{
-    					ifspritepal 2 { debris SCRAP3 5 killit }
-    					ifspritepal 0 { spritepal 7 debris SCRAP3 5 killit }
-    				}
-					ifdead
-        				{
-            				addkills 1
-            				ifwasweapon RADIUSEXPLOSION { sound SQUISHED state delete_enemy }
-            				else ifwasweapon RPG { sound SQUISHED state delete_enemy }
-							sound SQUISHED
-        				}
-			}
+    // The puddle is a hazard. MERCURY handles its own kill after transformation.
+    ifhitweapon
+    {
+        soundonce SQUISHED
+        ifstrength 0
+        {
+            ifspritepal 2 { debris SCRAP3 5 killit }
+            ifspritepal 0 { spritepal 7 debris SCRAP3 5 killit }
+            ifwasweapon RADIUSEXPLOSION state delete_enemy
+            else ifwasweapon RPG state delete_enemy
+        }
+    }
 ends
 actor PUDDLE TURRETSTRENGTH state newmer10 state newmerdead10 enda
 
@@ -3660,19 +3641,15 @@ state bat14
 	ifmove 0 { ifceilingdistl 50 { fall } }
 ends
 
+state batdeath
+    addkills 1
+    spritepal 2
+    debris SCRAP3 5
+    killit
+ends
+
 state bat17
-    ifhitweapon
-    {
-    	addkills 1
-    	ifstrength 0 { spritepal 2 debris SCRAP3 5 killit }
-        ifdead
-        {
-            addkills 1
-            ifwasweapon RADIUSEXPLOSION { sound SQUISHED state delete_enemy }
-            else ifwasweapon RPG { sound SQUISHED state delete_enemy }
-			sound COMM_DYING
-        }
-    }
+    ifhitweapon ifstrength 0 state batdeath
 ends
 
 actor BAT BATSTRENGTH sizeto 10 10 fall
@@ -3699,20 +3676,12 @@ state batst10
 	ifmove 0 ifaction ABATS
 		{
 				ifpdistl 10000 ifcansee { fall cactor BAT }
-				ifhitweapon
-			{
-    			addkills 1
-    			soundonce BATSOUND
-    			ifstrength 0 { spritepal 2 debris SCRAP3 5 killit }
-        		else fall cactor BAT
-					ifdead
-        				{
-            				addkills 1
-            				ifwasweapon RADIUSEXPLOSION { sound SQUISHED state delete_enemy }
-            				else ifwasweapon RPG { sound SQUISHED state delete_enemy }
-							sound COMM_DYING
-        				}
-			}
+            ifhitweapon
+            {
+                soundonce BATSOUND
+                ifstrength 0 state batdeath
+                else { fall cactor BAT }
+            }
 		}
 ends
 
@@ -3964,27 +3933,19 @@ state mononshootstate
 ends
 
 state checkmononhit
-  	action ASHADOWNONGO
-	ifai AISHADOWSHRUNK
-        {
-        	addkills 1 soundonce SHDWWALK
-        	     	ifactioncount 8	{ iffloordistl 8 { soundonce SHDWWALK move SHADOWSTOP geth ifrnd 256 { killit } } }
-        }
-	    ifdead
-    		{
-        		addkills 1
-       			ifwasweapon RPG
-       			{
-        			ifactioncount 8	{ iffloordistl 8 { soundonce SHDWATT move SHADOWSTOP geth ifrnd 256 { killit } } }
-       			}
-       			else ifwasweapon RADIUSEXPLOSION
-       			    	ifactioncount 8	{ iffloordistl 8 { soundonce SHDWATT move SHADOWSTOP geth ifrnd 256 { killit } } }
-       			else { ai AISHADOWDYING soundonce SHDWATT }
-  			}
+    // Direct hits and splash damage share the same delayed death.
+    ifstrength 0
+    {
+        addkills 1
+        cstat 0
+        ai AISHADOWDYING
+        soundonce SHDWATT
+    }
     else
     {
+        action ASHADOWNONGO
         soundonce SHDWATT
-        ifp palive ifcansee ifpdistl 3000 { ai AISHADOWSHOOTENEMY break }
+        ifp palive ifcansee ifpdistl 3000 ai AISHADOWSHOOTENEMY
     }
 ends
 
@@ -4009,7 +3970,7 @@ state monondyingstate
 		}
     }
     else ifai AISHADOWDYING
-    	ifactioncount 8	{ iffloordistl 8 { soundonce SHDWATT move SHADOWSTOP ifrnd 256 { killit } } }
+        ifactioncount 8 iffloordistl 8 killit
 ends
 
 state monondodgestate
@@ -4024,7 +3985,10 @@ ifspawnedby DEMON
 	}
 ifspritepal 4
 {
-	fall cstat 275
+    fall
+    // Do not restart the animation on another hit or a nearby bullet.
+    ifai AISHADOWDYING { state monondyingstate break }
+    cstat 275
 	ifai AISHADOWSTART { ifactioncount 4 { ai AISHADOWGETENEMY } }
     else ifaction ASHADOWLYINGDEAD { fall state monondyingstate break }
     else ifai AISHADOWJUMPENEMY state mononjumpstate
@@ -4037,7 +4001,6 @@ ifspritepal 4
         else ifai AISHADOWSHOOTENEMY state mononshootstate
         else ifai AISHADOWFLEENEMY state mononfleestate
         else ifai AISHADOWTHINK state mononthinkstate
-        else ifai AISHADOWDYING state monondyingstate
         else ifai AISHADOWSPIT
         {
             ifcount 26 ai AISHADOWGETENEMY
@@ -4047,13 +4010,12 @@ ifspritepal 4
             move SHADOW10 geth
         }
     }
-	    ifhitweapon { state checkmononhit }
-	    ifmove SHADOW10
-	    	{
-	    		cstat 418 action SHADOWNNGO
-	    		ifnotmoving { cstat 275 ai AISHADOWGETENEMY }
-	    		ifstrength 0 { cstat 275 ai AISHADOWDYING }
-	    	}
+    ifhitweapon state checkmononhit
+    ifmove SHADOW10
+    {
+        cstat 418 action SHADOWNNGO
+        ifnotmoving { cstat 275 ai AISHADOWGETENEMY }
+    }
 }
 enda
 
@@ -4239,8 +4201,8 @@ state smskdivestate
 ends
 
 state checksmskhitstate
-	addkills 1 guts JIBS2 5 guts JIBS1 1
-    ifdead
+    guts JIBS2 5 guts JIBS1 1
+    ifstrength 0
     {
         addkills 1
         ifspritepal 0
@@ -4260,7 +4222,7 @@ state checksmskhitstate
 																												 state demon_body_jibs state delete_enemy }
         ifwasweapon RPG { sound SQUISHED guts JIBS2 5 guts JIBS1 1 state demon_body_jibs state delete_enemy }
         }
-        ifspritepal 0 { ai AISMSKDYING cstat 0 sound SKEL_DYING }
+        ai AISMSKDYING cstat 0 sound SKEL_DYING
     }
     else
     {
@@ -4533,12 +4495,12 @@ state hangdying
 	ifaction AHANGDEADYES { cstat 0 spritepal 3 ifactioncount 8 { sound THUD action AHANGDEAD2 } }
 ends
 state hanghitweapon
-	ifhitweapon
-	{
-		addkills 1 soundonce HMANPAIN
+    ifstrength 0 { } else ifhitweapon
+    {
+        soundonce HMANPAIN
 		spritepal 2
 		ifspritepal 2 { debris SCRAP3 1 ifrnd 256 { spritepal 0 } }
-		ifdead
+        ifstrength 0
 	    {
 	    	spritepal 3
     	    addkills 1
