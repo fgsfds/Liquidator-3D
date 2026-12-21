@@ -108,6 +108,10 @@ Version 2.0 (TBA)
 * Fixed item respawning for pickups placed on maps or spawned by map
   triggers. Enemy drops remain single-use
 * Fixed scuba gear running its pickup effect twice
+* Fixed food and other pickups being collected through walls
+* Explosive boxes now give up to five bombs and disappear even when
+  you only have room for one more
+* The revolver pickup message and sound now play only on collection
 * Blue potions now restore 100 health, capped at 200 HP
 * Fixed incorrect kill counts when enemies took nonlethal damage
 * Enemies now die at exactly 0 HP in both EDuke32 and Rednukem

@@ -991,10 +991,9 @@ actor HBOMBBULLET
     else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
         ifgotweaponce 0 break
-        addweapon HANDBOMB_WEAPON 1
+        addweapon HANDBOMB_WEAPON HANDBOMBBOX
         soundonce HERO_GET
         quote 55
-        addammo HANDBOMB_WEAPON HANDBOMBBOX
         ifspawnedby RESPAWN
             state getweaponcode
         else ifspawnedby HBOMBBULLET
@@ -1083,7 +1082,7 @@ state agentget
         cstat 384
         action AAPSHADOW
     }
-    ifspritepal 11 ifcansee ifhitspace ifpdistl 1024
+    ifspritepal 11 ifpdistl 1024 ifhitspace ifcanseetarget
     {
         tip
         addphealth 100
@@ -1107,7 +1106,8 @@ actor APPLE
         sizeat 2 2
         fall
         ifp pshrunk { }
-        else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifphealthl MAXPLAYERHEALTH
+        else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6
+            ifphealthl MAXPLAYERHEALTH ifcanseetarget
         {
             addphealth 30
             quote 62
@@ -1178,7 +1178,8 @@ actor GRAPES
         sizeat 3 3
         fall
         ifp pshrunk { }
-        else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifphealthl MAXPLAYERHEALTH
+        else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6
+            ifphealthl MAXPLAYERHEALTH ifcanseetarget
         {
             addphealth 10
             quote 61
@@ -1226,10 +1227,10 @@ actor REVOLVER
     ifp pshrunk { }
     else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6 ifcanseetarget
     {
-        quote 68
-        soundonce INSERT_CLIP
         ifgotweaponce 0 break
         addweapon PISTOL_WEAPON 12
+        quote 68
+        soundonce INSERT_CLIP
         ifspawnedby RESPAWN
             state getweaponcode
         else ifspawnedby REVOLVER
@@ -4757,7 +4758,7 @@ actor REDPOISON
 enda
 
 state heat11
-    ifcansee ifpdistl 1024 ifhitspace
+    ifpdistl 1024 ifhitspace ifcanseetarget
     {
         tip
         addphealth -20
@@ -4886,7 +4887,7 @@ state freez11
     fall
     ifp pshrunk { }
     else ifp palive ifcount 6 ifpdistl RETRIEVEDISTANCE ifpinventory GET_SHIELD SHIELD_AMOUNT
-        ifcansee ifhitspace ifpdistl 1024
+        ifhitspace ifcanseetarget
         {
             tip
             addinventory GET_SHIELD SHIELD_AMOUNT
@@ -4932,7 +4933,7 @@ actor BLUEPOISON
 enda
 
 state boot10
-    ifcansee ifpdistl 1024 ifhitspace
+    ifpdistl 1024 ifhitspace ifcanseetarget
     {
         tip
         addphealth -20
@@ -6896,7 +6897,8 @@ actor LIMON
     cstat 0
     fall
     ifp pshrunk { }
-    else ifpdistl RETRIEVEDISTANCE ifcount 6 ifphealthl MAXPLAYERHEALTH
+    else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6
+        ifphealthl MAXPLAYERHEALTH ifcanseetarget
     {
         addphealth 25
         quote 6
@@ -6922,7 +6924,8 @@ actor KIWI
     cstat 0
     fall
     ifp pshrunk { }
-    else ifpdistl RETRIEVEDISTANCE ifcount 6 ifphealthl MAXPLAYERHEALTH
+    else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 6
+        ifphealthl MAXPLAYERHEALTH ifcanseetarget
     {
         addphealth 15
         quote 37
@@ -6955,7 +6958,8 @@ actor PEPER 0 APER
     {
         cstat 0
         ifp pshrunk { }
-        else ifpdistl RETRIEVEDISTANCE ifcount 96 ifphealthl MAXPLAYERHEALTH
+        else ifp palive ifpdistl RETRIEVEDISTANCE ifcount 96
+            ifphealthl MAXPLAYERHEALTH ifcanseetarget
         {
             addphealth 20
             quote 88
@@ -7479,7 +7483,7 @@ actor FORAUTO 100 ASTART
     ifspritepal 8
     {
         cstat 80
-        ifcansee { state giveme }
+        ifcanseetarget { state giveme }
     }
     ifspritepal 2
     {
