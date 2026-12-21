@@ -346,6 +346,7 @@ definesound LBALL_JETSND            voc/l_shhh.voc            1300  1300   0  0 
 
 definesound FLYBAT                  voc/batfly.voc               0     0   3  0     0  // Шелест кожанных крыльев
 definesound BATSOUND                voc/batwamp.voc              0     0   3  0     0  // Летучая мыша пищит
+definesound COMM_RECOG              voc/batwamp.voc              0     0   3  0     0  // Bat recognition (engine sound 136)
 
 // ГОЛОВОГРЫЗЬ
 
@@ -596,6 +597,7 @@ definesound ELEVATOR_ON             voc/gbelev01.voc             0     0   2  0 
 definesound ELEVATOR_OFF            voc/gbelev02.voc             0     0   2  0     0  // Лифт стоп (телепортируемый)
 definesound SWITCH_ON               voc/switch.voc               0     0   2  0     0  // Выключатель (default)
 definesound HEALTH                  voc/health.voc               0     0 255  4     0  // Получение жизни или защиты
+definesound HERO_GOTHEALTHATLOW     voc/health.voc               0     0 255  4     0  // Low-health recovery (engine sound 229)
 definesound SHRINKER_HIT            voc/naphit.voc               0     0   3  0     0  // Попадание из напалма
 
 // АКТЕРЫ

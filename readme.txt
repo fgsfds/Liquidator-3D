@@ -131,6 +131,8 @@ Version 2.0 (TBA)
 * Red crystals now stay in place after the warning and explode once
   with a smaller blast radius and less damage
 * Restored VICTORIA.MID from the original CD
+* Fixed the missing bat alert sound in Night of a Thousand Horrors
+* Fixed the missing sound when recovering from low health
 * Fixed repeated reload sounds during enemy attacks
 
 
