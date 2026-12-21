@@ -128,6 +128,9 @@ Version 2.0 (TBA)
 * Hid the Duke Nukem 3D Atomic Edition logo and disabled the Duke demo
 * Converted ART files to indexed PNG tiles and moved unused art to a
   separate folder
+* Replaced textures and sprites based on Duke Nukem 3D artwork, including
+  sharks, gloved hands, fire and explosions
+* Rebranded the cola vending machine as Brepsi
 * Fixed oversized pickup icons on the native HUD in both ports
 * Restored the original DOS sizes for ammo and armor pickups
 * Cheats no longer give unused Duke inventory items or ammunition for
