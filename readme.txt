@@ -97,6 +97,7 @@ CHANGELOG
 Version 2.0 (TBA)
 ---------------------------
 + Added Rednukem support using the same game scripts as EDuke32
+* Translated more signs, graffiti, logos and interface graphics into English
 * Fixed a startup hang after the Liquidator logo in Rednukem
 * Hid the Duke Nukem 3D Atomic Edition logo and disabled the Duke demo
 * Converted ART files to indexed PNG tiles and moved unused art to a
