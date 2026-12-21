@@ -371,12 +371,11 @@ definesound BONUSMUSIC        voc/bonus.voc    0   0   255  1  0         //    �
 
 //      ЗВУКИ СИСТЕМНЫЕ  ( Загрузка  уровней  )
 
-definesound SUCCESS                   voc/irina02.voc         0      0    255   4   0          //     Желаем успеха
-definesound SUCCESS2                 voc/irina02.voc         0      0    255   4   0          //     Желаем успеха
-definesound AGENT02                    voc/irina02.voc         0      0    255   4   0          //     Желаем успеха ( 197 )
+definesound SUCCESS                   voc/IRINA02.VOC         0      0    255   4   0          //     Желаем успеха
+definesound SUCCESS2                 voc/IRINA02.VOC         0      0    255   4   0          //     Желаем успеха
+definesound AGENT02                    voc/IRINA02.VOC         0      0    255   4   0          //     Желаем успеха ( 197 )
 definesound LEVELSND                         voc/level.voc         0      0    255   0   0          //      О кей  ( 199 )
-definesound SUCCESS3                 voc/irina02.voc          0      0   255    4   0          //     Желаем успеха  ( 1 уровень )
-definesound SUPERLEVEL               voc/amba.voc          0      0    255   4   0          //      4 уровнь  - Амба
+definesound SUCCESS3                 voc/IRINA02.VOC          0      0   255    4   0          //     Желаем успеха  ( 1 уровень )
 
 //      МЕНЮ
 
@@ -405,7 +404,7 @@ definesound OPERATORS                             voc/operat.voc        0   0   
 definesound OPERATORS2                          voc/operat2.voc       0   0    1   2    0          //     Гуделка компьютерная        ( 286 )
 definesound OPERATORS3                          voc/operat3.voc       0   0    1   2    0          //     Болталка операторская       ( 287 )
 definesound AUTOBUS                                      voc/auto.voc       0   0    2   0    0          //     Автобус
-definesound PREZIDENT                                 voc/prezz.voc      0   0    3   0    0          //      президент            ( 272 )
+definesound PREZIDENT                                 voc/PREZZ.VOC      0   0    3   0    0          //      президент            ( 272 )
 
 //  ------------------------------------------------------------
 //     АКТЕРЫ
@@ -415,9 +414,9 @@ definesound PREZIDENT                                 voc/prezz.voc      0   0  
 
 definesound MYSTIFIE             voc/mystifie.voc            0     0       2  0    0                 //   Мистификация ( при исчезновении )
 definesound PRED_ROAM          voc/ha-ha.voc          -200   400   3   0   0                  //  Смех
-definesound PRED_ROAM2        voc/go_to.voc          -200   400   3   0   0                  //  Иду!
-definesound AM_HERE          voc/am_here.voc          -200   400   3   0   0                  //  Я здесь...
-definesound PRED_RECOG           voc/man.voc         -200   400   3   0   0                  //  Активация ( человек )
+definesound PRED_ROAM2        voc/GO_TO.VOC          -200   400   3   0   0                  //  Иду!
+definesound AM_HERE          voc/AM_HERE.VOC          -200   400   3   0   0                  //  Я здесь...
+definesound PRED_RECOG           voc/MAN.VOC         -200   400   3   0   0                  //  Активация ( человек )
 definesound PRED_ATTACK       voc/lit_mat.voc          256  256    3   0   7680            //  Атакует
 definesound PRED_PAIN         voc/shbrokn.voc           -200 500    3   0   0                  //  Попадание ( тряпка рвется )
 definesound PRED_DYING          voc/falling.voc            0   400     3   0   0                  //  Умирает
@@ -474,15 +473,14 @@ definesound BATSOUND              voc/batwamp.voc            0   0   3   0   0  
 
 definesound SLIM_HATCH    voc/slhtch01.voc             0   0      3   0   0             //    Вылезает
 definesound SLIM_ROAM     voc/sliroa02.voc              0  200   3   0   0             //    Движение
-definesound SLIM_RECOG         voc/meat.voc            100  600   3   0   0          //    Мясо !
+definesound SLIM_RECOG         voc/MEAT.VOC            100  600   3   0   0          //    Мясо !
 definesound SLIM_ATTACK      voc/slimat.voc              0   0      3   0   0             //    Грызет
 definesound SLIM_DYING     voc/slidie03.voc              0   0      3   0   0            //    Разлетается
 
 //     МЕРКУРИМАН
 
-definesound MEMA_ROAM                 voc/amba.voc                0   0   3   0   0              //      Сердится однако ( Амба )
 definesound MEMA_RECOG          voc/meractiv.voc                0   0   3   0   0              //      Активация
-definesound MEMA_ATTACK             voc/meratt.voc           -100   0   3   0   0              //      Запускает бомбу  ( Лови )
+definesound MEMA_ATTACK             voc/MERATT.VOC           -100   0   3   0   0              //      Запускает бомбу  ( Лови )
 definesound MEMA_PAIN               voc/merpain.voc                0   0   3   0   0              //      Чвяк для отлетающего кусочка
 definesound MEMA_DYING          voc/merdead.voc                 0   0   3   0   0              //      Тает и растекается
 definesound MER_BOMBFLY     voc/merbomb.voc                 0   0   3   0   0              //       Летающая бомба Меркуримана
@@ -504,16 +502,18 @@ definesound RIPHEADNECK        voc/empty.voc              0   0    0    0  0    
 
 definesound WIZ1_ROAM                voc/wiz01.voc                  0   0   3   0   0         //    Циферус альтернафолиус
 definesound WIZ1_ATTACK2          voc/wiz_att.voc                  0   0   3   0   0         //    Некрос транзитус
+// Use the same spell for both wizard attacks.
+definesound WIZ1_ATTACK1          voc/wiz_att.voc                  0   0   3   0   0
 
 //       ПАЛАЧ
 
 definesound AXEINFLY             voc/axeinfly.voc       100    100   1   2   0               //      Топор в полете
 definesound AXEINBODY        voc/axetouch.voc         0      100   3   0   0               //      Попадание топора в героя
 definesound AXEINWALL           voc/axewall.voc      100    100    3   0   0               //      Попадание топора в стену
-definesound HMANSONG         voc/hmanrec.voc         0       0      3   0   0               //      песня о топоре
+definesound HMANSONG         voc/HMANREC.VOC         0       0      3   0   0               //      песня о топоре
 definesound HMANSTEP          voc/hmanstp.voc     -100    100    1   2   0               //      шаги
 definesound HMANPAIN         voc/hmanpain.voc         0     200    3   0   0               //      Подание ( короткий смешок )
-definesound HMANATTACK       voc/hmanatt.voc         0     100     3   0   0              //       работа !
+definesound HMANATTACK       voc/HMANATT.VOC         0     100     3   0   0              //       работа !
 
 //  ------------------------------------
 //  ЗВУКИ ОРУЖИЯ
@@ -627,7 +627,7 @@ definesound SULTAN                                   voc/sultan2.voc       0   0
 definesound COMPANB2                         voc/pss_door.VOC       0    0   2    0   0       //    Универсальная шипучка
 definesound MAGICRYSTALL                       voc/crystal.voc       0    0   3    0    0       //    Магический кристал
 definesound STEPNIT                                      voc/boob.voc       0  0  254  12  0        //    Чвяк     ( 280 )
-definesound AGAIN                                         voc/meat2.voc       0   0   255  4   0      //     Ария ,, Мясо  ,,
+definesound AGAIN                                         voc/MEAT2.VOC       0   0   255  4   0      //     Ария ,, Мясо  ,,
 definesound TURNDOOR                                 voc/turnd.voc       0   0    2    0    0       //     Дверь поворотная
 definesound KEYDOOR                                voc/twinkle.voc        0   0    2    0    0      //     Двеь открываемая ключем
 definesound HERO_STEPONFECES               voc/feces.voc        0   0    3    0    0      //     Наступил на какашку ( Ай-яй )
@@ -663,6 +663,12 @@ definesound HERO_EXHALING                  voc/hlmexhal.voc          0    0   25
 definesound HERO_GASP                                 voc/gasp.voc          0    0   255  4   0          //    Вдох - выдох при выныривании
 definesound HERO_CRACK_FIRST               voc/camera.voc            0   0   3    0   0           //    Хруст пальцев ( бывший )
 definesound HERO_GET                            voc/getitm19.voc        -64  64   255 0   0           //    Взял что угодно ( default )
+// Reuse the item pickup sound for all five weapon cues.
+definesound HERO_GETWEAPON1                     voc/getitm19.voc        -64  64   255 0   0
+definesound HERO_GETWEAPON2                     voc/getitm19.voc        -64  64   255 0   0
+definesound HERO_GETWEAPON3                     voc/getitm19.voc        -64  64   255 0   0
+definesound HERO_GETWEAPON4                     voc/getitm19.voc        -64  64   255 0   0
+definesound HERO_GETWEAPON6                     voc/getitm19.voc        -64  64   255 0   0
 definesound HERO_SEARCH                         voc/wallhit.voc      -100  900   2   0   0           //    Удар  по стене ( поиск )
 definesound STEPONGLASS                         voc/onglas.voc            0    0   3    0   0           //     Хождение по стеклам
 
@@ -675,34 +681,33 @@ definesound HERO_KILLED5              voc/woopss.voc              0   0   255 12
 
 //    Оператор ( советы , комментарии )
 
-definesound REMEMBER                        voc/dictor.voc              0   0   255   4   0            //       Диктор
-definesound AGENT01                           voc/irina01.voc              0   0   255   4   0            //       Агенство нашло возможность помочь ( агент )
-definesound TOSEE                                 voc/tosee.voc              0   0   255   4   0            //       Тебя засекли
-definesound HERO_SEARCH2             voc/advice1.voc              0   0   255   4   0            //       Попробуйте влево ...
-definesound HERO_CRACK2              voc/makrame.voc             0   0   255   4   0            //       Макраме
-definesound NOWAY                                 voc/stop.VOC             0   0   254   4   0            //       Дальше дороги нет
-definesound NOSEE                                voc/nosee.voc             0   0   255   4   0             //       Не вижу тебя
-definesound NOTROUGH                       voc/noslim.voc              0   0   255   4   0            //       Здесь не пролезть
-definesound KEROSENE                          voc/keros.voc              0   0   255   4   0            //        Керосин
-definesound DENRA                                 voc/denra.voc              0   0   255  4   0             //        Осторожно справа
-definesound DANGOR                          voc/dangorg.voc               0   0   255  4   0            //        Осторожно горгул
-definesound OPONLINE                      voc/oponline.voc               0   0   255  4   0             //       Оператор на связи
-definesound COWARD                           voc/coward.voc               0   0   255  4   0             //       Ну как прогулка
-definesound HERO_CRACK                      voc/alarm.voc              0   0   255  4   0              //      Cчетчик и баю-юай
-definesound TAPLAP                               voc/taplap.voc               0   0   255  4   0             //       Вляпался по крупному
-definesound SILENCE                           voc/silence.voc               0   0  255   4   0              //      Слишком тихо
-definesound LETSGO                              voc/letsgo.voc               0   0  255   4   0              //      Ну,давай еще немножко
+definesound REMEMBER                        voc/DICTOR.VOC              0   0   255   4   0            //       Диктор
+definesound AGENT01                           voc/IRINA01.VOC              0   0   255   4   0            //       Агенство нашло возможность помочь ( агент )
+definesound TOSEE                                 voc/TOSEE.VOC              0   0   255   4   0            //       Тебя засекли
+definesound HERO_SEARCH2             voc/ADVICE1.VOC              0   0   255   4   0            //       Попробуйте влево ...
+definesound HERO_CRACK2              voc/MAKRAME.VOC             0   0   255   4   0            //       Макраме
+definesound NOWAY                                 voc/STOP.VOC             0   0   254   4   0            //       Дальше дороги нет
+definesound NOSEE                                voc/NOSEE.VOC             0   0   255   4   0             //       Не вижу тебя
+definesound NOTROUGH                       voc/NOSLIM.VOC              0   0   255   4   0            //       Здесь не пролезть
+definesound KEROSENE                          voc/KEROS.VOC              0   0   255   4   0            //        Керосин
+definesound DENRA                                 voc/DENRA.VOC              0   0   255  4   0             //        Осторожно справа
+definesound DANGOR                          voc/DANGORG.VOC               0   0   255  4   0            //        Осторожно горгул
+definesound OPONLINE                      voc/OPONLINE.VOC               0   0   255  4   0             //       Оператор на связи
+definesound COWARD                           voc/COWARD.VOC               0   0   255  4   0             //       Ну как прогулка
+definesound TAPLAP                               voc/TAPLAP.VOC               0   0   255  4   0             //       Вляпался по крупному
+definesound SILENCE                           voc/SILENCE.VOC               0   0  255   4   0              //      Слишком тихо
+definesound LETSGO                              voc/LETSGO.VOC               0   0  255   4   0              //      Ну,давай еще немножко
 definesound SUPER2                             voc/super2.voc               0  0  255    4   0             //       О кей ,супермен !
-definesound HERO_KILLED4                   voc/client.voc               0   0   255  12   0            //       Клиент готов !
-definesound HERO_KILLED3                   voc/ready.voc               0   0   255  12  0             //      Отигрался , голубчик
-definesound FORSPIDER                       voc/forspid.voc               0   0   255   4   0             //      Тихо,здесь кто то есть
-definesound EXIT                                        voc/exit.voc               0   0   255   12  0             //      Для выхода  нажмите ESC
+definesound HERO_KILLED4                   voc/CLIENT.VOC               0   0   255  12   0            //       Клиент готов !
+definesound HERO_KILLED3                   voc/READY.VOC               0   0   255  12  0             //      Отигрался , голубчик
+definesound FORSPIDER                       voc/FORSPID.VOC               0   0   255   4   0             //      Тихо,здесь кто то есть
+definesound EXIT                                        voc/EXIT.VOC               0   0   255   12  0             //      Для выхода  нажмите ESC
 definesound MIND                                     voc/mind.voc               0   0   255   4    0             //     Думай
-definesound NOTFOR                               voc/notfor.voc               0   0   255   4    0            //      Кабина занята
-definesound NOTSOME                             voc/nono.voc               0   0    3   0    0               //      Не угадал  ( ошибочка ! )
+definesound NOTFOR                               voc/NOTFOR.VOC               0   0   255   4    0            //      Кабина занята
+definesound NOTSOME                             voc/NONO.VOC               0   0    3   0    0               //      Не угадал  ( ошибочка ! )
 
-definesound PROBLEM2                   voc/problem2.voc                0   0   255   4   0              //     Нету их ( Тетя Клава )
-definesound KLAVA                                  voc/klava.voc                0   0    1     2     0             //     Монолог уборщицы
+definesound PROBLEM2                   voc/PROBLEM2.VOC                0   0   255   4   0              //     Нету их ( Тетя Клава )
+definesound KLAVA                                  voc/KLAVA.VOC                0   0    1     2     0             //     Монолог уборщицы
 
 //  Общие Звуки Смерти
 
@@ -725,7 +730,7 @@ definesound KAMORA                         voc/kamora.voc       0    0   3   0  
 
 definesound SHDWWALK                  voc/shadow.voc       0    0   3   0    0              //      Тень  ( ходит - бродит )
 definesound SHDWATT                    voc/shadow2.voc       0    0   3   0    0              //      Тень дерется
-definesound MAT                                  voc/noend.voc       0    0   1    2   0              //      Жто еще не все...
+definesound MAT                                  voc/NOEND.VOC       0    0   1    2   0              //      Жто еще не все...
 
 definesound GULLS02                         voc/gulls02.voc      0    0   3   0    0               //      Птичка летает,кричит...
 definesound BIRD01                               voc/kakun.voc      0    0   3    0    0             //       Птичка какун

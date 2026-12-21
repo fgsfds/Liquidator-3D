@@ -653,7 +653,6 @@ define ENDSEQVOL3SND2                   29
 define ENDSEQVOL3SND3                   30             //    Ликующая толпа
 define HEADER_WALK                          31             //    ГОЛОВАСТИК  ( передвижение )
 define SUPER2                                      32             //   О кей ,супермен !  ( оператор )
-define HERO_CRACK                             33
 define SLIM_ATTACK                             34
 define SOMETHINGHITFORCE              35
 define NOTSOME                                   36        //   Не угадал ( коментарий )
@@ -721,7 +720,6 @@ define WIZ1_RECOG                                 97
 define WIZ1_ATTACK1                              98
 define WIZ1_PAIN                                     99
 define WIZ1_DYING                                  100
-define MEMA_ROAM                                  101
 define MEMA_RECOG                                102
 define MEMA_ATTACK                               103
 define MEMA_PAIN                                    104
@@ -846,7 +844,6 @@ define GARDIN                                              222                  
 define JIBBED_ACTOR2                                223
 define JIBBED_ACTOR3                                224
 define JIBBED_ACTOR4                                225
-define SUPERLEVEL                                      226                   //    4 уровень  - Амба
 define SUCCESS3                                          227                   //    Желаем успеха  ( 1 уровень )
 define JIBBED_ACTOR7                                 228
 define HERO_GOTHEALTHATLOW                 229

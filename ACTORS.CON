@@ -2352,8 +2352,7 @@ state mercuryrunenemystate
 ends
 
 state mercuryseekenemystate
-    ifrnd 2 soundonce MEMA_ROAM
-    else ifactioncount 3 { resetactioncount }
+    ifactioncount 3 { resetactioncount }
     ifcansee ifcount 32 ifp palive ifrnd 48 ifcanshoottarget
     {
         ifrnd 64 ifpdistg 4096
