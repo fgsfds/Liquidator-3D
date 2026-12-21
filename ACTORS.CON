@@ -1826,8 +1826,8 @@ state checklinballhitstate
         sound LBALL_PAIN guts JIBS5 20
         ifbulletnear
         {
-            ifceilingdistl 64 ifrnd 48 ai AILBALLEDODGE
-            ai AILBALLEDODGEUP
+            ifceilingdistl 64 ai AILBALLEDODGE
+            else ai AILBALLEDODGEUP
         }
         else ai AILBALLEGETE
     }

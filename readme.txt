@@ -109,6 +109,7 @@ Version 2.0 (TBA)
   triggers. Enemy drops remain single-use
 * Fixed scuba gear running its pickup effect twice
 * Blue potions now restore 100 health, capped at 200 HP
+* Fixed LBALLE dodging upward into low ceilings
 * Fixed repeated reload sounds during enemy attacks
 
 
