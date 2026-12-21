@@ -3898,8 +3898,19 @@ state mercuryseekenemystate
     }
 ends
 
+state puddleshock
+    ifactioncount 3 ifrnd 16 ifspritepal 2 ifpdistl 1024 ifcanseetarget
+    {
+        addphealth -2
+        spawn APPLE
+        soundonce SHORT_CIRCUIT
+    }
+ends
+
 state mercurydyingstate
-    ifpdistl RETRIEVEDISTANCE
+    // Stepping on the remains below changes the electrical palette to 9.
+    state puddleshock
+    ifpdistl RETRIEVEDISTANCE ifcanseetarget
     {
         getlastpal
         ifrnd 48 spawn FOOTPRINTS
@@ -3927,12 +3938,6 @@ state mercurydyingstate
                 killit
             }
         }
-    }
-    ifactioncount 3 ifrnd 16 ifspritepal 2
-    {
-        addphealth -2
-        spawn APPLE
-        soundonce SHORT_CIRCUIT
     }
     ifactioncount 8
     {
