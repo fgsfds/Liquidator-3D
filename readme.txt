@@ -113,6 +113,8 @@ Version 2.0 (TBA)
 * Enemies now die at exactly 0 HP in both EDuke32 and Rednukem
 * Fixed Demons, Green Demons and Spectrals counting as multiple kills
   when hit during their death animations
+* Fixed Hangmen sometimes skipping their death animation at certain ranges
+* Hangmen now resume pursuit if you move out of reach during a swing
 * Fixed Sandman split forms starting at 0 HP. They now have 1 HP
 * Sandmen no longer deal contact damage while dying
 * Fixed Shadows surviving lethal explosions

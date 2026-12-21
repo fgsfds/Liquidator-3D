@@ -7741,12 +7741,14 @@ state hangwalkhand
     ifai AIHANGGO
     {
         soundonce HMANSTEP
-        ifpdistl 1024 { ai AIHANGATTACK }
+        ifpdistl 1024 ifcanseetarget { ai AIHANGATTACK }
     }
     ifai AIHANGATTACK
     {
         ifactioncount 0 { soundonce HMANATTACK }
-        ifactioncount 3
+        ifpdistg 1300
+            ai AIHANGGO
+        else ifactioncount 3 ifcanseetarget
         {
             soundonce AXEINBODY
             addphealth -3
@@ -7754,7 +7756,6 @@ state hangwalkhand
             soundonce HERO_LONGTERM_PAIN
         }
         ifactioncount 4 { ai AIHANGHAND }
-        ifpdistl 2500 ifpdistg 1300 { ai AIHANGGO }
     }
     ifai AIHANGWALK2
     {
@@ -7829,24 +7830,10 @@ state hanghitweapon
             strength 0
             move 0
             cstat 0
-            ifpdistl 20000 ifpdistg 8000
-            {
-                cstat 0
-                action AHANGDYINNG
-                sizeto 14 14
-            }
-            ifpdistl 8000 ifpdistg 2000
-            {
-                cstat 0
-                action AHANGDANDNO
-                sizeto 14 14
-            }
-            ifpdistl 2000
-            {
-                cstat 0
-                action AHANGDYINNG
-                sizeto 14 14
-            }
+            // Only mid-range deaths use the alternate animation and drop.
+            action AHANGDYINNG
+            ifpdistl 8000 ifpdistg 2000 action AHANGDANDNO
+            sizeto 14 14
         }
     }
     ifspritepal 0
