@@ -1983,16 +1983,16 @@ state skelshootenemystate
     {
         ifcount 12 { } else ifcount 11
         {
-            ifcanshoottarget { sound SKEL_ATTACK shoot SHOTGUN shoot SHOTGUN }
+            ifcanshoottarget { sound SKEL_ATTACK shoot FIRELASER shoot FIRELASER }
             else ai AISKELSEEKENEMY
         }
-        ifcount 25 { } else ifcount 24 { action ASKELCOCK }  sound BONES03
+        ifcount 25 { } else ifcount 24 { action ASKELCOCK sound BONES03 }
         ifcount 48 { } else ifcount 47
         {
-            ifcanshoottarget { sound SKEL_ATTACK shoot SHOTGUN shoot SHOTGUN }
+            ifcanshoottarget { sound SKEL_ATTACK shoot FIRELASER shoot FIRELASER }
             else ai AISKELSEEKENEMY
         }
-        ifcount 60 { } else ifcount 59 { action ASKELCOCK } sound BONES03
+        ifcount 60 { } else ifcount 59 { action ASKELCOCK sound BONES03 }
         ifcount 72
         {
             ifrnd 64 resetcount
@@ -2019,13 +2019,13 @@ state skeldivestate
         {
             ifcount 12 { } else ifcount 11
             {
-                ifcanshoottarget { sound SKEL_ATTACK shoot SHOTGUN shoot SHOTGUN }
+                ifcanshoottarget { sound SKEL_ATTACK shoot FIRELASER shoot FIRELASER }
                 else ai AISKELSEEKENEMY
             }
             ifcount 25 { } else ifcount 24 { sound BONES03 }
             ifcount 48 { } else ifcount 47
             {
-                ifcanshoottarget { sound SKEL_ATTACK shoot SHOTGUN shoot SHOTGUN }
+                ifcanshoottarget { sound SKEL_ATTACK shoot FIRELASER shoot FIRELASER }
                 else ai AISKELSEEKENEMY
             }
             ifcount 60 { } else ifcount 59
@@ -4180,13 +4180,13 @@ state smskshootenemystate
             ifcanshoottarget { sound SKEL_ATTACK shoot SHOTSPARK1 }
             else ai AISMSKSEEKENEMY
         }
-        ifcount 25 { } else ifcount 24 { action ASMSKCOCK }  sound BONES03
+        ifcount 25 { } else ifcount 24 { action ASMSKCOCK sound BONES03 }
         ifcount 48 { } else ifcount 47
         {
             ifcanshoottarget { sound SKEL_ATTACK shoot SHOTSPARK1 }
             else ai AISMSKSEEKENEMY
         }
-        ifcount 60 { } else ifcount 59 { action ASMSKCOCK } sound BONES03
+        ifcount 60 { } else ifcount 59 { action ASMSKCOCK sound BONES03 }
         ifcount 72
         {
             ifrnd 64 resetcount

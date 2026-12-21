@@ -104,10 +104,12 @@ Version 2.0 (TBA)
 * Fixed oversized pickup icons on the native HUD in both ports
 * Restored the original DOS sizes for ammo and armor pickups
 * Fixed oversized fruit pickups and fruit flashing at hidden map triggers
+* Skeletons now fire pairs of visible laser bolts that you can dodge
 * Fixed item respawning for pickups placed on maps or spawned by map
   triggers. Enemy drops remain single-use
 * Fixed scuba gear running its pickup effect twice
 * Blue potions now restore 100 health, capped at 200 HP
+* Fixed repeated reload sounds during enemy attacks
 
 
 Version 1.5 (02.10.2025)
