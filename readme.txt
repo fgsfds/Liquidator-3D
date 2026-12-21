@@ -131,6 +131,7 @@ Version 2.0 (TBA)
 * Replaced textures and sprites based on Duke Nukem 3D artwork, including
   sharks, gloved hands, fire and explosions
 * Rebranded the cola vending machine as Brepsi
+* Removed pale outlines from Spectrals and other sprites
 * Fixed oversized pickup icons on the native HUD in both ports
 * Restored the original DOS sizes for ammo and armor pickups
 * Cheats no longer give unused Duke inventory items or ammunition for
