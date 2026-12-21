@@ -123,6 +123,7 @@ Version 2.0 (TBA)
 + Added Rednukem support using the same game scripts as EDuke32
 + Added an optional Russian translation for EDuke32 and Rednukem
 * Translated more signs, graffiti, logos and interface graphics into English
+* Fixed the selection highlight in the user map menu in both languages
 * Fixed a startup hang after the Liquidator logo in Rednukem
 * Hid the Duke Nukem 3D Atomic Edition logo and disabled the Duke demo
 * Converted ART files to indexed PNG tiles and moved unused art to a
