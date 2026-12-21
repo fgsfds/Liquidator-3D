@@ -126,6 +126,8 @@ Version 2.0 (TBA)
 * Fixed LBALLE dodging upward into low ceilings
 * Fixed electrical puddle effects and restored their activation sound
 * Electrical puddles now shock you only at close range and in clear view
+* Fixed melee attacks, exploding ammunition, fire and broken glass
+  damaging you through walls
 * Red crystals now stay in place after the warning and explode once
   with a smaller blast radius and less damage
 * Restored VICTORIA.MID from the original CD
